@@ -1,0 +1,131 @@
+<meta charset=utf-8><style>
+@font-face{font-family:F;font-weight:700;src:url(fredoka-latin-700-normal.woff2)}@font-face{font-family:F;font-weight:600;src:url(fredoka-latin-600-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:F;font-weight:700;position:relative}
+.s,.a{position:absolute}.s{inset:0;overflow:hidden}.a{left:0;top:0;transform-origin:50% 50%}
+.c{left:0;width:1080px;text-align:center;line-height:1}
+.card{border-radius:44px;padding:26px 48px;box-shadow:0 14px 0 #0003;text-align:center;line-height:1.08}
+.rays{left:-800px;top:-400px;width:2680px;height:2680px;border-radius:50%;opacity:.13}
+.sh{height:60px;border-radius:50%;background:#0006;filter:blur(18px)}
+#cap{left:60px;width:960px;top:1398px;text-align:center;font-size:62px;line-height:1.25;z-index:9}
+#cap span.w{display:inline-block;margin:0 11px;color:#fff;-webkit-text-stroke:16px #21163a;paint-order:stroke fill}
+</style><body>
+<svg width=0 height=0 style="position:absolute"><defs>
+<linearGradient id=y x1=0 y1=0 x2=0 y2=1><stop stop-color=#ffe04a /><stop offset=1 stop-color=#f5b400 /></linearGradient>
+<linearGradient id=p x1=0 y1=0 x2=0 y2=1><stop stop-color=#a83bf5 /><stop offset=1 stop-color=#6d0fc0 /></linearGradient>
+<radialGradient id=sk cx=.4 cy=.3 r=.9><stop stop-color=#fff /><stop offset=1 stop-color=#c9c2dd /></radialGradient>
+<symbol id=box viewBox="0 0 400 300"><rect x=20 y=10 width=360 height=280 rx=30 fill=url(#y) /><rect x=20 y=10 width=360 height=34 fill="#0002"/><rect x=172 y=10 width=56 height=280 fill=url(#p) /></symbol>
+<symbol id=lid viewBox="0 0 440 210"><path d="M220 118C150 10 40 20 70 80c14 34 90 44 150 38zM220 118C290 10 400 20 370 80c-14 34-90 44-150 38z" fill=url(#p) /><path d="M205 100C150 50 105 55 110 76c8 20 60 26 95 24zM235 100C290 50 335 55 330 76c-8 20-60 26-95 24z" fill="#4b0a8a"/><rect x=5 y=112 width=430 height=90 rx=26 fill=url(#y) /><rect x=192 y=112 width=56 height=90 fill=url(#p) /><circle cx=220 cy=106 r=30 fill=url(#p) /></symbol>
+<symbol id=skull viewBox="0 0 300 320"><g stroke=url(#sk) stroke-width=34 stroke-linecap=round><path d="M40 225L260 300M260 225L40 300"/></g><path d="M150 10C62 10 22 72 26 138c2 40 22 58 48 72v36c0 12 8 20 20 20h112c12 0 20-8 20-20v-36c26-14 46-32 48-72C278 72 238 10 150 10z" fill=url(#sk) /><ellipse cx=98 cy=140 rx=36 ry=40 fill="#21163a"/><ellipse cx=202 cy=140 rx=36 ry=40 fill="#21163a"/><circle cx=108 cy=128 r=10 fill="#36E6A5"/><circle cx=212 cy=128 r=10 fill="#36E6A5"/><path d="M150 176l-16 30h32z" fill="#21163a"/><path d="M122 232v32M150 232v32M178 232v32" stroke="#21163a" stroke-width=9 stroke-linecap=round /></symbol>
+<symbol id=star viewBox="0 0 100 100"><path d="M50 0C55 36 64 45 100 50 64 55 55 64 50 100 45 64 36 55 0 50 36 45 45 36 50 0z"/></symbol>
+<symbol id=uk viewBox="0 0 60 40"><rect width=60 height=40 fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width=8 /><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width=3 /><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width=13 /><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width=8 /></symbol>
+<symbol id=de viewBox="0 0 60 40"><rect width=60 height=14 fill="#111"/><rect y=13.3 width=60 height=14 fill="#d00"/><rect y=26.6 width=60 height=13.4 fill="#FFCE00"/></symbol>
+</defs></svg>
+<div id=root></div><div id=cap class=a></div>
+<script>
+const R=document.getElementById('root'),D=19.6;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),pr=(t,a,d)=>cl((t-a)/d),lerp=(a,b,x)=>a+(b-a)*x;
+const out=x=>1-(1-x)**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,back=x=>x<=0?0:x>=1?1:1+2.9*(x-1)**3+1.9*(x-1)**2;
+const bnc=x=>{const n=7.5625,d=2.75;if(x<1/d)return n*x*x;if(x<2/d)return n*(x-=1.5/d)*x+.75;if(x<2.5/d)return n*(x-=2.25/d)*x+.9375;return n*(x-=2.625/d)*x+.984375};
+const el={};
+function E(p,id,html,css=''){const e=document.createElement('div');e.className='a';e.innerHTML=html;e.style.cssText=css;p.appendChild(e);el[id]=e;return e}
+function S(id,bg,ray){const s=document.createElement('div');s.className='s';s.style.background=bg;R.appendChild(s);el[id]=s;
+ if(ray)E(s,id+'r','',`left:-800px;top:-300px;width:2680px;height:2680px;border-radius:50%;opacity:.16;background:repeating-conic-gradient(${ray} 0 9deg,transparent 9deg 18deg)`);return s}
+const u=(i,w,h,x='')=>`<svg width=${w} height=${h} style="display:block;${x}"><use href=#${i} /></svg>`;
+const fl=(i,w)=>`<svg width=${w} height=${w*2/3} viewBox="0 0 60 40" style="border-radius:${w*.12}px;display:inline-block;vertical-align:middle"><use href=#${i} /></svg>`;
+const T=(id,x=0,y=0,s=1,r=0,o=1,sy=s)=>{const e=el[id];e.style.transform=`translate(${x}px,${y}px) rotate(${r}deg) scale(${s},${sy})`;e.style.opacity=o};
+const im=(n,w)=>`<img src=${n}.png width=${w} style="display:block">`;
+const dk='#21163a';
+// S1
+let s=S('s1','radial-gradient(circle at 50% 50%,#8d3dff,#6a1fe6)','#fff');
+E(s,'t1','Você aceitaria<br>um <span style="color:#FFDC38">Gift</span>?','top:250px;width:1080px;text-align:center;font-size:132px;line-height:1.04;color:#fff;text-shadow:0 10px 0 #3c0c94');
+E(s,'sh1','','left:200px;top:1335px;width:680px;height:56px;border-radius:50%;background:#2a0670;filter:blur(20px);opacity:.6');
+E(s,'c1',im('wave',930),'left:20px;top:590px;transform-origin:35% 100%');
+E(s,'b1',`<div style="position:relative;width:360px;height:380px"><div style="position:absolute;top:120px;left:20px">${u('box',320,240)}</div><div style="position:absolute;top:0;left:4px">${u('lid',352,168)}</div><div style="position:absolute;top:200px;left:62px;width:236px;background:#fff;border-radius:18px;font-size:86px;text-align:center;color:${dk};transform:rotate(-4deg);box-shadow:0 6px 0 #0003;line-height:1.15">GIFT</div></div>`,'left:640px;top:1020px;transform-origin:50% 100%');
+E(s,'n1','Lingo',`left:70px;top:1040px;background:#FFDC38;color:${dk};border-radius:40px;font-size:62px;padding:8px 34px 12px;box-shadow:0 8px 0 #3c0c94`);
+// S2
+s=S('s2','radial-gradient(circle at 50% 50%,#ffe65c,#ffd21f)','#fff');
+E(s,'k2',`<div style="font-size:52px;font-weight:600;margin-bottom:12px">${fl('uk',84)}&nbsp; em inglês</div><div style="font-size:150px;line-height:1">gift</div><div id=k2b style="font-size:78px;color:#5b1fc4">= presente</div>`,`left:190px;top:235px;width:700px;background:#fff;color:${dk};border-radius:50px;padding:34px 20px 40px;text-align:center;box-shadow:0 16px 0 #0002`);
+E(s,'sh2','','left:180px;top:1345px;width:720px;height:50px;border-radius:50%;background:#a87800;filter:blur(20px);opacity:.6');
+E(s,'c2',im('avatar',640),'left:220px;top:690px');
+E(s,'b2',u('box',460,345),'left:310px;top:1040px;transform-origin:50% 100%');
+E(s,'l2',u('lid',506,242),'left:287px;top:845px');
+const cc=['#7843FF','#36E6A5','#ff5fa2','#ffffff','#171721'],rnd=i=>{const v=Math.sin(i*127.1+3.7)*43758.5;return v-Math.floor(v)};
+for(let i=0;i<60;i++)E(s,'f'+i,'',`left:530px;top:1030px;width:${18+rnd(i)*20}px;height:${14+rnd(i+99)*26}px;border-radius:${i%3?6:30}px;background:${cc[i%5]}`);
+// S3
+s=S('s3','radial-gradient(circle at 50% 50%,#5effc0,#36E6A5)','#fff');
+E(s,'t3',`Mas, em<br>alemão…`,`top:250px;width:1080px;text-align:center;font-size:150px;line-height:1.02;color:${dk}`);
+E(s,'sh3','','left:260px;top:1350px;width:560px;height:50px;border-radius:50%;background:#0c7a50;filter:blur(20px);opacity:.6');
+E(s,'c3',`<div style="position:relative;width:1312px;height:973px"><div class=a id=fg style="left:826px;top:236px;transform-origin:0 100%">${im('flag',342)}</div><div class=a>${im('thinknf',1312)}</div></div>`,'left:-15px;top:397px;transform-origin:39% 93%');
+el.fg=document.getElementById('fg');
+for(let i=0;i<3;i++)E(s,'q'+i,'?',`left:${110+i*85}px;top:${730-i*55}px;font-size:${120-i*12}px;color:#5b1fc4`);
+// S4
+s=S('s4','radial-gradient(circle at 50% 55%,#3a2468,#171721)','#36E6A5');
+E(s,'k4',`<div style="font-size:52px;font-weight:600;margin-bottom:12px">${fl('de',84)}&nbsp; em alemão</div><div style="font-size:138px;line-height:1">das <span style="color:#d3123a">G</span>ift</div>`,`left:190px;top:205px;width:700px;background:#fff;color:${dk};border-radius:50px;padding:32px 20px 36px;text-align:center;box-shadow:0 16px 0 #0005`);
+E(s,'v4','= VENENO!',`z-index:5;top:500px;width:1080px;text-align:center;font-size:150px;color:#36E6A5;-webkit-text-stroke:22px #171721;paint-order:stroke fill`);
+E(s,'c4',im('shock',1010),'left:-85px;top:572px;transform-origin:42% 100%');
+E(s,'g4','','left:560px;top:760px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,#36E6A5cc,#36E6A500 68%)');
+for(let i=0;i<9;i++)E(s,'m'+i,'',`left:760px;top:1080px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8dffd3,#1fb981);`);
+E(s,'x4',u('skull',330,352),'left:655px;top:790px');
+E(s,'b4',`<div style="position:relative">${u('box',350,262)}<div style="position:absolute;top:92px;left:62px;width:226px;background:#fff;border-radius:18px;font-size:82px;text-align:center;color:${dk};transform:rotate(-4deg);line-height:1.15">Gift</div></div>`,'left:640px;top:1110px;transform-origin:50% 100%');
+// S5
+s=S('s5','radial-gradient(circle at 50% 50%,#ffe65c,#ffd21f)','#fff');
+E(s,'t5','Pergunte o idioma<br>antes de aceitar!',`top:235px;width:1080px;text-align:center;font-size:104px;line-height:1.08;color:${dk}`);
+E(s,'sh5','','left:200px;top:1345px;width:600px;height:50px;border-radius:50%;background:#a87800;filter:blur(20px);opacity:.6');
+E(s,'c5',im('giftnf',1240),'left:-60px;top:530px;transform-origin:42% 90%');
+for(let i=0;i<2;i++)E(s,'d'+i,`<svg width=60 height=80 viewBox="0 0 60 80"><path d="M30 0C45 30 58 42 58 54a28 26 0 01-56 0C2 42 15 30 30 0z" fill="#2aa8ff"/><path d="M16 50a14 14 0 0010 16" stroke="#fff" stroke-width=6 fill=none stroke-linecap=round /></svg>`,`left:${90+i*70}px;top:${730-i*70}px`);
+E(s,'k5',`<div style="font-size:38px;font-weight:600;line-height:1.1">${fl('de',56)}&nbsp; “presente” em alemão:</div><div style="font-size:78px;line-height:1.15;color:#5b1fc4">das Geschenk</div>`,`left:255px;top:478px;width:570px;background:#fff;color:${dk};border-radius:36px;padding:20px 14px;text-align:center;box-shadow:0 12px 0 #0002;z-index:3`);
+// S6
+s=S('s6','radial-gradient(circle at 50% 42%,#8a29ff,#8824fc 60%)','#fff');
+E(s,'lb','','left:-60px;top:930px;width:1200px;height:470px;border-radius:50%;background:radial-gradient(closest-side,#8824fc 78%,#8824fc00)');
+E(s,'c6',im('avatar',820),'left:130px;top:210px');
+E(s,'z6',u('star',200,200,'fill:#fff'),'left:610px;top:480px');
+for(let i=0;i<6;i++)E(s,'y'+i,u('star',90,90,`fill:${['#FFDC38','#36E6A5'][i%2]}`),`left:${[70,900,110,890,60,930][i]}px;top:${[330,300,860,900,600,620][i]}px`);
+E(s,'lg',`<img src=logo.png width=940 style="display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in">`,'left:70px;top:1010px');
+E(s,'at','@fluentinho.oficial',`left:190px;top:1270px;width:700px;background:#FFDC38;color:${dk};border-radius:60px;font-size:64px;padding:16px 0 20px;text-align:center;box-shadow:0 10px 0 #4b0a8a`);
+const C=[[.4,3,[['Você',.08],['aceitaria',.4],['um',1.2],['Gift?',1.6]]],[3.1,6.6,[['Em',.13],['inglês,',.24],['gift',.96],['significa',1.64],['presente!',2.24]]],[6.75,9.2,[['Mas,',.24],['em',1.2],['alemão…',1.56]]],[9.3,12.7,[['Das',.07],['Gift',.4],['significa…',1.12],['VENENO!',2.4]]],[12.75,16.6,[['Melhor',.96],['perguntar',1.36],['o',1.8],['idioma',1.96],['antes',2.44],['de',2.64],['aceitar!',2.8]]],[16.75,19.6,[['Mais',.16],['um',.48],['neurônio',.64],['desbloqueado!',1.24]]]];
+const st=[0,3,6.6,9.2,12.7,16.6,99],cap=document.getElementById('cap');
+window.render=(t,nocap)=>{
+ for(let i=0;i<6;i++){const e=el['s'+(i+1)],on=t>=st[i]&&t<st[i+1]+.25;e.style.display=on?'block':'none';if(!on)continue;
+  const p=i?io(pr(t,st[i],.25)):1;e.style.clipPath=`circle(${p*1250}px at 540px 1000px)`;T('s'+(i+1)+'r',0,0,1,t*14,i==3?.1:i==5?.14:.3)}
+ const bob=(f=2.2)=>Math.sin(t*Math.PI*f);
+ let p,q;
+ // 1
+ T('t1',0,0,1+.03*Math.sin(t*5)+.08*(1-out(pr(t,0,.3))));
+ const land=t>1.3?Math.exp(-(t-1.3)*6)*Math.cos((t-1.3)*22):0;
+ T('c1',0,-14*Math.abs(bob()),1+.02*bob()+.03*land,4*Math.sin(t*6),1,1-.02*bob()-.06*land);
+ T('b1',0,lerp(-1500,0,pr(t,.85,.45)**2),1+.16*land,0,1,1-.2*land);T('sh1');T('n1',0,0,t<.1?1:1+.04*Math.sin(t*6),-7);
+ // 2
+ T('k2',0,0,back(pr(t,3.1,.4)));p=back(pr(t,5.3,.3));document.getElementById('k2b').style.transform=`scale(${.85+.15*p})`;document.getElementById('k2b').style.opacity=pr(t,5.3,.12);
+ const o=pr(t,3.95,.5),w=t<3.95?Math.sin(t*60)*5*pr(t,3.3,.5):0;
+ T('b2',w,0,1,0,1,1-.12*(t>3.95?Math.exp(-(t-3.95)*7)*Math.cos((t-3.95)*20):0));T('l2',w+lerp(0,420,o),lerp(0,-900,out(o)),1,o*200,1-pr(t,4.3,.15));
+ q=back(pr(t,3.95,.45));T('c2',0,lerp(150,0,q)-12*Math.abs(bob())*(o>=1),lerp(.5,1,cl(q,0,1)),5*Math.sin(t*6),t>3.95?1:0);T('sh2');
+ for(let i=0;i<60;i++){const d=t-3.97,a=-Math.PI/2+(rnd(i+7)-.5)*2.3,v=900+rnd(i+31)*1300;d<0?T('f'+i,0,0,0):T('f'+i,Math.cos(a)*v*d*.8,Math.sin(a)*v*d+1100*d*d,1,d*500*(rnd(i+5)-.5),1-pr(d,2,.5))}
+ // 3
+ T('t3',0,0,back(pr(t,6.85,.35)));T('c3',0,lerp(900,0,out(pr(t,6.65,.4))),.8+.01*bob(1.2),2.5*Math.sin(t*2.5),1,.8-.01*bob(1.2));T('sh3');
+ p=back(pr(t,8.0,.4));el.fg.style.transform=`rotate(${lerp(70,7,p)+4*Math.sin(t*7)*(p>=1)}deg) scale(${p})`;
+ for(let i=0;i<3;i++)T('q'+i,0,10*Math.sin(t*4+i),back(pr(t,7.2+i*.2,.3)),-14+i*12);
+ // 4
+ const h=11.7,dt=t-h,sk=dt>0?Math.exp(-dt*5)*Math.sin(dt*70):0;
+ if(t>=9.2)el.s4.style.transform=`translate(${sk*26}px,${sk*16}px) scale(${1+.06*Math.exp(-Math.max(dt,0)*3)*(dt>0)})`;
+ T('k4',0,0,back(pr(t,9.3,.35)));T('v4',0,0,dt<0?0:lerp(2.2,1.02,out(pr(dt,0,.22)))+.02*Math.sin(t*9),-3,dt<0?0:1);
+ T('c4',dt>0?-25*out(pr(dt,0,.25)):lerp(-700,0,out(pr(t,9.25,.4))),dt>0?-50*Math.sin(Math.PI*pr(dt,0,.35)):0,.87,dt>0?-6*out(pr(dt,0,.2))+2*Math.sin(t*30):1.5*Math.sin(t*8));
+ p=back(pr(t,9.5,.35));const tr=t>10.5&&dt<0?Math.sin(t*70)*7*pr(t,10.5,1):0;T('b4',tr,0,p);
+ T('g4',0,0,dt<0?.3*pr(t,10.3,1):1+.08*Math.sin(t*6),0,dt<0?.5*pr(t,10.3,1):.9);
+ for(let i=0;i<9;i++){const c=((t*.55+i/9)%1),k=pr(t,10.2,.8);T('m'+i,Math.sin(i*2.1+t*2)*110*c-10,-430*c,(.3+.7*c)*(dt>0?1.1:.6)*k,0,(1-c)*.75*k)}
+ p=back(pr(dt,-.02,.35));T('x4',8*Math.sin(t*5),lerp(330,0,p)+12*Math.sin(t*6),p,6*Math.sin(t*5),dt<-.02?0:1);
+ // 5
+ T('t5',0,0,back(pr(t,12.8,.35)));p=io(pr(t,15.75,.85));const j=Math.sin(t*38)*3;
+ T('c5',lerp(-1000,0,out(pr(t,12.75,.45)))+j+p*1050,-Math.abs(Math.sin(t*9))*10,.86,2.5*Math.sin(t*4.5));T('sh5',p*1050);
+ for(let i=0;i<2;i++){const c=(t*1.3+i*.5)%1;T('d'+i,-40*c,-50*c+60*c*c,.6+.5*c,-35,t<13.2?0:1-c*c)}
+ T('k5',0,14*Math.sin(t*3)*0,back(pr(t,14.85,.35)),-2);
+ // 6
+ T('c6',0,lerp(900,0,back(pr(t,16.65,.5)))-10*Math.abs(bob()),1,4*Math.sin(t*4));
+ q=pr(t,17.3,.75);T('z6',lerp(-330,60,io(q)),lerp(60,-40,q),1.5*Math.sin(Math.PI*q),q*180);
+ for(let i=0;i<6;i++)T('y'+i,0,8*Math.sin(t*3+i),back(pr(t,17.35+i*.07,.3))*(1+.15*Math.sin(t*6+i*2)),12*Math.sin(t*2+i));
+ T('lg',0,0,back(pr(t,17.0,.4)));T('at',0,0,back(pr(t,18.05,.35))*(1+.02*Math.sin(t*8)));
+ // caption: 3 e 6 seguem acima do rodape
+ let L=C.find((c,i)=>t>=st[i]&&t<st[i+1]);cap.innerHTML='';
+ if(!nocap&&L&&t>=L[0])L[2].forEach((w,i)=>{const a=L[0]+w[1],n=L[2][i+1]?L[0]+L[2][i+1][1]:1e9,on=t>=a-.03&&t<n-.03,e=document.createElement('span');e.className='w';e.textContent=w[0];
+  e.style.opacity=t>=a-.03?1:.0;if(on)e.style.color=w[0]=='VENENO!'?'#36E6A5':'#FFDC38';e.style.transform=`scale(${on?1+.05*(1-pr(t,a,.18)):1})`;cap.appendChild(e)});
+};
+</script>
