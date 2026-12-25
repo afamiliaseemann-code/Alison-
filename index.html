@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seemann Store &amp; Livros</title>
+<meta name="claude:search" content="Site de uma loja de presentes de Natal com cestas, kits e brindes personalizados com a logo da empresa, e uma estante com os livros do autor. O visitante filtra os produtos, monta um orçamento com quantidades e envia tudo de uma vez pelo WhatsApp. Visual natalino em verde-pinheiro, vinho e dourado, com fotos dos produtos e capas dos livros.">
+<meta name="description" content="Cestas de Natal, kits e brindes personalizados com a sua logo em Navegantes e Barra Velha (SC). Monte seu orçamento e envie pelo WhatsApp. Conheça também os livros de Alison Alan Seemann.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seemann Store · Presentes de Natal personalizados">
+<meta property="og:description" content="Cestas, kits e brindes com a logo da sua empresa. Monte o orçamento e envie pelo WhatsApp.">
+<meta property="og:image" content="https://seemannstore.com.br/marca.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, generous, shop-window at Christmas; short sentences, prices always visible.
+   IDEA: a gift tag tied to a wrapped present: every card carries a little tag with price and minimum order.
+   PICTURE: hero collage of three real product photos fanned like gifts under a pine-green night, with gold tags.
+   COLOUR and TYPE: pine #12382b dominant, wine #8c2f45 accent from the logo, gold #e7b85c spark; DM Serif Display + Figtree.
+   LAYOUT: sticky header, full-bleed pine hero, catalogue with filters and a quote bag, books shelf, about, footer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fffdfb,#14110f);--soft:light-dark(#f8efec,#1e1917);--card:light-dark(#fff,#221c1a);
+--ink:light-dark(#2a1c1b,#f5ece8);--muted:light-dark(#6d5753,#c4b3ae);--line:light-dark(#ecdcd7,#3a302d);
+--pine:#12382b;--pine2:#0c2a20;--wine:light-dark(#8c2f45,#e58aa0);--wineBg:#8c2f45;--gold:#e7b85c;--zap:#1f7a4d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:23px;line-height:1.15}
+p{margin:0}
+.wrap{width:min(1240px,100% - 2*max(5vw,16px));margin-inline:auto}
+.band{padding-block:clamp(48px,7vw,96px)}
+.lede{color:var(--muted);max-width:60ch;margin-top:14px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.gold{background:var(--gold);color:#2a1c10}.btn.ghost{border-color:#ffffff66;color:#fff;background:none}
+.btn.zap{background:var(--zap);color:#fff}.btn.wine{background:var(--wineBg);color:#fff}
+.btn.line{border-color:var(--line);color:var(--ink);background:var(--card)}
+.btn svg{width:20px;height:20px;flex:none}
+.promo-ebook{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px;border-radius:20px;background:linear-gradient(135deg,var(--pine),var(--pine2));color:#fff;border:2px solid var(--gold);box-shadow:0 10px 30px #0003}
+.promo-ebook .tag{display:inline-block;background:var(--gold);color:#2a1c10;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.promo-ebook h3{font-size:clamp(22px,3vw,30px);margin:8px 0 4px;color:#fff}.promo-ebook h3 b{color:var(--gold)}
+.promo-ebook p{margin:0;opacity:.88}.promo-ebook .btn{background:#25d366;color:#06301b;font-size:17px;min-height:52px;padding:12px 26px;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #25d36699}60%{box-shadow:0 0 0 12px #25d36600}}
+@media (prefers-reduced-motion:reduce){.promo-ebook .btn{animation:none}}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"DM Serif Display",serif;font-size:22px;margin-right:auto}
+.brand img{width:42px;height:42px;border-radius:50%}
+.brand small{display:block;font:600 12px Figtree,sans-serif;color:var(--wine);margin-top:-2px}
+nav{display:flex;gap:22px}nav a{text-decoration:none;font-weight:600}nav a:hover{color:var(--wine)}
+.top .btn{min-height:42px;padding:8px 16px}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% 20%,#2c5a45 0,transparent 60%),radial-gradient(600px 400px at 0 100%,#5b1f2e88 0,transparent 70%),var(--pine);color:#fff;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:46px 46px;opacity:.07}
+.heroin{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(44px,6vw,84px);position:relative}
+.kicker{color:var(--gold);font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px}
+.hero h1{font-size:clamp(42px,6.2vw,76px);margin-top:14px}.hero h1 em{color:var(--gold)}
+.hero .lede{color:#e6efe9}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.perks{display:flex;flex-wrap:wrap;gap:10px 26px;margin:34px 0 0;padding:0;list-style:none;color:#dfe9e3;font-size:15px}
+.perks li{display:flex;align-items:center;gap:8px}.perks svg{width:18px;color:var(--gold)}
+.collage{position:relative;height:clamp(340px,40vw,500px)}
+.ph{position:absolute;margin:0;background:#fff;padding:10px 10px 0;border-radius:6px;box-shadow:0 30px 60px -20px #000a,0 2px 0 #fff3 inset;width:52%}
+.ph img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:3px}
+.ph figcaption{color:#3a2a26;font:400 17px "DM Serif Display",serif;padding:8px 4px 10px}
+.ph:nth-child(1){left:0;top:12%;transform:rotate(-7deg)}
+.ph:nth-child(2){left:24%;top:0;z-index:2;transform:rotate(2deg);width:56%}
+.ph:nth-child(3){right:0;top:22%;transform:rotate(8deg)}
+.tagp{position:absolute;z-index:3;background:var(--gold);color:#2a1c10;font-weight:700;padding:8px 14px 8px 22px;border-radius:4px 12px 12px 4px;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%);box-shadow:0 8px 20px #0005;white-space:nowrap}
+.tagp small{display:block;font-weight:500;font-size:12px}
+.t1{left:4%;bottom:4%}.t2{right:2%;bottom:14%}
+@media (prefers-reduced-motion:no-preference){.ph{animation:drop .9s cubic-bezier(.2,.8,.2,1) both}.ph:nth-child(2){animation-delay:.12s}.ph:nth-child(3){animation-delay:.24s}
+@keyframes drop{from{opacity:0;translate:0 40px}}}
+/* catalogue */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Figtree,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative;transition:box-shadow .2s}
+.card:hover{box-shadow:0 18px 40px -22px #5b1f2e66}
+.card .img{aspect-ratio:1;background:var(--soft);overflow:hidden}
+.card .img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.card:hover .img img{transform:scale(1.04)}
+.badge{position:absolute;top:12px;left:12px;background:var(--wineBg);color:#fff;font-size:13px;font-weight:700;padding:4px 11px;border-radius:999px}
+.badge.logo{left:auto;right:12px;background:var(--pine)}.badge{z-index:2}
+button.img{display:block;width:100%;border:0;padding:0;cursor:zoom-in;position:relative}
+.more{position:absolute;left:12px;bottom:12px;background:#000b;color:#fff;font:700 13px Figtree,sans-serif;padding:6px 12px;border-radius:999px;pointer-events:none}
+#gal{width:min(760px,100% - 16px);background:#0c1a14;color:#fff}
+#gal .dh{border-color:#ffffff22}#gal .dh button{background:#ffffff1a;color:#fff}
+.gs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#000}
+.gs>*{flex:0 0 100%;scroll-snap-align:center;height:min(70vh,640px);display:grid;place-items:center}
+.gs>*{overflow:hidden;position:relative}.gs img,.gs video{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;display:block;background:#000}
+.gnav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px}
+.gnav button{width:46px;height:46px;border-radius:50%;border:0;background:#ffffff1a;color:#fff;font-size:22px;cursor:pointer}
+.dots{display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:#ffffff44}.dots i.on{background:var(--gold)}
+.gf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:4px 18px 20px}
+.gf b{color:var(--gold);font-size:20px;white-space:nowrap}
+.gs img{transition:transform .25s ease;transform-origin:center;touch-action:pan-x;cursor:zoom-in;user-select:none;-webkit-user-drag:none}
+.gs img.zm{transition:none;cursor:grab;touch-action:none}.gs img.zm.an{transition:transform .25s ease}
+.gs.lock{overflow-x:hidden}
+.gcount{position:absolute;top:10px;right:12px;z-index:3;background:#000a;color:#fff;font:700 13px Figtree,sans-serif;padding:5px 11px;border-radius:999px;pointer-events:none}
+.ghint{font-size:13px;color:#cfe0d7;text-align:center;flex:1}
+.ginfo{padding:2px 18px 6px;color:#e6efe9;font-size:15px;line-height:1.5}.ginfo p{margin:0 0 4px}.ginfo small{color:#cfe0d7}
+.gf .gbtns{display:flex;gap:10px;flex-wrap:wrap}
+.zoomtag{position:absolute;right:12px;bottom:12px;background:#000b;color:#fff;font:700 13px Figtree,sans-serif;padding:6px 10px;border-radius:999px;pointer-events:none;opacity:.85}
+@media(max-width:600px){.gs>*{height:50vh}.gf .gbtns{width:100%}.gf .gbtns .btn{flex:1}.ghint{font-size:12px}#gal .dh{padding:12px 16px}.gnav{padding:8px 14px}.gf .btn{width:100%}}
+.body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body p.d{color:var(--muted);font-size:15px}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;margin-top:auto;padding-top:8px}
+.price b{font-size:22px;color:var(--wine);white-space:nowrap}.price span{color:var(--muted);font-size:14px;white-space:nowrap}
+.tiers{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.buy{display:flex;gap:8px;align-items:center;margin-top:6px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;height:46px}
+.qty button{width:40px;height:100%;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer;border-radius:999px}
+.qty input{width:44px;text-align:center;border:0;background:none;color:var(--ink);font:600 16px Figtree,sans-serif;-moz-appearance:textfield}
+.qty input::-webkit-inner-spin-button{appearance:none}
+.buy .btn{flex:1;padding-inline:12px;min-height:46px;font-size:15px}
+.added{background:var(--pine)!important}
+.note{color:var(--muted);font-size:14px;margin-top:22px}
+/* steps & catalogue band */
+.soft{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.step{background:var(--card);border-radius:18px;padding:24px;border:1px solid var(--line)}
+.step svg{width:40px;height:40px;color:var(--wine);margin-bottom:12px}
+.step p{color:var(--muted);margin-top:8px}
+a.step{display:flex;flex-direction:column;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .2s,transform .2s,box-shadow .2s}
+a.step:hover{border-color:var(--wine);transform:translateY(-3px);box-shadow:0 18px 40px -24px #5b1f2e88}
+.step .go{margin-top:auto;padding-top:14px;font-weight:700;color:var(--wine)}
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(48px,6vw,80px);background:var(--wineBg);color:#fff;border-radius:24px;padding:clamp(22px,4vw,48px);overflow:hidden}
+.cat img{border-radius:12px;box-shadow:0 24px 50px -18px #000b;transform:rotate(-2deg)}
+.cat p{color:#f6dfe5;margin:12px 0 22px}.cat .acts{margin-top:0}
+.cat .btn.ghost{border-color:#ffffff88}
+/* books */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.shelfwrap{position:relative}
+.shelf{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 26px;scrollbar-width:thin}
+.book{flex:0 0 clamp(160px,17vw,200px);scroll-snap-align:start;text-decoration:none}
+.book img{aspect-ratio:2/3;object-fit:cover;width:100%;border-radius:4px 10px 10px 4px;box-shadow:-6px 0 0 -2px #0002 inset,0 16px 30px -14px #000a;background:var(--soft);transition:transform .25s}
+.book:hover img{transform:translateY(-6px) rotate(-1deg)}
+.book h3{font-size:19px;margin-top:14px}.book p{color:var(--muted);font-size:14px;margin-top:4px}
+.book .lk{display:inline-block;margin-top:8px;font-weight:700;color:var(--wine);font-size:14px}
+.ebook{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.about .lede{margin-bottom:22px}
+.links{display:grid;gap:12px;margin-top:22px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--card);font-weight:600}
+.links a span{color:var(--muted);font-weight:400;font-size:14px}
+.links a:hover{border-color:var(--wine)}
+footer{background:var(--pine2);color:#cfe0d7;padding-block:40px 110px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}footer a{color:#fff}
+/* quote bag */
+.bag{position:fixed;z-index:30;left:50%;bottom:18px;translate:-50% 0;display:flex;align-items:center;gap:14px;background:var(--pine);color:#fff;border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 16px 40px -10px #000a;max-width:calc(100% - 24px);transition:translate .3s}
+.bag[hidden]{display:flex;translate:-50% 160%}
+.bag .btn{min-height:44px}
+.bag b{white-space:nowrap}
+.fab{position:fixed;z-index:29;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 10px 30px -6px #000a}
+.fab svg{width:30px;color:#fff}
+body.hasbag .fab{bottom:86px}@media(min-width:901px){.fab{display:none}}
+dialog{border:0;border-radius:22px;padding:0;width:min(560px,100% - 24px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px #0008}
+dialog::backdrop{background:#0c1a14aa;backdrop-filter:blur(3px)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.dh button{width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);font-size:22px;cursor:pointer}
+.db{padding:18px 22px;max-height:60vh;overflow:auto}
+.li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.li img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.li small{color:var(--muted);display:block}
+.li button{border:0;background:none;color:var(--wine);font:600 14px Figtree;cursor:pointer;min-height:44px}
+.tot{display:flex;justify-content:space-between;padding:14px 0 4px;font-weight:700}.tot span{color:var(--wine);white-space:nowrap}
+.fine{font-size:13.5px;color:var(--muted)}
+label{display:block;font-weight:600;font-size:14px;margin-top:14px}
+.db input,.db textarea{width:100%;margin-top:6px;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px Figtree,sans-serif}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.df{padding:16px 22px 22px}.df .btn{width:100%}
+@media(max-width:900px){nav{display:none}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.heroin,.cat,.about{grid-template-columns:minmax(0,1fr)}.collage{height:min(92vw,420px)}.about img{max-height:440px}.top .btn span{display:none}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.body{padding:12px}.card h3{font-size:18px}.body p.d,.tiers{display:none}.price b{font-size:18px}.buy{flex-direction:column;align-items:stretch}.qty{justify-content:space-between}.qty input{flex:1}.badge.logo{display:none}.row2{grid-template-columns:minmax(0,1fr)}.bag{padding-left:16px;gap:8px;font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="#inicio"><img src="marca.webp" alt=""><span>Seemann Store<small>Presentes &amp; Livros</small></span></a>
+  <nav aria-label="Menu principal"><a href="#presentes">Presentes</a><a href="#como">Como pedir</a><a href="#livros">Livros</a><a href="#sobre">Quem somos</a><a href="/achados/">Achadinhos</a></nav>
+  <a class="btn zap" href="https://wa.me/5547992231312?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Seemann%20Store." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg><span>WhatsApp</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap heroin">
+  <div>
+    <p class="kicker"><svg width="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.5 2.3 7L12 16l-6.3 4.4 2.3-7-6-4.5h7.6z"/></svg>Natal 2026 · Navegantes e Barra Velha, SC</p>
+    <h1>Presentes de Natal com a <em>cara da sua empresa</em></h1>
+    <p class="lede">Cestas, kits e brindes montados à mão, com a sua logo, o seu nome ou uma mensagem especial. Para clientes, equipes e quem você ama.</p>
+    <div class="acts"><a class="btn gold" href="#presentes">Ver presentes e preços</a><a class="btn ghost" href="#livros">Conhecer os livros</a></div>
+    <ul class="perks">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l5 5L20 6"/></svg>Personalizado com sua logo</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l5 5L20 6"/></svg>Brindes a partir de R$ 4,99</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l5 5L20 6"/></svg>Orçamento rápido no WhatsApp</li>
+    </ul>
+  </div>
+  <div class="collage" aria-hidden="true">
+    <figure class="ph"><img src="produtos/caneca-de-natal.webp" alt=""><figcaption>Caneca de Natal</figcaption></figure>
+    <figure class="ph"><img src="produtos/caixa-termica-12l.webp" alt="" fetchpriority="high"><figcaption>Caixa térmica com sua logo</figcaption></figure>
+    <figure class="ph"><img src="produtos/cesta-gourmet.webp" alt=""><figcaption>Cesta Gourmet</figcaption></figure>
+    <div class="tagp t1">R$ 39,90<small>caneca, a partir de 3 un.</small></div>
+    <div class="tagp t2">R$ 179,90<small>caixa térmica 12 L</small></div>
+  </div>
+</div></section>
+
+<section class="band" id="presentes"><div class="wrap">
+  <div class="head">
+    <div><h2>Presentes de Natal</h2><p class="lede">Escolha os itens e as quantidades, e envie o orçamento completo de uma vez pelo WhatsApp.</p></div>
+    <div class="chips" role="group" aria-label="Filtrar presentes" id="chips"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Valores do catálogo de Natal. Disponibilidade e prazo de entrega são confirmados no WhatsApp.</p>
+</div></section>
+
+<section class="band soft" id="como"><div class="wrap">
+  <h2>Como pedir</h2>
+  <div class="steps">
+    <a class="step" href="#presentes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-7-4-6-1s6 1 6 1zm0 0c2-4 7-4 6-1s-6 1-6 1z"/></svg><h3>Escolha os presentes</h3><p>Adicione ao orçamento os itens que quiser, já com a quantidade.</p><span class="go">Ver presentes →</span></a>
+    <a class="step" id="step2" href="https://wa.me/5547992231312"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 7l3 3"/></svg><h3>Conte o que personalizar</h3><p>Envie a logo, o nome ou a mensagem e a data em que precisa receber.</p><span class="go" id="go2">Enviar pelo WhatsApp →</span></a>
+    <a class="step" id="step3" href="https://wa.me/5547992231312?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Seemann%20Store%20e%20gostaria%20de%20um%20or%C3%A7amento."><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg><h3>Receba pelo WhatsApp</h3><p>Confirmamos valores, prazo e entrega em Navegantes, Barra Velha e região.</p><span class="go">Chamar no WhatsApp →</span></a>
+  </div>
+  <div class="cat">
+    <img src="catalogo/page-01.webp" alt="Capa do Catálogo de Natal Seemann Store" loading="lazy">
+    <div>
+      <h2>Catálogo de Natal completo</h2>
+      <p>17 páginas com cestas, brindes, valores e quantidades mínimas. Outras cestas estão no catálogo do WhatsApp.</p>
+      <div class="acts">
+        <a class="btn gold" href="https://seemannstore.jhow-alison.chatgpt.site/catalogo/seemann-store-natal.pdf">Ver catálogo em PDF</a>
+        <a class="btn ghost" href="https://wa.me/c/554792231312">Catálogo no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="livros"><div class="wrap">
+  <div class="head">
+    <div><h2>Livros de Alison Alan Seemann</h2><p class="lede">História de cidades do Brasil e do mundo, fé e vida cristã. Livros impressos na UICLAP e alguns e-books no Clube de Autores.</p></div>
+    <div class="arrows"><button type="button" id="prev" aria-label="Livros anteriores">‹</button><button type="button" id="next" aria-label="Próximos livros">›</button></div>
+  </div>
+  <div class="tabs" role="group" aria-label="Coleções" id="tabs"></div>
+  <p class="lede" id="shelfnote" style="margin:-8px 0 18px"></p>
+  <div class="shelf" id="shelf" tabindex="0" aria-label="Estante de livros"></div>
+  <a class="btn line" href="https://bio.uiclap.com/ALISONSEEMANN">Ver todos no perfil da UICLAP</a>
+  <div class="promo-ebook">
+    <div><span class="tag">Promoção</span><h3>Qualquer e-book por <b>R$ 10</b></h3><p>Escolha o livro e receba o e-book direto no seu WhatsApp.</p></div>
+    <a class="btn zap" href="https://wa.me/5547992231312?text=Ol%C3%A1%21%20Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20de%20e-book%20por%20R%24%2010.%20Qual%20livro%20est%C3%A1%20dispon%C3%ADvel%3F"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg><span>Quero meu e-book por R$ 10</span></a>
+  </div>
+</div></section>
+
+<section class="band soft" id="sobre"><div class="wrap about">
+  <img src="sol-e-alison.webp" alt="Sol e Alison juntos, olhando um para o outro" loading="lazy">
+  <div>
+    <h2>Sol e Alison, por trás da Seemann Store</h2>
+    <p class="lede">Cada cesta, laço e tag é preparado por nós, em Navegantes e Barra Velha. Alison também escreve livros sobre a história das cidades e sobre fé.</p>
+    <div class="links">
+      <a href="https://wa.me/c/554792231312">Catálogo no WhatsApp <span>(47) 99223-1312</span></a>
+      <a href="https://www.instagram.com/seemann_store/">Instagram <span>@seemann_store</span></a>
+      <a href="https://bio.uiclap.com/ALISONSEEMANN">Livros na UICLAP <span>Alison Alan Seemann</span></a>
+      <a href="/achados/">Achadinhos da Sol e Helena <span>ofertas da Shopee para mãe, bebê e casa</span></a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><strong style="color:#fff">Seemann Store</strong> · Navegantes e Barra Velha · SC</p>
+  <p>WhatsApp (47) 99223-1312 · <a href="https://www.instagram.com/seemann_store/">@seemann_store</a> · <a href="/achados/">Achadinhos da Sol e Helena</a></p>
+  <p style="margin-top:12px;font-size:.85em;opacity:.85">© 2026 Seemann Store · Todos os direitos reservados · <span style="white-space:nowrap">CNPJ 69.821.634/0001-01</span></p>
+</div></footer>
+
+<div class="bag" id="bag" hidden role="status"><b id="bagtxt"></b><button class="btn gold" type="button" id="openbag">Ver orçamento</button></div>
+<a class="fab" href="https://wa.me/5547992231312?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Seemann%20Store." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg></a>
+
+<dialog id="gal" aria-labelledby="galt">
+  <div class="dh"><h3 id="galt"></h3><button type="button" id="galx" aria-label="Fechar">×</button></div>
+  <div style="position:relative"><span class="gcount" id="gc"></span><div class="gs" id="gs" tabindex="0"></div></div>
+  <div class="gnav"><button type="button" id="gp" aria-label="Anterior">‹</button><span class="ghint" id="gh">Toque 2x ou use 2 dedos para ampliar</span><button type="button" id="gn" aria-label="Próxima">›</button></div>
+  <div class="dots" id="gd" style="justify-content:center;padding-bottom:8px"></div>
+  <div class="ginfo" id="gi"></div>
+  <div class="gf"><span id="gpr"></span><div class="gbtns"><a class="btn ghost" id="gwa" href="#" style="color:#fff;border-color:#ffffff55">Perguntar no WhatsApp</a><button class="btn gold" type="button" id="gadd">Adicionar ao orçamento</button></div></div>
+</dialog>
+<dialog id="dlg" aria-labelledby="dlgt">
+  <div class="dh"><h3 id="dlgt">Seu orçamento</h3><button type="button" id="closebag" aria-label="Fechar">×</button></div>
+  <div class="db">
+    <div id="items"></div>
+    <div class="tot">Estimativa <span id="total"></span></div>
+    <p class="fine" id="totnote">Valor aproximado pelos preços do catálogo. O valor final é confirmado no WhatsApp.</p>
+    <div class="row2">
+      <div><label for="fnome">Seu nome ou empresa</label><input id="fnome" autocomplete="organization"></div>
+      <div><label for="fdata">Data desejada</label><input id="fdata" type="date"></div>
+    </div>
+    <label for="fobs">Personalização e observações</label>
+    <textarea id="fobs" rows="3" placeholder="Ex.: logo da empresa na tag, entrega em Navegantes"></textarea>
+  </div>
+  <div class="df"><a class="btn zap" id="send" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>Enviar orçamento pelo WhatsApp</a></div>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.7-1.2 2.2 2.2 0 00.2-1.2c-.1-.1-.3-.2-.5-.3z"/></symbol></svg>
+
+<script>
+{
+const WA='5547992231312';
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const tier=(a,b,c)=>q=>q>=100?c:q>=50?b:a;
+// cat: cestas | lembranca ; logo: personalizável
+const P=[
+{id:'buque-cetim',n:'Buquê de 18 rosas de cetim',img:'buque-rosas-cetim',d:'Buquê com 18 rosas de cetim feitas à mão, em até duas cores à sua escolha, embrulhado em papel com borda dourada e laço de cetim. Não murcha: é um presente que dura para sempre.',p:149.9,de:180,promoAte:'2026-12-30',min:1,cat:'pers',logo:0,b:'Promoção relâmpago',m:[{f:'midia/buque-rosas-cetim-foto1.webp',a:'Buquê de 18 rosas de cetim azuis em papel preto com borda dourada e laço azul'}]},
+{id:'buque-cetim-14',n:'Buquê de 14 rosas de cetim',img:'buque-14-rosas-cetim',d:'Buquê com 14 rosas de cetim feitas à mão, em até duas cores à sua escolha, embrulhado em papel com borda dourada. Não murcha: é um presente que dura para sempre.',p:119.9,de:150,promoAte:'2026-12-30',min:1,cat:'pers',logo:0,b:'Promoção relâmpago',m:[{f:'midia/buque-14-rosas-cetim-foto1.webp',a:'Buquê de rosas de cetim vermelhas e brancas em papel branco com borda dourada'}]},
+{id:'buque-cetim-4',n:'Buquê de 4 rosas de cetim com bombons',img:'buque-4-rosas-bombons',d:'Buquê com 4 rosas de cetim feitas à mão, numa cor à sua escolha, com bombons, envelope para mensagem e borboleta decorativa, embrulhado em papel e laço de cetim.',p:70,de:90,promoAte:'2026-12-30',min:1,cat:'pers',logo:0,b:'Promoção relâmpago',m:[{f:'midia/buque-4-rosas-bombons-foto1.webp',a:'Buquê rosa com 4 rosas de cetim, bombons, envelope e borboleta dourada'}]},
+{id:'rosa-cetim',n:'Rosa de cetim',img:'rosa-cetim-unidade',d:'Uma rosa de cetim feita à mão, na cor que você escolher, em cone com laço de cetim. Ótima como lembrancinha e para presentear em datas especiais.',p:9.99,de:15,promoAte:'2026-12-30',min:1,cat:'lembranca',logo:0,b:'Promoção relâmpago',m:[{f:'midia/rosa-cetim-unidade-foto1.webp',a:'Rosa de cetim vermelha em cone de papel com laço de cetim'}]},
+ {id:'cesta-skincare-natal',n:'Cesta Skincare de Natal',img:'cesta-skincare-natal',d:'Cesta oval de madeira de 23 cm com alça, com sabonete líquido facial, protetor solar facial clareador FPS 70, sérum facial multicorretivo clareador, tiara rosa acolchoada, faixa rosa felpuda com laço, presilha de cabelo rosa tipo piranha, 2 munhequeiras rosas felpudas para skincare, caneca natalina de vidro com estampa de Papai Noel, barra de chocolate e 10 bombons. Forrada com papel de seda vermelho, embalada em saco transparente com laço vermelho com detalhes dourados.',p:250,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/cesta-skincare-natal-foto1.webp',a:'Cesta de madeira com itens de skincare rosa, faixa felpuda com laço, presilha e chocolates'},{v:'midia/cesta-skincare-natal-video.mp4',p:'midia/cesta-skincare-natal-video.webp'}]},
+ {id:'premium-natal',n:'Cesta Premium de Natal',img:'cesta-premium-natal',d:'Cesta natalina com mini chocotone, batata em tubo, salgadinho de milho, suco de uva integral, bolinho, pão de mel, caixa de chocolate e mini creme de avelã.',p:169.9,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/cesta-premium-natal-foto1.webp',a:'Cesta de Natal vermelha com panettone, batata, salgadinho, suco, creme de avelã e chocolates'},{f:'midia/cesta-premium-natal-arte.webp',a:'Arte da Cesta Premium de Natal com a lista de itens e o preço'}]},
+{id:'caixa-personalizada',n:'Caixa Personalizada',img:'caixa-personalizada',d:'Caixa presente com laço de cetim, com xícara personalizada com nome ou inicial à sua escolha, barra de chocolate trufada, barra de chocolate, 3 bombons, cartão e enfeites.',p:139.9,min:1,cat:'pers',logo:0,b:'Novo',m:[{f:'midia/caixa-personalizada-foto1.webp',a:'Caixa branca com o nome Tayna, laço pink, xícara com inicial, chocolates e cartão'},{f:'midia/caixa-personalizada-arte.webp',a:'Arte da Caixa Personalizada com a lista de itens e o preço'}]},
+{id:'caixa-gourmet-natal',n:'Caixa Gourmet de Natal',img:'caixa-gourmet-natal',d:'Caixa cartonada estilo envelope com laço e enfeite de Natal, com mini chocotone, cappuccino, bolinho e suquinho de uva integral.',p:89.9,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/caixa-gourmet-natal-foto1.webp',a:'Caixa envelope verde Feliz Natal com chocotone, suco de uva, cappuccino e bolinho'},{f:'midia/caixa-gourmet-natal-arte.webp',a:'Arte da Caixa Gourmet com a lista de itens e o preço'}]},
+{id:'cesta-tudo-amor',n:'Cesta Tudo com Amor',img:'cesta-tudo-com-amor',d:'Cesta com chaveirinho de pelúcia (natalino ou ursinho), caixinha com 4 bombons Ferrero Rocher, 2 refrigerantes KS (1 original e 1 zero) e 4 bombons, com laço e tag “Tudo com amor”.',p:99,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/cesta-tudo-com-amor-foto1.webp',a:'Cesta vermelha com pelúcia de cachorrinho com gorro de Natal, refrigerantes, bombons e caixinha de chocolates'},{f:'midia/cesta-tudo-com-amor-ursinho.webp',a:'Versão com ursinho de pelúcia, refrigerantes e chocolates'},{f:'midia/cesta-tudo-com-amor-arte.webp',a:'Arte da cesta com a lista de itens e o preço'}]},
+{id:'kit-cafe-pai',n:'Kit Café Pai personalizado',img:'kit-cafe-pai',d:'Caneca com desenho em traço feito a partir da foto de vocês, café torrado e moído 100% arábica, pote de vidro com tampa de bambu cheio de biscoitos amanteigados e porta-retrato com a foto que você escolher, numa linda caixa envelope listrada. Presente perfeito para pais, avôs e padrinhos.',p:149.9,min:1,cat:'pers',logo:0,b:'Novo',m:[{f:'midia/kit-cafe-pai-foto1.webp',a:'Kit com caneca branca com desenho de pai e filho, café, pote de biscoitos e porta-retrato em caixa envelope listrada'}]},
+{id:'sacola-natal',n:'Sacola de Natal',img:'sacola-natal',d:'Sacola transparente com alças de courino, laço vermelho e tag “Feliz Natal”, com refrigerante em garrafinha de vidro, mini panettone num saquinho natalino e pão de mel. Ótima para presentear clientes, equipe, amigos e família.',p:59.9,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/sacola-natal-foto1.webp',a:'Sacola transparente com laço e tag Feliz Natal, refrigerante em garrafinha, mini panettone no saquinho natalino verde e pão de mel'}]},
+{id:'kit-pai',n:'Kit Pai personalizado',img:'kit-pai',d:'Copo térmico personalizado “Pai”, cerveja long neck com tag “Amor em forma de brinde” e porta-retrato com a foto que você escolher, numa linda caixa envelope com papel de seda. Presente perfeito para pais, avôs e padrinhos.',p:139.9,min:1,cat:'pers',logo:0,b:'Novo',m:[{f:'midia/kit-pai-foto1.webp',a:'Kit com copo térmico preto escrito Pai, cerveja long neck com tag e porta-retrato com foto de pai e filho em caixa envelope branca'}]},
+{id:'quadro-musica',n:'Quadro Nossa música personalizado',img:'quadro-nossa-musica',d:'Quadro com moldura preta no estilo de um player de música, com a foto do casal, o nome da música de vocês e o artista. Presente perfeito para namorados, noivos e aniversário de casamento.',p:59.9,min:1,cat:'pers',logo:0,b:'Novo',m:[{f:'midia/quadro-nossa-musica-foto1.webp',a:'Quadro com moldura preta, foto do casal e player com a música Nossa Música'}]},
+{id:'quadro-serie',n:'Quadro Nossa série personalizado',img:'quadro-nossa-serie',d:'Quadro com moldura preta no estilo de uma tela de streaming, com o nome do casal, 5 estrelas, um texto sobre a história de vocês e 5 fotos. Presente perfeito para namorados, noivos e aniversário de casamento.',p:59.9,min:1,cat:'pers',logo:0,b:'Novo',m:[{f:'midia/quadro-nossa-serie-foto1.webp',a:'Quadro com moldura preta, nomes Alison e Solange, texto Nossa história e cinco fotos do casal'}]},
+{id:'vinho-romantico',n:'Kit vinho romântico personalizado',img:'kit-vinho-romantico',d:'Vem com 1 vinho tinto, 2 taças personalizadas e 4 fotos estilo polaroide com as fotos do casal, tudo numa linda embalagem para presente. Perfeito para namorados, noivos e aniversário de casamento. Nutella, flores e decoração da foto não estão inclusos.',p:129.9,min:1,cat:'pers',logo:0,b:'Novo',m:[{f:'midia/kit-vinho-romantico-foto1.webp',a:'Kit com vinho com rótulo Te amo e foto do casal, taça com coração Amo você e foto polaroide'},{f:'midia/kit-vinho-romantico-foto2.webp',a:'Casal ao fundo com o kit: vinho com rótulo Te amo, taça Amo você e foto polaroide'}]},
+{id:'copo-alegria',n:'Copo da alegria infantil',img:'copo-alegria',d:'Copo de personagem com tampa e canudo, recheado com KitKat, bolinho Ana Maria, Ouro Branco, bombons 7 Belo, balas e doces. Vários personagens: consulte os disponíveis. Ótimo para lembrancinha de aniversário e presente para crianças.',p:49.9,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/copo-alegria-1.webp',a:'Copo da alegria do Mickey com KitKat, bolinho, balas e doces'},{f:'midia/copo-alegria-2.webp',a:'Copo da alegria Hogwarts com bolinho Ana Maria, KitKat, bombons e doces'},{f:'midia/copo-alegria-3.webp',a:'Copo da alegria do Homem-Aranha com KitKat, Ouro Branco, bolinho e bombons'},{f:'midia/copo-alegria-4.webp',a:'Copo da alegria do Rei Leão com KitKat, Ouro Branco, bolinho Ana Maria e bombons'}]},
+{id:'box-bem-vindo',n:'Box Bem-vindo(a) personalizado',img:'box-bem-vindo',d:'Opção menina ou menino. Vem com balão “Bem-vindo(a)”, naninha, manta de tricô e Minha Primeira Bíblia, em caixa com laço de cetim e o nome do bebê.',p:239.9,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/box-bem-vindo-foto1.webp',a:'Box rosa com balão Bem-vinda, naninha, manta, Minha Primeira Bíblia e o nome Lorena na caixa'},{f:'midia/box-bem-vindo-menino.webp',a:'Versão menino: box azul com balão Bem-vindo, naninha de ursinho, manta, Minha Primeira Bíblia e o nome Francisco na caixa'}]},
+{id:'box-bebe',n:'Box Bebê personalizado',img:'box-bebe',d:'Opção menina ou menino. Vem com balão com o nome do bebê, sapatinho, lenço umedecido, 4 fotos estilo polaroide e um livrinho de histórias com Jesus, em caixa com laço de cetim.',p:199,min:1,cat:'cestas',logo:0,b:'Novo',m:[{f:'midia/box-bebe-foto1.webp',a:'Box Bebê com balão com o nome Helena, sapatinho rosa, fotos polaroide e livrinho de histórias'},{f:'midia/box-bebe-menino-francisco.webp',a:'Versão menino: box azul com balão com o nome Francisco, sapatinho azul, fotos polaroide e Minha Primeira Bíblia'}]},
+{id:'doce-natal',n:'Cesta Doce Natal',img:'cesta-doce-natal',d:'Caixa natalina ilustrada com KitKat, biscoito com chocolate ao leite, bombons e chocolates sortidos, embalada com laço dourado. Pode levar nome ou logo.',p:115,min:1,cat:'cestas',logo:1,b:'Novo',m:[{f:'midia/cesta-doce-natal-foto1.webp',a:'Cesta Doce Natal com KitKat, biscoito e bombons em caixa natalina'},{f:'midia/cesta-doce-natal-foto2.webp',a:'Cesta Doce Natal vista de frente'},{v:'midia/cesta-doce-natal-video.mp4',p:'midia/cesta-doce-natal-video.webp'}]},
+{id:'portada',n:'Cesta Vinho Portada',img:'cesta-portada',d:'Vinho tinto português Portada (Lisboa), chocolate LaCreme e confeitos, em chapeleira preta com fita natalina e laço dourado. Pode levar nome ou logo.',p:239.9,min:1,cat:'cestas',logo:1,b:'Novo',m:[{f:'midia/cesta-portada-foto1.webp',a:'Cesta com vinho Portada, chocolate e confeitos em chapeleira preta'},{v:'midia/cesta-portada-video.mp4',p:'midia/cesta-portada-video.webp'}]},
+{id:'caneca',n:'Caneca de Natal',img:'caneca-de-natal',d:'Caneca com pão de mel e tag da empresa.',p:39.9,min:3,cat:'lembranca',logo:1,b:'Destaque'},
+ {id:'copo-logo',n:'Cesta com copo personalizado',img:'cesta-copo-personalizado',d:'Copo térmico com a sua logo, long neck à escolha, amendoim 500 g e KitKat.',p:119,min:10,cat:'cestas',logo:1,b:'Destaque'},
+ {id:'termica',n:'Caixa térmica personalizada 12 L',img:'caixa-termica-12l',d:'Caixa com a logo da empresa e panettone ou chocottone de 400 g.',p:179.9,min:5,cat:'cestas',logo:1,b:'Destaque',m:[{f:'midia/caixa-termica-12l-arte.webp',a:'Caixa térmica 12 L personalizada com laço de Natal e Chocottone'},{f:'midia/caixa-termica-12l-amaral.webp',a:'Caixas térmicas vermelhas de 12 L personalizadas com a logo de um cliente'},{v:'midia/caixa-termica-12l-video.mp4',p:'midia/caixa-termica-12l-video.webp'}]},
+ {id:'termica5',n:'Caixa térmica 5 L personalizada com Chocottone',img:'caixa-termica-5l-chocottone',d:'Caixa térmica de 5 litros com a logo da sua empresa e Chocottone Bauducco 400 g, embalada com laço.',p:139,min:10,cat:'cestas',logo:1,b:'Novo',m:[{f:'midia/caixa-termica-foto1.webp',a:'Caixas térmicas pretas de 5 L personalizadas com a logo do cliente e Chocottone'},{v:'midia/caixa-termica-video.mp4',p:'midia/caixa-termica-video.webp'}]},
+ {id:'heineken',n:'Cesta Heineken',img:'cesta-heineken',d:'Cerveja Heineken long neck, pão de mel Bauducco, amendoim, chocolate e salgadinho, com laço dourado.',p:99,min:1,cat:'cestas',b:'Novo',m:[{f:'midia/cesta-heineken-foto1.webp',a:'Cesta Heineken com pão de mel, amendoim e chocolate'},{f:'midia/cesta-heineken-foto2.webp',a:'Cesta Heineken embalada com laço dourado'},{v:'midia/cesta-heineken-video.mp4',p:'midia/cesta-heineken-video.webp'}]},
+ {id:'quadro-amor',n:'Quadro Nossa história de amor 21x30',img:'quadro-nossa-historia',d:'Quadro personalizado no tamanho 21x30 cm, no estilo de uma página de busca, com a frase “Nossa história de amor” e as fotos do casal. Presente perfeito para namorados, noivos e aniversários de casamento.',p:59.9,min:1,cat:'pers',logo:0,b:'Novo',m:[{f:'midia/quadro-nossa-historia-foto1.webp',a:'Quadro com fotos do casal na moldura preta'},{f:'midia/quadro-nossa-historia-arte.webp',a:'Arte do quadro Nossa história de amor com cinco fotos do casal'}]},
+ {id:'copo-termico',n:'Copo térmico personalizado',img:'copo-termico-personalizado',d:'Copo térmico de aço inoxidável personalizado com o nome ou a logo que você quiser. Mantém a bebida gelada ou quente por mais tempo.',p:59.9,min:5,cat:'pers',logo:1,b:'Novo',m:[{f:'midia/copo-termico-foto1.webp',a:'Copos térmicos branco e rosa personalizados com a logo da Seemann Store'}]},
+ {id:'garrafa',n:'Garrafa térmica personalizada 800 ml',img:'garrafa-termica-personalizada',d:'Aço inoxidável, com canudo e trava de segurança. Arte exclusiva com fotos, nomes, personagens, frases, logo da empresa ou o tema que você escolher.',p:129.9,min:1,cat:'pers',logo:1,b:'Novo',m:[{f:'midia/garrafa-termica-anuncio.webp',a:'Garrafas térmicas personalizadas de 800 ml em várias cores'}]},
+     {id:'gourmet',n:'Cesta Gourmet',img:'cesta-gourmet',d:'Cesta cartonada com o nome à sua escolha e laço de cetim, recheada com amendoins, chocolates Ferrero Rocher e um vinho para harmonizar.',p:239,min:1,cat:'cestas',logo:1},
+ {id:'premium',n:'Cesta Premium',img:'cesta-premium',d:'Licor 43 envolvido por bombons Ferrero Rocher, em caixa Feliz Natal. Perfeita para presentear alguém especial com estilo e elegância.',p:329,min:1,cat:'cestas'},
+ {id:'jack',n:'Cesta Jack Daniel’s',img:'cesta-jack-daniels',d:'Cesta cartonada com laço de cetim, whisky Jack Daniel’s, chocolates Ferrero Rocher e chocolate Alpino.',p:269,min:1,cat:'cestas'},
+ {id:'copo-natal',n:'Cesta com copo natalino',img:'cesta-copo-natalino',d:'Copo térmico natalino, long neck à escolha, amendoim 500 g e KitKat.',p:99,min:1,cat:'cestas'},
+ {id:'balde',n:'Balde personalizado',img:'balde-personalizado',d:'Balde personalizado mega recheado: chocolates, amendoins, queijo, azeitonas, bebidas e muito mais.',p:360,f:q=>q>=3?320:360,t:'R$ 320,00 cada a partir de 3 unidades.',min:1,cat:'cestas',logo:1},
+ {id:'mimo',n:'Mimo de Natal',img:'mimo-de-natal',d:'Chocolate Cacau Show com mensagem e nome da empresa.',p:4.99,min:5,cat:'lembranca',logo:1},
+ {id:'saquinho',n:'Saquinho de bombom',img:'saquinho-de-bombom',d:'Saquinho com bombons e tag personalizada.',p:8.99,f:tier(8.99,7.99,6.99),t:'5 a 49: R$ 8,99 · 50 a 99: R$ 7,99 · 100+: R$ 6,99',from:6.99,min:5,cat:'lembranca',logo:1},
+ {id:'cx-verm',n:'Caixa presente vermelha',img:'caixa-presente-vermelha',d:'Caixa natalina de Papai Noel, recheada com 3 bombons.',p:12.99,min:10,cat:'lembranca'},
+ {id:'cx-dour',n:'Caixa presente dourada',img:'caixa-presente-dourada',d:'Caixa natalina com presépio e versículo, recheada com 3 bombons.',p:12.99,min:10,cat:'lembranca'},
+ {id:'brinde',n:'Brinde de Natal',img:'brinde-de-natal',d:'Esfera com bombom e cartão de Natal.',p:9.99,f:tier(9.99,8.99,7.99),t:'5 a 49: R$ 9,99 · 50 a 99: R$ 8,99 · 100+: R$ 7,99',from:7.99,min:5,cat:'lembranca'},
+ {id:'bombom',n:'Bombom de Natal',img:'bombom-de-natal',d:'4 bombons Alpino em esfera de Natal, numa embalagem com laço e tag personalizada com o nome da sua empresa.',p:23.9,f:tier(23.9,21.9,17.9),t:'15 a 49: R$ 23,90 · 50 a 99: R$ 21,90 · 100+: R$ 17,90',from:17.9,min:15,cat:'lembranca',logo:1},
+ {id:'vela',n:'Vela de Natal',img:'vela-de-natal',d:'Vela natalina de 100 ml.',p:null,min:1,cat:'lembranca'}
+];
+const F=[['todos','Todos'],['cestas','Cestas e kits'],['lembranca','Lembrancinhas'],['pers','Personalizados'],['logo','Com sua logo'],['ate20','Até R$ 20']];
+const unit=(x,q)=>x.p==null?null:x.f?x.f(q):x.p;
+const store={get(){try{return JSON.parse(localStorage.getItem('seemann-bag')||'{}')}catch(e){return{}}},set(v){try{localStorage.setItem('seemann-bag',JSON.stringify(v))}catch(e){}}};
+let bag=store.get(),filter='todos';
+const $=s=>document.querySelector(s);
+
+$('#chips').innerHTML=F.map(([k,l])=>`<button class="chip" type="button" data-f="${k}" aria-pressed="${k==filter}">${l}</button>`).join('');
+$('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));draw()};
+
+P.forEach(x=>{if(x.de&&x.promoAte&&Date.now()>new Date(x.promoAte+'T23:59:59-03:00').getTime()){x.p=x.de;delete x.de;if(x.b=='Promoção relâmpago')x.b='';}});
+function priceHtml(x){
+  if(x.p==null&&!x.from)return '<b>Sob consulta</b>';
+  if(x.de)return `<span><s>de ${brl(x.de)}</s> por</span><b>${brl(x.p)}</b><span>até ${x.promoAte.split('-').reverse().join('/')}</span>`;
+  if(x.p==null)return `<span>a partir de</span><b>${brl(x.from)}</b><span>/un.</span>`;
+  return (x.from?`<span>a partir de</span><b>${brl(x.from)}</b>`:`<b>${brl(x.p)}</b>`)+'<span>/un.</span>';
+}
+function draw(){
+  const list=P.filter(x=>filter=='todos'||(filter=='logo'?x.logo:filter=='ate20'?(x.from||x.p||99)<=20:x.cat==filter));
+  $('#grid').innerHTML=list.map(x=>`<article class="card" data-id="${x.id}">
+    ${x.b?`<span class="badge">${x.b}</span>`:''}${x.logo?'<span class="badge logo">Personalizável</span>':''}
+    ${x.m?`<button type="button" class="img open" aria-label="Ver fotos e vídeo de ${x.n}"><img src="produtos/${x.img}.webp" alt="${x.n}" loading="lazy"><span class="more">${x.m.some(i=>i.v)?'▶ Vídeo':''}${x.m.some(i=>i.v)&&x.m.some(i=>i.f)?' · ':''}${x.m.filter(i=>i.f).length?'+'+x.m.filter(i=>i.f).length+' foto'+(x.m.filter(i=>i.f).length>1?'s':''):''}</span></button>`:`<button type="button" class="img open" aria-label="Ampliar foto de ${x.n}"><img src="produtos/${x.img}.webp" alt="${x.n}" loading="lazy"><span class="zoomtag">🔍 Ampliar</span></button>`}
+    <div class="body"><h3>${x.n}</h3><p class="d">${x.d}</p>
+      <div class="price">${priceHtml(x)}</div>
+      ${x.t?`<p class="tiers">${x.t}</p>`:''}
+      <p class="fine">Pedido mínimo: <strong>${x.min} ${x.min>1?'unidades':'unidade'}</strong></p>
+      <div class="buy"><div class="qty"><button type="button" data-d="-1" aria-label="Menos">−</button><input inputmode="numeric" value="${bag[x.id]||x.min}" aria-label="Quantidade de ${x.n}"><button type="button" data-d="1" aria-label="Mais">+</button></div>
+      <button class="btn wine add ${bag[x.id]?'added':''}" type="button">${bag[x.id]?'No orçamento ✓':'Adicionar'}</button></div>
+    </div></article>`).join('');
+}
+let galId=null;
+function openGal(x){galId=x.id;$('#galt').textContent=x.n;
+  const items=[{f:'produtos/'+x.img+'.webp',a:x.n},...(x.m||[])];
+  $('#gs').innerHTML=items.map(i=>`<div>${i.v?`<video src="${i.v}" poster="${i.p||''}" controls muted playsinline loop preload="metadata"></video>`:`<img src="${i.f}" alt="${i.a||x.n}">`}</div>`).join('');
+  $('#gd').innerHTML=items.length>1?items.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join(''):'';
+  $('#gc').textContent=items.length>1?`1 / ${items.length}`:'';$('#gc').hidden=items.length<2;
+  $('#gp').style.visibility=$('#gn').style.visibility=items.length>1?'':'hidden';
+  $('#gi').innerHTML=`<p>${x.d}</p>${x.t?`<p><small>${x.t}</small></p>`:''}<p><small>Pedido mínimo: ${x.min} ${x.min>1?'unidades':'unidade'}</small></p>`;
+  $('#gwa').href=`https://wa.me/${WA}?text=${encodeURIComponent(`Olá! Vi no site da Seemann Store e quero saber mais sobre: ${x.n}.`)}`;
+  zoomSetup();
+  $('#gpr').innerHTML=priceHtml(x).replace(/<span>/g,'<span style="color:#cfe0d7"> ');
+  $('#gadd').textContent=bag[x.id]?'No orçamento ✓':'Adicionar ao orçamento';
+  $('#gal').showModal();$('#gs').scrollLeft=0}
+const gstep=d=>{const g=$('#gs');g.scrollBy({left:d*g.clientWidth,behavior:'smooth'})};
+$('#gp').onclick=()=>gstep(-1);$('#gn').onclick=()=>gstep(1);
+$('#gs').addEventListener('keydown',e=>{if(e.key=='ArrowLeft')gstep(-1);if(e.key=='ArrowRight')gstep(1)});
+$('#gs').addEventListener('scroll',()=>{const g=$('#gs'),k=Math.round(g.scrollLeft/g.clientWidth);$('#gc').textContent=`${k+1} / ${g.children.length}`;g.querySelectorAll('img.zm').forEach((im,j)=>{if(im.parentNode!==g.children[k])unzoom(im)});$('#gd').querySelectorAll('i').forEach((d,j)=>d.classList.toggle('on',j==k));g.querySelectorAll('video').forEach((v,j)=>{if(v.closest('div')!==g.children[k])v.pause()})});
+$('#gal').addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key=='ArrowLeft')gstep(-1);if(e.key=='ArrowRight')gstep(1)});
+// zoom
+const Z=new WeakMap();
+function setT(im,st,anim){im.classList.toggle('an',!!anim);im.style.transform=`translate(${st.x}px,${st.y}px) scale(${st.s})`}
+function clampT(im,st){const w=im.clientWidth,h=im.clientHeight,mx=w*(st.s-1)/2,my=h*(st.s-1)/2;st.x=Math.max(-mx,Math.min(mx,st.x));st.y=Math.max(-my,Math.min(my,st.y))}
+function unzoom(im){const st=Z.get(im);if(!st)return;st.s=1;st.x=st.y=0;im.classList.remove('zm');setT(im,st,1);$('#gs').classList.remove('lock')}
+function zoomTo(im,s,cx,cy,anim){const st=Z.get(im),r=im.getBoundingClientRect(),ox=cx-(r.left+r.width/2),oy=cy-(r.top+r.height/2),k=s/st.s;
+  st.x=ox-(ox-st.x)*k;st.y=oy-(oy-st.y)*k;st.s=s;if(s<=1.02){unzoom(im);return}clampT(im,st);im.classList.add('zm');$('#gs').classList.add('lock');setT(im,st,anim)}
+function zoomSetup(){$('#gs').querySelectorAll('img').forEach(im=>{const st={s:1,x:0,y:0},pts=new Map();let last=0,pinch=null,drag=null,moved=false;Z.set(im,st);
+  im.addEventListener('dragstart',e=>e.preventDefault());
+  im.addEventListener('pointerdown',e=>{pts.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;
+    if(pts.size==2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),s:st.s};drag=null}
+    else if(st.s>1){drag={x:e.clientX,y:e.clientY,tx:st.x,ty:st.y};im.setPointerCapture(e.pointerId)}});
+  im.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pinch&&pts.size==2){e.preventDefault();moved=true;const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y);zoomTo(im,Math.max(1,Math.min(4,pinch.s*d/pinch.d)),(a.x+b.x)/2,(a.y+b.y)/2)}
+    else if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;st.x=drag.tx+dx;st.y=drag.ty+dy;clampT(im,st);setT(im,st)}});
+  const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null;if(!pts.size)drag=null};
+  im.addEventListener('pointerup',e=>{const was=moved;up(e);if(was)return;
+    if(e.pointerType=='mouse'){st.s>1?unzoom(im):zoomTo(im,2.5,e.clientX,e.clientY,1);return}
+    const now=Date.now();if(now-last<320){st.s>1?unzoom(im):zoomTo(im,2.5,e.clientX,e.clientY,1);last=0}else last=now});
+  im.addEventListener('pointercancel',up);
+  im.addEventListener('wheel',e=>{if(!e.ctrlKey&&st.s==1)return;e.preventDefault();zoomTo(im,Math.max(1,Math.min(4,st.s*(e.deltaY<0?1.15:.87))),e.clientX,e.clientY)},{passive:false});
+})}
+const closeGal=()=>{$('#gs').querySelectorAll('video').forEach(v=>v.pause());$('#gal').close()};
+$('#galx').onclick=closeGal;$('#gal').addEventListener('click',e=>{if(e.target==$('#gal'))closeGal()});$('#gal').addEventListener('close',()=>$('#gs').querySelectorAll('video').forEach(v=>v.pause()));
+$('#gadd').onclick=()=>{const x=P.find(p=>p.id==galId);if(!bag[x.id]){bag[x.id]=x.min;save();draw()}$('#gadd').textContent='No orçamento ✓'};
+$('#grid').addEventListener('click',e=>{
+  const card=e.target.closest('.card');if(!card)return;const x=P.find(p=>p.id==card.dataset.id),inp=card.querySelector('input');
+  if(e.target.closest('.open')){openGal(x);return}
+  const d=e.target.closest('[data-d]');
+  if(d){inp.value=Math.max(x.min,(parseInt(inp.value)||x.min)+ +d.dataset.d);if(bag[x.id]){bag[x.id]=+inp.value;save()}return}
+  if(e.target.closest('.add')){bag[x.id]=Math.max(x.min,parseInt(inp.value)||x.min);inp.value=bag[x.id];save();draw()}
+});
+$('#grid').addEventListener('change',e=>{const card=e.target.closest('.card');if(!card)return;const x=P.find(p=>p.id==card.dataset.id);e.target.value=Math.max(x.min,parseInt(e.target.value)||x.min);if(bag[x.id]){bag[x.id]=+e.target.value;save()}});
+
+function save(){store.set(bag);summary()}
+function summary(){
+  const ids=Object.keys(bag).filter(id=>P.some(p=>p.id==id));const n=ids.length;
+  $('#bag').hidden=!n;document.body.classList.toggle('hasbag',!!n);
+  let tot=0,open=false;
+  $('#items').innerHTML=ids.map(id=>{const x=P.find(p=>p.id==id),q=bag[id],u=unit(x,q);if(u==null)open=true;else tot+=u*q;
+    return `<div class="li"><img src="produtos/${x.img}.webp" alt=""><div><strong>${x.n}</strong><small>${q} un. × ${u==null?'sob consulta':brl(u)}</small></div><button type="button" data-rm="${id}">Remover</button></div>`}).join('')||'<p class="fine">Nenhum item ainda.</p>';
+  $('#total').textContent=brl(tot)+(open?' + itens sob consulta':'');
+  $('#bagtxt').textContent=`${n} ${n==1?'item':'itens'} · ${tot?brl(tot)+(open?' + a consultar':''):'valor a consultar'}`;
+  link();
+}
+function link(){
+  const ids=Object.keys(bag).filter(id=>P.some(p=>p.id==id));
+  const lines=ids.map(id=>{const x=P.find(p=>p.id==id);return `• ${bag[id]}x ${x.n}`});
+  const dt=$('#fdata').value?$('#fdata').value.split('-').reverse().join('/'):'';
+  const msg=['Olá! Vim pelo site da Seemann Store e gostaria de um orçamento:',...lines,'',
+    ...[$('#fnome').value&&'Nome/empresa: '+$('#fnome').value,dt&&'Data desejada: '+dt,$('#fobs').value&&'Observações: '+$('#fobs').value].filter(Boolean)].join('\n');
+  $('#send').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+  const pm=['Olá! Vim pelo site da Seemann Store e quero personalizar presentes de Natal.',...(lines.length?['','Itens:',...lines]:[]),'','O que personalizar (logo, nome ou mensagem): ','Data em que preciso receber: ','','Vou enviar a logo/arte aqui na conversa.'].join('\n');
+  $('#step2').href=`https://wa.me/${WA}?text=${encodeURIComponent(pm)}`;
+}
+$('#items').onclick=e=>{const b=e.target.closest('[data-rm]');if(!b)return;delete bag[b.dataset.rm];save();draw();if(!Object.keys(bag).length)$('#dlg').close()};
+['#fnome','#fdata','#fobs'].forEach(s=>$(s).addEventListener('input',link));
+$('#openbag').onclick=()=>$('#dlg').showModal();
+const hasBag=()=>Object.keys(bag).some(id=>P.some(p=>p.id==id));
+$('#step3').onclick=e=>{if(hasBag()){e.preventDefault();$('#dlg').showModal()}};
+$('#closebag').onclick=()=>$('#dlg').close();
+$('#dlg').addEventListener('click',e=>{if(e.target==$('#dlg'))$('#dlg').close()});
+
+// books
+const U='https://loja.uiclap.com/titulo/';
+const B=[
+ {k:'Cidades para Descobrir',note:'Da Ponte Hercílio Luz às ruas de Roma: a história e as transformações de dez cidades.',l:[
+  ['01','Florianópolis','Entre o mar, a história e o tempo','ua225368','florianopolis'],['02','Balneário Camboriú','Entre o mar e a cidade vertical','ua225374','balneario-camboriu-3'],
+  ['03','Rio de Janeiro','Entre montanhas, mar e histórias','ua225381'],['04','Paris','Entre as margens e as barricadas','ua225392'],['05','Salvador','Entre o mar e as ladeiras','ua225401'],
+  ['06','São Paulo','A cidade que se refaz','ua225409'],['07','São Francisco do Sul','Entre a baía e a memória','ua225413'],['08','Barra Velha','Entre a lagoa e o mar','ua225415'],
+  ['09','Roma','Entre as ruínas e a eternidade','ua225416'],['10','Londres','Entre o rio e as revoluções','ua225418']]},
+ {k:'Fé e vida cristã',note:'Devocionais e reflexões para os dias de luta e os dias comuns.',l:[
+  ['ua227907','100 Dias com Jesus','Um devocional para ler e refletir a cada dia.','ua227907'],['ua227668','O Silêncio do Inimigo','Discernimento espiritual diante de batalhas silenciosas.','ua227668'],
+  ['ua227672','Quando Deus Parece em Silêncio','Manter a fé quando as respostas demoram.','ua227672'],['ua227675','Depois do Perdão','Cura e reconstrução dos vínculos.','ua227675'],
+  ['ua230157','A Guerra Dentro de Mim','','ua230157'],['ua230167','A Fé em Meio ao Medo','','ua230167'],['ua235479','Deus nos Dias Comuns','90 encontros de fé, esperança e recomeço','ua235479'],['ua230631','Amigos do Céu','','ua230631'],
+  ['ua235467','40 Dias de Oração pelos Filhos','Um devocional para pais e mães que entregam seus filhos a Deus','ua235467'],['ua235478','100 Dias de Oração pela Família','Um devocional para orar pela sua casa, semana a semana','ua235478'],
+  ['ua235485','A Graça de Cada Dia','365 devocionais para um ano com Deus','ua235485']]},
+ {k:'Outros livros',note:'Viagens pela história, Segunda Guerra, investigação, navios, lendas da Ilha e clássicos comentados.',l:[
+  ['viagem-floripa.jpg','Florianópolis','Uma viagem pela história','ua222050'],['viagem-balneario.jpg','Balneário Camboriú','Uma viagem pela história','ua222244'],
+  ['war','A Segunda Guerra Mundial','Da paz de Versalhes à nova ordem mundial','ua225424'],
+  ['ua235471','Os Segredos do Banco do Vaticano','Dinheiro, poder, fé e os mistérios da morte de um papa','ua235471'],['ua235474','Gigantes dos Mares','Onde nascem e onde morrem os navios','ua235474'],
+  ['ua235489','O Pequeno Príncipe','Edição ilustrada, tradução integral','ua235489'],
+  ['ua235736','O Homem É o Que Ele Pensa','Edição comentada do clássico de James Allen','ua235736'],
+  ['ua235732','O Peso de Ser Útil','Uma releitura brasileira inspirada em A Metamorfose, de Franz Kafka','ua235732'],
+  ['ua235742','Ilha de Santa Catarina','Entre lendas, bruxas e memórias de Florianópolis','ua235742']]}
+];
+const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+B.unshift({k:'Todos',note:'Todos os livros, das cidades à fé. A ordem muda a cada visita.',l:mix(B.flatMap(b=>b.l))});
+let tab=0;
+$('#tabs').innerHTML=B.map((b,i)=>`<button class="chip" type="button" data-t="${i}" aria-pressed="${i==tab}">${b.k} <span style="opacity:.6">${b.l.length}</span></button>`).join('');
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=+b.dataset.t;document.querySelectorAll('#tabs .chip').forEach(c=>c.setAttribute('aria-pressed',c==b));shelf()};
+function shelf(){
+  $('#shelfnote').textContent=B[tab].note;
+  $('#shelf').innerHTML=B[tab].l.map(([img,t,s,id,cl])=>`<div class="book"><a href="${U+id}/" style="text-decoration:none"><img src="capas/${img.includes('.')?img:img+'.webp'}" alt="Capa de ${t}" loading="lazy"><h3>${t}</h3>${s?`<p>${s}</p>`:''}<span class="lk">Ver na UICLAP →</span></a>${cl?`<a class="ebook" href="https://clubedeautores.com.br/livro/${cl}">E-book no Clube de Autores</a>`:''}</div>`).join('');
+  $('#shelf').scrollLeft=0;
+}
+const step=d=>{const s=$('#shelf');s.scrollBy({left:d*s.clientWidth*.8,behavior:'smooth'})};
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+$('#shelf').addEventListener('keydown',e=>{if(e.key=='ArrowLeft'){e.preventDefault();step(-1)}if(e.key=='ArrowRight'){e.preventDefault();step(1)}});
+
+draw();summary();shelf();
+}
+</script>
+</body>
+</html>

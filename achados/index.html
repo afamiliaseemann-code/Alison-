@@ -1,0 +1,456 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achados da Sol e Helena</title>
+<meta name="claude:search" content="Vitrine de achados e promoções da Shopee e do Mercado Livre, escolhidos a dedo, com links de afiliado, além de uma estante de livros e o contato da loja de presentes. O visitante busca, filtra por categoria e loja, ordena pelo maior desconto, salva favoritos, assiste ao vídeo de alguns produtos e abre a oferta na loja. Visual alegre de etiquetas de preço em vermelho-tomate, amarelo-sol e ameixa.">
+<meta name="description" content="Achados e promoções da Shopee e do Mercado Livre escolhidos pela Sol e pela Helena.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, quick, like two friends sending you a good deal; prices and discount first.
+   IDEA: a bunch of paper price tags on a string: every offer is a tag with a hole and a big % off.
+   PICTURE: hero of fanned price tags tied with string, one large "-50%" tag in sunshine yellow.
+   COLOUR and TYPE: tomato #ff4f2e dominant field, plum #2b1631 ink, sunshine #ffd23f accent; Bagel Fat One + Outfit.
+   LAYOUT: sticky header with search, tomato hero, filter bar, tag-card grid, how it works + disclosure, footer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff8f1,#1a1016);--card:light-dark(#fff,#261821);--soft:light-dark(#ffeadf,#2f1d27);
+--ink:light-dark(#2b1631,#fbeef2);--muted:light-dark(#6e5866,#c9b2bf);--line:light-dark(#f2dccf,#432c39);
+--tom:#ff4f2e;--tomD:#d9361a;--plum:#2b1631;--sun:#ffd23f;--shp:#ee4d2d;--ml:#2d3277;--mlBg:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+h1,h2,.logo{font-family:"Bagel Fat One",system-ui,sans-serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{margin:0;font-size:17px;line-height:1.3;font-weight:600}
+p{margin:0}
+.wrap{width:min(1240px,100% - 2*max(5vw,16px));margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font:700 16px Outfit,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.sun{background:var(--sun);color:var(--plum)}.wht{background:#fff;color:var(--plum)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:18px;min-height:70px}
+.logo{font-size:24px;text-decoration:none;color:var(--tom);white-space:nowrap}.logo span{color:var(--ink)}
+.search{flex:1;max-width:460px;margin-left:auto;position:relative}
+.search input{width:100%;height:46px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 18px 0 44px;font:16px Outfit,sans-serif}
+.search svg{position:absolute;left:15px;top:13px;width:20px;color:var(--muted)}
+/* hero */
+.hero{background:var(--tom);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -60px;height:120px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+.heroin{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(40px,6vw,80px) clamp(70px,8vw,110px);position:relative;z-index:1}
+.hero h1{font-size:clamp(44px,7vw,84px)}.hero h1 em{font-style:normal;color:var(--sun)}
+.hero p{font-size:18px;max-width:46ch;margin-top:16px;color:#fff3ee}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-weight:600;color:#ffe3da}
+.stats b{color:#fff;font-size:20px}
+.tags{width:100%;height:auto;max-height:420px;overflow:visible}
+@media (prefers-reduced-motion:no-preference){.swing{transform-box:fill-box;transform-origin:50% 0;animation:sw 4s ease-in-out infinite alternate}.swing.b{animation-delay:-1.3s}.swing.c{animation-delay:-2.6s}@keyframes sw{from{rotate:-4deg}to{rotate:4deg}}}
+/* filters */
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:8px 0 24px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;flex:1 1 100%}
+.chip{flex:none;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Outfit,sans-serif;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+:root:not([data-theme=light]) .chip[aria-pressed=true]{background:light-dark(var(--plum),var(--sun));border-color:light-dark(var(--plum),var(--sun));color:light-dark(#fff,var(--plum))}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+.seg button{min-height:38px;padding:4px 14px;border:0;border-radius:999px;background:none;color:var(--ink);font:600 14px Outfit,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--tom);color:#fff}
+select{height:46px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;font:600 15px Outfit,sans-serif;margin-left:auto}
+.count{color:var(--muted);font-size:15px}
+.preview{background:var(--sun);color:var(--plum);border-radius:14px;padding:12px 16px;font-weight:600;margin-bottom:18px;font-size:15px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px #ff4f2e88}
+.pic{aspect-ratio:1;background:var(--soft);display:grid;place-items:center;position:relative}
+.pic img{width:100%;height:100%;object-fit:cover}.pic svg{width:56%;height:56%}
+.off{position:absolute;top:12px;left:0;background:var(--sun);color:var(--plum);font:400 22px "Bagel Fat One",sans-serif;padding:6px 14px 6px 12px;border-radius:0 999px 999px 0;box-shadow:0 6px 14px -6px #0006}
+.fav{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fffe;color:var(--tom);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 12px -6px #0005}
+.fav svg{width:22px}.fav[aria-pressed=true] svg{fill:var(--tom)}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.store{align-self:start;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px}
+.store.shopee{background:#fde3dc;color:#b3311a}.store.ml{background:var(--mlBg);color:var(--ml)}
+.info p.n{color:var(--muted);font-size:14px}
+.pr{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;margin-top:auto;padding-top:6px}
+.pr b{font-size:24px;color:var(--tomD);white-space:nowrap}:root:not([data-theme=light]) .pr b{color:light-dark(var(--tomD),#ff8a70)}
+.pr s{color:var(--muted);font-size:14px;white-space:nowrap}
+.conf{font-size:12.5px;color:var(--muted)}
+.ate{font-size:13px;color:var(--muted,#7a6a72);margin-top:-2px}
+.novo{position:absolute;left:10px;top:10px;background:#e2557a;color:#fff;font:800 12px/1 system-ui,sans-serif;padding:6px 10px;border-radius:999px;letter-spacing:.02em;z-index:2}
+.extra{font-size:13.5px;color:#1d8a4a;font-weight:600}:root:not([data-theme=light]) .extra{color:light-dark(#1d8a4a,#6fd69b)}
+.row{display:flex;gap:8px;margin-top:8px}
+.go{flex:1;background:var(--tom);color:#fff;min-height:46px;font-size:15px;padding-inline:12px}
+.go.ml{background:var(--mlBg);color:var(--ml)}
+.cp{width:46px;height:46px;flex:none;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.cp svg{width:20px}
+.empty{grid-column:1/-1;text-align:center;padding:48px 16px;color:var(--muted);background:var(--card);border:1.5px dashed var(--line);border-radius:20px}
+.empty b{display:block;color:var(--ink);font-size:20px;margin-bottom:6px}
+/* how */
+.how{background:var(--plum);color:#fbeef2;margin-top:clamp(48px,7vw,88px);padding-block:clamp(44px,6vw,80px)}
+.how h2{color:var(--sun)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.col{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:20px;padding:22px}
+.col h3{font-size:20px;color:#fff;margin-bottom:6px}.col p{color:#dcc8d4}
+.disc{margin-top:26px;color:#dcc8d4;font-size:14.5px;max-width:80ch}
+footer{background:var(--plum);color:#dcc8d4;border-top:1px solid #ffffff1f;padding-block:26px 40px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}footer a{color:#fff}
+.toast{position:fixed;left:50%;bottom:20px;translate:-50% 120px;background:var(--plum);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;transition:translate .3s,visibility .3s;z-index:40;box-shadow:0 12px 30px -10px #000a}
+.toast:not(.on){visibility:hidden}.toast.on{translate:-50% 0}
+@media(max-width:760px){.heroin{grid-template-columns:minmax(0,1fr)}.tags{max-height:260px}.cols{grid-template-columns:minmax(0,1fr)}.logo{font-size:20px}select{margin-left:0}}
+@media(max-width:600px){.top{flex-wrap:wrap;padding-block:10px;gap:10px}.search{max-width:none;flex-basis:100%}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.info{padding:12px}.info p.n{display:none}.pr b{font-size:19px}.off{font-size:18px}.row .cp{display:none}h3{font-size:15px}}
+
+/* video do produto */
+.play{position:absolute;left:10px;bottom:10px;min-height:44px;display:inline-flex;align-items:center;gap:7px;padding:8px 15px 8px 11px;border:0;border-radius:999px;background:var(--plum);color:#fff;font:700 14px Outfit,sans-serif;cursor:pointer;box-shadow:0 6px 16px -6px #000a;z-index:2}
+.play svg,.pic .play svg{width:18px;height:18px;color:var(--sun)}
+.vid{border:0;padding:0;margin:auto;width:min(420px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);border-radius:22px;background:var(--card);color:var(--ink);overflow:hidden}
+.vid[open]{display:flex;flex-direction:column}
+.vid::backdrop{background:#1a1016d9}
+.vid video{display:block;width:100%;flex:0 1 auto;min-height:0;max-height:66dvh;background:#000;object-fit:contain}
+.vid .vx{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:var(--plum);font:700 24px/1 Outfit,sans-serif;cursor:pointer;z-index:1}
+.vinf{padding:14px 16px 16px;display:grid;gap:10px;flex:none}
+.vinf b{font-size:22px;color:light-dark(var(--tomD),#ff8a70)}
+
+/* livros + seemann */
+.books{padding-block:clamp(48px,7vw,88px) 0}
+.bhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.bhead p{color:var(--muted);max-width:60ch;margin-top:10px}
+.arr{display:flex;gap:8px}.arr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.btabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.shelf{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 22px;scrollbar-width:thin}
+.book{flex:0 0 clamp(140px,16vw,180px);scroll-snap-align:start;text-decoration:none;color:inherit}
+.book img{aspect-ratio:2/3;object-fit:cover;width:100%;border-radius:4px 10px 10px 4px;box-shadow:0 14px 28px -14px #000a;background:var(--soft);transition:transform .25s}
+.book:hover img{transform:translateY(-5px) rotate(-1deg)}
+.book h3{font-size:16px;margin-top:10px}.book span{display:block;color:var(--tomD);font-weight:700;font-size:14px;margin-top:4px}
+:root:not([data-theme=light]) .book span{color:light-dark(var(--tomD),#ff8a70)}
+.seem{margin-top:clamp(40px,6vw,72px);background:var(--sun);color:var(--plum);border-radius:24px;padding:clamp(22px,4vw,40px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.seem h2{font-size:clamp(26px,3.4vw,38px)}.seem p{margin-top:8px;max-width:52ch}
+.seem .acts{margin-top:0}.zap{background:#1f7a4d;color:#fff}.dark{background:var(--plum);color:#fff}
+.seem svg{width:20px;height:20px}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="logo" href="#topo">Achados <span>da Sol e Helena</span></a>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Buscar achado…" aria-label="Buscar achado"></label>
+</div></header>
+
+<main id="topo">
+<section class="hero"><div class="wrap heroin">
+  <div>
+    <h1>Os <em>achadinhos</em> do dia para mãe, bebê e casa</h1>
+    <p>A gente garimpa a Shopee e o Mercado Livre e separa os queridinhos do dia, com preço conferido. Você clica e compra direto na loja, pelo mesmo preço.</p>
+    <div class="acts"><a class="btn sun" href="#achados">Ver os achados</a><a class="btn wht" href="#como">Como funciona</a></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <svg class="tags" viewBox="0 0 440 360" aria-hidden="true">
+    <path d="M0 40 Q220 90 440 30" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <g class="swing c"><path d="M70 60 l0 30" stroke="#fff" stroke-width="2"/><path d="M40 90 h60 l14 22 v120 a10 10 0 0 1 -10 10 h-68 a10 10 0 0 1 -10 -10 v-120z" fill="#2b1631"/><circle cx="72" cy="108" r="6" fill="#ff4f2e"/><text x="74" y="170" fill="#ffd23f" font-family="Bagel Fat One" font-size="30" text-anchor="middle">-30%</text><rect x="44" y="190" width="58" height="8" rx="4" fill="#ffffff33"/><rect x="44" y="206" width="40" height="8" rx="4" fill="#ffffff33"/></g>
+    <g class="swing"><path d="M220 72 l0 34" stroke="#fff" stroke-width="2"/><path d="M160 106 h120 l26 36 v168 a14 14 0 0 1 -14 14 h-144 a14 14 0 0 1 -14 -14 v-168z" fill="#ffd23f"/><path d="M160 300 h146 v10 a14 14 0 0 1 -14 14 h-118 a14 14 0 0 1 -14 -14z" fill="#00000014"/><circle cx="222" cy="130" r="9" fill="#ff4f2e"/><text x="222" y="222" fill="#2b1631" font-family="Bagel Fat One" font-size="64" text-anchor="middle">-50%</text><text x="222" y="262" fill="#2b1631" font-family="Outfit" font-weight="700" font-size="18" text-anchor="middle">achado do dia</text><rect x="180" y="280" width="84" height="9" rx="4.5" fill="#2b163122"/></g>
+    <g class="swing b"><path d="M370 44 l0 40" stroke="#fff" stroke-width="2"/><path d="M336 84 h66 l14 22 v110 a10 10 0 0 1 -10 10 h-74 a10 10 0 0 1 -10 -10 v-110z" fill="#fff"/><circle cx="370" cy="102" r="6" fill="#ff4f2e"/><text x="370" y="160" fill="#ff4f2e" font-family="Bagel Fat One" font-size="28" text-anchor="middle">frete</text><text x="370" y="190" fill="#2b1631" font-family="Bagel Fat One" font-size="26" text-anchor="middle">grátis</text></g>
+  </svg>
+</div></section>
+
+<section class="wrap" id="achados">
+  <div class="bar">
+    <div class="chips" role="group" aria-label="Categorias" id="cats"></div>
+    <div class="seg" role="group" aria-label="Loja" id="lojas"></div>
+    <select id="ord" aria-label="Ordenar"><option value="desc">Maior desconto</option><option value="new">Mais recentes</option><option value="low">Menor preço</option><option value="fav">Meus favoritos</option></select>
+    <span class="count" id="count" role="status"></span>
+  </div>
+  <p class="preview" id="preview" hidden>Prévia: estes produtos são exemplos para mostrar o visual. Eles somem quando entrarem os seus links de afiliado.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="wrap books" id="livros">
+  <div class="bhead">
+    <div><h2>Livros de Alison Alan Seemann</h2><p>História de cidades do Brasil e do mundo, fé e vida cristã. Livros impressos na UICLAP.</p></div>
+    <div class="arr"><button type="button" id="bprev" aria-label="Livros anteriores">‹</button><button type="button" id="bnext" aria-label="Próximos livros">›</button></div>
+  </div>
+  <div class="btabs" role="group" aria-label="Coleções" id="btabs"></div>
+  <div class="shelf" id="shelf" tabindex="0" aria-label="Estante de livros"></div>
+  <a class="btn dark" href="https://bio.uiclap.com/ALISONSEEMANN">Ver todos na UICLAP</a>
+
+  <div class="seem">
+    <div><h2>Seemann Store</h2><p>Cestas de Natal, kits e brindes personalizados com a logo da sua empresa. Navegantes e Barra Velha, SC.</p></div>
+    <div class="acts">
+      <a class="btn zap" href="https://wa.me/5547992231312?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Achados%20da%20Sol%20e%20Helena%20e%20quero%20saber%20sobre%20os%20presentes%20da%20Seemann%20Store."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.7-1.2 2.2 2.2 0 00.2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp (47) 99223-1312</a>
+      <a class="btn dark" href="/">Ver a loja</a>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="como"><div class="wrap">
+  <h2>Como funciona</h2>
+  <div class="cols">
+    <div class="col"><h3>A gente garimpa</h3><p>Olhamos as promoções da Shopee e do Mercado Livre e separamos o que tem desconto de verdade.</p></div>
+    <div class="col"><h3>Você escolhe</h3><p>Filtre por categoria ou loja, salve seus favoritos e compartilhe o achado com quem vai gostar.</p></div>
+    <div class="col"><h3>Compra direto na loja</h3><p>O botão leva para a página oficial do produto. Pagamento, entrega e garantia são com a loja.</p></div>
+  </div>
+  <p class="disc"><strong>Transparência:</strong> alguns links desta página são de afiliado. Se você comprar por eles, podemos ganhar uma pequena comissão, sem nenhum custo extra para você. Preços e estoque mudam rápido: confira o valor final na loja antes de comprar.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Achados da Sol e Helena · <a href="https://www.instagram.com/achadinhosdasolehelena/">@achadinhosdasolehelena</a> · Diário: <a href="https://www.instagram.com/diariodasolehelena/">@diariodasolehelena</a></p>
+  <p>Seemann Store · <a href="https://wa.me/5547992231312">WhatsApp (47) 99223-1312</a> · <a href="/">loja</a> · <a href="#livros">livros</a></p>
+</div></footer>
+<dialog class="vid" id="vid" aria-labelledby="vnome">
+  <button class="vx" type="button" id="vx" aria-label="Fechar vídeo">×</button>
+  <video id="vplay" controls playsinline preload="none"></video>
+  <div class="vinf"><h3 id="vnome"></h3><b id="vpreco"></b><a class="btn go" id="vlink" rel="sponsored nofollow noopener" target="_blank"></a></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ===== OFERTAS: para adicionar, copie um bloco e troque os dados =====
+   loja: "shopee" ou "ml" · cat: mae, bebe, casa, cozinha, beleza, moda, infantil, tech, natal
+   de: preço antigo (ou null) · por: preço atual · img: caminho da foto (ou "" para ilustração)
+   video: caminho do vídeo em videos/<id>.mp4 (opcional; mostra o botão Ver vídeo na foto)
+   data: AAAA-MM-DD · exemplo: true só nos produtos de demonstração */
+const OFERTAS=[
+ {id:'trio-argolas-gota-dourado',nome:'Trio de brincos argola em gota dourados',nota:'Nota 4,8 · mais de mil vendas',loja:'ml',cat:'moda',de:null,por:32.98,ate:null,extra:'',link:'https://meli.la/2SSvmAx',img:'produtos/trio-argolas-gota-dourado.webp',video:'videos/trio-argolas-gota-dourado.mp4',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'organizador-bolsas-guarda-roupa-cabide',nome:'Organizador de bolsas para guarda-roupa com cabide',nota:'',loja:'shopee',cat:'casa',de:null,por:16.90,ate:19.90,extra:'',link:'https://s.shopee.com.br/LpqWBTHtg',img:'produtos/organizador-bolsas-guarda-roupa-cabide.webp',video:'videos/organizador-bolsas-guarda-roupa-cabide.mp4',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'caixa-organizadora-cabos-tomadas',nome:'Caixa organizadora de cabos e tomadas com tampa',nota:'',loja:'shopee',cat:'casa',de:null,por:37.90,ate:null,extra:'',link:'https://s.shopee.com.br/9KkfEjhHjg',img:'produtos/caixa-organizadora-cabos-tomadas.webp',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'kit-4-porta-copos-silicone',nome:'Kit 4 porta-copos de silicone',nota:'',loja:'shopee',cat:'cozinha',de:null,por:13.51,ate:null,extra:'',link:'https://s.shopee.com.br/LpqWD6TvD',img:'produtos/kit-4-porta-copos-silicone.webp',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'bolsa-tiracolo-nylon-impermeavel',nome:'Bolsa tiracolo feminina de nylon impermeável',nota:'',loja:'shopee',cat:'mae',de:null,por:25.99,ate:null,extra:'',link:'https://s.shopee.com.br/AKdCQbKjBH',img:'produtos/bolsa-tiracolo-nylon-impermeavel.webp',video:'videos/bolsa-tiracolo-nylon-impermeavel.mp4',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'necessaire-organizadora-5-divisorias',nome:'Nécessaire organizadora 5 divisórias com zíper',nota:'',loja:'shopee',cat:'mae',de:null,por:37.56,ate:null,extra:'',link:'https://s.shopee.com.br/907oqACXmb',img:'produtos/necessaire-organizadora-5-divisorias.webp',video:'videos/necessaire-organizadora-5-divisorias.mp4',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'meia-sapatilha-antiderrapante',nome:'Meia sapatilha antiderrapante de algodão',nota:'',loja:'shopee',cat:'mae',de:null,por:13.99,ate:49.99,extra:'',link:'https://s.shopee.com.br/907oqAz0gk',img:'produtos/meia-sapatilha-antiderrapante.webp',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'mochila-infantil-impermeavel',nome:'Mochila infantil impermeável para passeio e creche',nota:'',loja:'shopee',cat:'bebe',de:null,por:37.99,ate:39.99,extra:'',link:'https://s.shopee.com.br/50bg4q9Mg4',img:'produtos/mochila-infantil-impermeavel.webp',video:'videos/mochila-infantil-impermeavel.mp4',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'kit-manicure-bebe-estojo',nome:'Kit manicure de bebê com estojo 3 peças',nota:'',loja:'shopee',cat:'bebe',de:null,por:34.81,ate:null,extra:'',link:'https://s.shopee.com.br/7AgAepnaBD',img:'produtos/kit-manicure-bebe-estojo.webp',video:'videos/kit-manicure-bebe-estojo.mp4',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'copo-treinamento-360-alca-tampa',nome:'Copo de treinamento 360° com alça e tampa',nota:'',loja:'shopee',cat:'bebe',de:null,por:23.10,ate:null,extra:'',link:'https://s.shopee.com.br/9ARF2WWpkN',img:'produtos/copo-treinamento-360-alca-tampa.webp',data:'2026-12-25',conf:'2026-12-25'},
+ {id:'kit-presente-feminino-cuidados-2-produtos',nome:'Kit presente feminino de cuidados com 2 produtos',nota:'Nota 4,9 · mais de mil vendas',loja:'ml',cat:'beleza',de:null,por:117.94,ate:null,extra:'',link:'https://meli.la/1nuLHXE',img:'produtos/kit-presente-feminino-cuidados-2-produtos.webp',video:'videos/kit-presente-feminino-cuidados-2-produtos.mp4',data:'2026-12-24',conf:'2026-12-24'},
+ {id:'forma-gelo-silicone-tampa',nome:'Forma de gelo de silicone grande com tampa',nota:'',loja:'shopee',cat:'cozinha',de:null,por:16.99,ate:47.99,extra:'',link:'https://s.shopee.com.br/AKdApdIOIz',img:'produtos/forma-gelo-silicone-tampa.webp',video:'videos/forma-gelo-silicone-tampa.mp4',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'porta-papel-higienico-adesivo-inox',nome:'Porta-papel higiênico adesivo inox sem furo',nota:'',loja:'shopee',cat:'casa',de:null,por:16.50,ate:44.99,extra:'',link:'https://s.shopee.com.br/AAJkdKJ1dy',img:'produtos/porta-papel-higienico-adesivo-inox.webp',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'kit-escovas-limpeza-5em1',nome:'Kit escovas de limpeza 5 em 1 para copos e canudos',nota:'',loja:'shopee',cat:'cozinha',de:null,por:14.99,ate:15.99,extra:'',link:'https://s.shopee.com.br/A00KR1Jeyx',img:'produtos/kit-escovas-limpeza-5em1.webp',video:'videos/kit-escovas-limpeza-5em1.mp4',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'kit-30-sacos-leite-materno-250ml',nome:'Kit 30 sacos para armazenar leite materno 250 ml',nota:'',loja:'shopee',cat:'mae',de:null,por:18.00,ate:null,extra:'',link:'https://s.shopee.com.br/9pguEiKIJw',img:'produtos/kit-30-sacos-leite-materno-250ml.webp',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'espelho-maquiagem-led-portatil',nome:'Espelho de maquiagem LED portátil recarregável',nota:'',loja:'shopee',cat:'mae',de:null,por:27.99,ate:29.99,extra:'',link:'https://s.shopee.com.br/9fNU2PKvev',img:'produtos/espelho-maquiagem-led-portatil.webp',video:'videos/espelho-maquiagem-led-portatil.mp4',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'kit-manicure-portatil-estojo',nome:'Kit manicure portátil com estojo',nota:'',loja:'shopee',cat:'mae',de:null,por:15.55,ate:28.55,extra:'',link:'https://s.shopee.com.br/5LEUsTa8Sr',img:'produtos/kit-manicure-portatil-estojo.webp',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'babador-impermeavel-manga-longa',nome:'Babador impermeável de manga longa',nota:'',loja:'shopee',cat:'bebe',de:null,por:19.99,ate:null,extra:'',link:'https://s.shopee.com.br/5qAlTOYERy',img:'produtos/babador-impermeavel-manga-longa.webp',video:'videos/babador-impermeavel-manga-longa.mp4',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'luminaria-noturna-silicone-toque',nome:'Luminária noturna de silicone recarregável de toque',nota:'',loja:'shopee',cat:'bebe',de:null,por:32.99,ate:38.99,extra:'',link:'https://s.shopee.com.br/5frLH5Yrmx',img:'produtos/luminaria-noturna-silicone-toque.webp',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'porta-leite-po-dosador',nome:'Porta leite em pó portátil com dosador',nota:'',loja:'shopee',cat:'bebe',de:null,por:22.73,ate:29.90,extra:'',link:'https://s.shopee.com.br/AAJkdMHjeq',img:'produtos/porta-leite-po-dosador.webp',video:'videos/porta-leite-po-dosador.mp4',data:'2026-12-24',conf:'2026-12-25'},
+ {id:'kit-4-frascos-viagem-silicone-90ml',nome:'Kit 4 frascos de viagem de silicone 90 ml',nota:'',loja:'shopee',cat:'mae',de:null,por:19.90,ate:null,extra:'',link:'https://s.shopee.com.br/5qAjsWy8AR',img:'produtos/kit-4-frascos-viagem-silicone-90ml.webp',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'termometro-banho-bebe',nome:'Termômetro de banho para bebê',nota:'',loja:'shopee',cat:'bebe',de:null,por:19.90,ate:23.90,extra:'',link:'https://s.shopee.com.br/4LLw5pBZ9E',img:'produtos/termometro-banho-bebe.webp',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'cesto-organizador-brinquedos-dobravel',nome:'Cesto organizador de brinquedos dobrável',nota:'',loja:'shopee',cat:'bebe',de:null,por:17.50,ate:20.00,extra:'',link:'https://s.shopee.com.br/qm3vQFHeA',img:'produtos/cesto-organizador-brinquedos-dobravel.webp',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'organizador-tampas-frigideiras',nome:'Organizador de tampas e frigideiras',nota:'',loja:'shopee',cat:'cozinha',de:null,por:28.90,ate:null,extra:'',link:'https://s.shopee.com.br/BWN86KFEN',img:'produtos/organizador-tampas-frigideiras.webp',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'capa-certidao-porta-caderneta-vacinacao',nome:'Capa de certidão e porta-caderneta de vacinação',nota:'',loja:'shopee',cat:'mae',de:null,por:19.96,ate:51.96,extra:'',link:'https://s.shopee.com.br/9fNSRaenpX',img:'produtos/capa-certidao-porta-caderneta-vacinacao.webp',video:'videos/capa-certidao-porta-caderneta-vacinacao.mp4',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'necessaire-guarda-absorvente',nome:'Nécessaire guarda-absorvente',nota:'',loja:'shopee',cat:'mae',de:null,por:12.50,ate:13.50,extra:'',link:'https://s.shopee.com.br/1LiKWIEWTW',img:'produtos/necessaire-guarda-absorvente.webp',video:'videos/necessaire-guarda-absorvente.mp4',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'mobile-musical-corda',nome:'Móbile musical a corda',nota:'',loja:'shopee',cat:'bebe',de:null,por:19.99,ate:null,extra:'',link:'https://s.shopee.com.br/7KzXfLzGBF',img:'produtos/mobile-musical-corda.webp',video:'videos/mobile-musical-corda.mp4',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'mini-seladora-recarregavel',nome:'Mini seladora recarregável de embalagens',nota:'',loja:'shopee',cat:'casa',de:null,por:11.98,ate:null,extra:'',link:'https://s.shopee.com.br/8fUvFgt1at',img:'produtos/mini-seladora-recarregavel.webp',video:'videos/mini-seladora-recarregavel.mp4',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'spray-azeite-galheteiro-2em1-450ml',nome:'Spray de azeite galheteiro 2 em 1 450 ml',nota:'',loja:'shopee',cat:'cozinha',de:null,por:20.00,ate:null,extra:'',link:'https://s.shopee.com.br/1BOuJvGlzA',img:'produtos/spray-azeite-galheteiro-2em1-450ml.webp',video:'videos/spray-azeite-galheteiro-2em1-450ml.mp4',data:'2026-12-23',conf:'2026-12-25'},
+ {id:'porta-joias-preto-3-camadas',nome:'Porta-joias preto de 3 camadas',nota:'Nota 4,9 · mais de 10 mil vendas',loja:'ml',cat:'moda',de:null,por:76.59,ate:null,extra:'',link:'https://meli.la/2t5puHC',img:'produtos/porta-joias-preto-3-camadas.webp',video:'videos/porta-joias-preto-3-camadas.mp4',data:'2026-12-23',conf:'2026-12-24'},
+ {id:'puxa-saco-organizador-sacolas',nome:'Puxa-saco organizador de sacolas de parede',nota:'',loja:'shopee',cat:'casa',de:null,por:13.99,ate:14.99,extra:'',link:'https://s.shopee.com.br/BWLXMg5Si',img:'produtos/puxa-saco-organizador-sacolas.webp',video:'videos/puxa-saco-organizador-sacolas.mp4',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'kit-3-cabides-calcas-inox',nome:'Kit 3 cabides multifuncionais para calças inox',nota:'',loja:'shopee',cat:'casa',de:null,por:29.99,ate:null,extra:'',link:'https://s.shopee.com.br/AKd7e4PK0s',img:'produtos/kit-3-cabides-calcas-inox.webp',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'dispenser-sabonete-liquido-parede',nome:'Dispenser de sabonete líquido de parede manual',nota:'',loja:'shopee',cat:'casa',de:null,por:24.99,ate:null,extra:'',link:'https://s.shopee.com.br/8AYd46XIt4',img:'produtos/dispenser-sabonete-liquido-parede.webp',video:'videos/dispenser-sabonete-liquido-parede.mp4',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'necessaire-viagem-grande',nome:'Nécessaire de viagem grande multi-níveis',nota:'',loja:'shopee',cat:'mae',de:null,por:34.33,ate:39.99,extra:'',link:'https://s.shopee.com.br/6L6yskZLFs',img:'produtos/necessaire-viagem-grande.webp',video:'videos/necessaire-viagem-grande.mp4',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'garrafa-squeeze-2l-alca',nome:'Garrafa squeeze 2 L reforçada com alça',nota:'',loja:'shopee',cat:'mae',de:null,por:22.31,ate:24.99,extra:'',link:'https://s.shopee.com.br/1qeZWUubdu',img:'produtos/garrafa-squeeze-2l-alca.webp',video:'videos/garrafa-squeeze-2l-alca.mp4',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'kit-12-xuxinhas-cetim',nome:'Kit 12 xuxinhas de cetim',nota:'',loja:'shopee',cat:'mae',de:null,por:17.90,ate:null,extra:'',link:'https://s.shopee.com.br/60U8UAeL8b',img:'produtos/kit-12-xuxinhas-cetim.webp',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'saco-organizador-brinquedos-banho',nome:'Saco organizador de brinquedos de banho',nota:'',loja:'shopee',cat:'bebe',de:null,por:29.89,ate:null,extra:'',link:'https://s.shopee.com.br/1BOsjIrSHr',img:'produtos/saco-organizador-brinquedos-banho.webp',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'porta-mamadeira-termica-2-espacos',nome:'Porta-mamadeira térmica 2 cavidades',nota:'',loja:'shopee',cat:'bebe',de:null,por:19.90,ate:null,extra:'',link:'https://s.shopee.com.br/qm2KhsnlT',img:'produtos/porta-mamadeira-termica-2-espacos.webp',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'protetor-quina-silicone',nome:'Protetor de quina silicone 4/12/20 peças',nota:'',loja:'shopee',cat:'bebe',de:null,por:8.99,ate:17.99,extra:'',link:'https://s.shopee.com.br/9V40eePnve',img:'produtos/protetor-quina-silicone.webp',video:'videos/protetor-quina-silicone.mp4',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'kit-infantil-shampoo-condicionador-creme',nome:'Kit infantil shampoo, condicionador e creme para pentear',nota:'Nota 4,8 · mais de mil vendas',loja:'ml',cat:'infantil',de:null,por:78.98,ate:null,extra:'',link:'https://meli.la/2jYRaog',img:'produtos/kit-infantil-shampoo-condicionador-creme.webp',video:'videos/kit-infantil-shampoo-condicionador-creme.mp4',data:'2026-12-22',conf:'2026-12-25'},
+ {id:'kit-colar-pulseira-dourada',nome:'Kit colar e pulseira feminina dourada fita lisa',nota:'Nota 4,8 · mais de mil vendas',loja:'ml',cat:'moda',de:null,por:39.98,ate:null,extra:'',link:'https://meli.la/1SKv4pw',img:'produtos/kit-colar-pulseira-dourada.webp',video:'videos/kit-colar-pulseira-dourada.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'aparador-barbeador-eletrico-5em1',nome:'Aparador e barbeador elétrico 5 em 1',nota:'Nota 4,8 · mais de 100 mil vendas',loja:'ml',cat:'beleza',de:null,por:134.90,ate:null,extra:'',link:'https://meli.la/1WpkMeT',img:'produtos/aparador-barbeador-eletrico-5em1.webp',video:'videos/aparador-barbeador-eletrico-5em1.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'prateleira-aramada-armario-32cm',nome:'Prateleira aramada para armário 32 cm',nota:'',loja:'shopee',cat:'casa',de:null,por:20.38,ate:null,extra:'',link:'https://s.shopee.com.br/8Krth2vVVx',img:'produtos/prateleira-aramada-armario-32cm.webp',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'copo-termico-inox-canudo-1-2l',nome:'Copo térmico inox com canudo 1,2 L',nota:'',loja:'shopee',cat:'mae',de:null,por:39.99,ate:49.99,extra:'',link:'https://s.shopee.com.br/6q35uJeTo5',img:'produtos/copo-termico-inox-canudo-1-2l.webp',video:'videos/copo-termico-inox-canudo-1-2l.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'capa-chuva-carrinho-universal',nome:'Capa de chuva universal para carrinho',nota:'',loja:'shopee',cat:'bebe',de:null,por:39.90,ate:null,extra:'',link:'https://s.shopee.com.br/A007g9sUHE',img:'produtos/capa-chuva-carrinho-universal.webp',video:'videos/capa-chuva-carrinho-universal.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'kit-12-meias-antiderrapantes-bebe',nome:'Kit 12 pares de meias antiderrapantes bebê',nota:'',loja:'shopee',cat:'bebe',de:null,por:26.50,ate:null,extra:'',link:'https://s.shopee.com.br/1CllnlcAC',img:'produtos/kit-12-meias-antiderrapantes-bebe.webp',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'organizador-tampas-panela',nome:'Organizador de tampas de panela 6 divisões',nota:'',loja:'shopee',cat:'casa',de:null,por:27.99,ate:null,extra:'',link:'https://s.shopee.com.br/5qAggtOoqY',img:'produtos/organizador-tampas-panela.webp',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'kit-3-prateleiras-banheiro-sem-furo',nome:'Kit 3 prateleiras de banheiro sem furo',nota:'',loja:'shopee',cat:'casa',de:null,por:25.98,ate:null,extra:'',link:'https://s.shopee.com.br/9V3z3e63Zd',img:'produtos/kit-3-prateleiras-banheiro-sem-furo.webp',video:'videos/kit-3-prateleiras-banheiro-sem-furo.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'tapete-escorredor-louca-silicone',nome:'Tapete escorredor de louça de silicone',nota:'',loja:'shopee',cat:'casa',de:null,por:21.27,ate:null,extra:'',link:'https://s.shopee.com.br/1gL7jGUjK5',img:'produtos/tapete-escorredor-louca-silicone.webp',video:'videos/tapete-escorredor-louca-silicone.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'faixa-cabelo-atoalhada-skincare',nome:'Faixa de cabelo atoalhada skincare',nota:'',loja:'shopee',cat:'mae',de:null,por:10.99,ate:35.90,extra:'',link:'https://s.shopee.com.br/7fcKsJCITr',img:'produtos/faixa-cabelo-atoalhada-skincare.webp',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'almofada-pescoco-viagem',nome:'Almofada de pescoço viagem',nota:'',loja:'shopee',cat:'mae',de:null,por:27.99,ate:39.99,extra:'',link:'https://s.shopee.com.br/9pgpSJ82mh',img:'produtos/almofada-pescoco-viagem.webp',video:'videos/almofada-pescoco-viagem.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'porta-frutinha-alimentadora-silicone',nome:'Porta-frutinha alimentadora de silicone',nota:'',loja:'shopee',cat:'bebe',de:null,por:21.78,ate:29.79,extra:'',link:'https://s.shopee.com.br/9AR8f65qbW',img:'produtos/porta-frutinha-alimentadora-silicone.webp',video:'videos/porta-frutinha-alimentadora-silicone.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'conjunto-escova-pente-bebe',nome:'Conjunto escova e pente para bebê',nota:'',loja:'shopee',cat:'bebe',de:null,por:23.90,ate:45.99,extra:'',link:'https://s.shopee.com.br/AKd63Fw7Xz',img:'produtos/conjunto-escova-pente-bebe.webp',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'chapeu-bucket-bebe',nome:'Chapéu bucket bebê recém-nascido',nota:'',loja:'shopee',cat:'bebe',de:null,por:19.00,ate:22.98,extra:'',link:'https://s.shopee.com.br/W9ALCXUld',img:'produtos/chapeu-bucket-bebe.webp',video:'videos/chapeu-bucket-bebe.mp4',data:'2026-12-21',conf:'2026-12-25'},
+ {id:'relogio-masculino-aco',nome:'Relógio masculino em aço à prova d\'água',nota:'Nota 4,9 · mais de mil vendas',loja:'ml',cat:'moda',de:null,por:128.16,ate:null,extra:'',link:'https://meli.la/2meCtxF',img:'produtos/relogio-masculino-aco.webp',video:'videos/relogio-masculino-aco.mp4',data:'2026-12-20',conf:'2026-12-21'},
+ {id:'kit-40-clips-organizador-fios',nome:'Kit 40 clips organizador de fios e cabos',nota:'',loja:'shopee',cat:'casa',de:null,por:12.00,ate:null,extra:'',link:'https://s.shopee.com.br/1qeWKh2r2B',img:'produtos/kit-40-clips-organizador-fios.webp',video:'videos/kit-40-clips-organizador-fios.mp4',data:'2026-12-20',conf:'2026-12-25'},
+ {id:'rolo-pegajoso-tira-pelos',nome:'Rolo pegajoso lavável tira-pelos',nota:'',loja:'shopee',cat:'casa',de:null,por:11.99,ate:33.50,extra:'',link:'https://s.shopee.com.br/2Lamvd0XyB',img:'produtos/rolo-pegajoso-tira-pelos.webp',data:'2026-12-20',conf:'2026-12-25'},
+ {id:'kit-3-toucas-cetim',nome:'Kit 3 toucas de cetim faixa larga',nota:'',loja:'shopee',cat:'mae',de:null,por:26.99,ate:27.99,extra:'',link:'https://s.shopee.com.br/3LTK7Unc6s',img:'produtos/kit-3-toucas-cetim.webp',video:'videos/kit-3-toucas-cetim.mp4',data:'2026-12-20',conf:'2026-12-25'},
+ {id:'escova-cabelo-desembaracante',nome:'Escova de cabelo desembaraçante',nota:'',loja:'shopee',cat:'mae',de:null,por:12.00,ate:24.90,extra:'',link:'https://s.shopee.com.br/7KzSsrTaBX',img:'produtos/escova-cabelo-desembaracante.webp',video:'videos/escova-cabelo-desembaracante.mp4',data:'2026-12-20',conf:'2026-12-25'},
+ {id:'livro-pano-bebe-alto-contraste',nome:'Livro de pano bebê alto contraste',nota:'',loja:'shopee',cat:'bebe',de:null,por:30.00,ate:35.00,extra:'',link:'https://s.shopee.com.br/60U5IQTNC5',img:'produtos/livro-pano-bebe-alto-contraste.webp',video:'videos/livro-pano-bebe-alto-contraste.mp4',data:'2026-12-20',conf:'2026-12-25'},
+ {id:'fralda-ecologica-reutilizavel',nome:'Fralda ecológica reutilizável ajustável',nota:'',loja:'shopee',cat:'bebe',de:null,por:12.40,ate:null,extra:'',link:'https://s.shopee.com.br/4fyhhzU3eG',img:'produtos/fralda-ecologica-reutilizavel.webp',video:'videos/fralda-ecologica-reutilizavel.mp4',data:'2026-12-20',conf:'2026-12-25'},
+ {id:'kit-6-saquinhos-filo-maternidade',nome:'Kit 6 saquinhos de filó maternidade',nota:'',loja:'shopee',cat:'bebe',de:null,por:29.90,ate:null,extra:'',link:'https://s.shopee.com.br/qlz8xZNYQ',img:'produtos/kit-6-saquinhos-filo-maternidade.webp',video:'videos/kit-6-saquinhos-filo-maternidade.mp4',data:'2026-12-20',conf:'2026-12-25'},
+ {id:'escova-eletrica-giratoria-9em1',nome:'Escova elétrica giratória 9 em 1',nota:'',loja:'shopee',cat:'casa',de:null,por:65.60,ate:null,extra:'',link:'https://s.shopee.com.br/3B9sSSYSjc',img:'produtos/escova-eletrica-giratoria-9em1.webp',video:'videos/escova-eletrica-giratoria-9em1.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'kit-6-panos-chao-microfibra',nome:'Kit 6 panos de chão microfibra gigante',nota:'',loja:'shopee',cat:'casa',de:null,por:37.99,ate:null,extra:'',link:'https://s.shopee.com.br/5qAddNWqLW',img:'produtos/kit-6-panos-chao-microfibra.webp',video:'videos/kit-6-panos-chao-microfibra.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'porta-talheres-organizador-gaveta',nome:'Porta-talheres organizador de gaveta',nota:'',loja:'shopee',cat:'casa',de:null,por:15.99,ate:31.89,extra:'',link:'https://s.shopee.com.br/W97Hb3sEw',img:'produtos/porta-talheres-organizador-gaveta.webp',video:'videos/porta-talheres-organizador-gaveta.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'baby-doll-amamentacao',nome:'Baby doll amamentação pós-parto',nota:'',loja:'shopee',cat:'mae',de:null,por:30.99,ate:null,extra:'',link:'https://s.shopee.com.br/AAJcnNfSIi',img:'produtos/baby-doll-amamentacao.webp',video:'videos/baby-doll-amamentacao.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'bolsa-termica-lancheira-mochila',nome:'Bolsa térmica lancheira mochila',nota:'',loja:'shopee',cat:'mae',de:null,por:25.50,ate:null,extra:'',link:'https://s.shopee.com.br/qlxgFS7t5',img:'produtos/bolsa-termica-lancheira-mochila.webp',video:'videos/bolsa-termica-lancheira-mochila.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'prato-silicone-divisorias-ventosa',nome:'Prato silicone com divisórias e ventosa',nota:'',loja:'shopee',cat:'bebe',de:null,por:17.90,ate:null,extra:'',link:'https://s.shopee.com.br/9V3w0CXyxq',img:'produtos/prato-silicone-divisorias-ventosa.webp',video:'videos/prato-silicone-divisorias-ventosa.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'garrafa-termica-infantil-canudo',nome:'Garrafa térmica infantil com canudo 350 ml',nota:'',loja:'shopee',cat:'bebe',de:null,por:28.99,ate:null,extra:'',link:'https://s.shopee.com.br/50bWdx6JCs',img:'produtos/garrafa-termica-infantil-canudo.webp',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'bolsa-organizadora-fraldas-feltro',nome:'Bolsa organizadora de fraldas em feltro',nota:'',loja:'shopee',cat:'bebe',de:null,por:35.89,ate:49.99,extra:'',link:'https://s.shopee.com.br/1BOo4vgUok',img:'produtos/bolsa-organizadora-fraldas-feltro.webp',video:'videos/bolsa-organizadora-fraldas-feltro.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'porta-papel-toalha-triplo',nome:'Porta papel toalha triplo 3 em 1',nota:'',loja:'shopee',cat:'casa',de:null,por:16.95,ate:null,extra:'',link:'https://s.shopee.com.br/4B2MKI78vC',img:'produtos/porta-papel-toalha-triplo.webp',video:'videos/porta-papel-toalha-triplo.mp4',data:'2026-12-18',conf:'2026-12-25'},
+ {id:'fatiador-multifuncional-16em1',nome:'Fatiador multifuncional 16 em 1',nota:'',loja:'shopee',cat:'casa',de:null,por:32.99,ate:40.99,extra:'',link:'https://s.shopee.com.br/8KrvHxhayH',img:'produtos/fatiador-multifuncional-16em1.webp',data:'2026-12-18',conf:'2026-12-25'},
+ {id:'chinelo-nuvem-feminino',nome:'Chinelo nuvem feminino',nota:'',loja:'shopee',cat:'mae',de:null,por:19.78,ate:21.99,extra:'',link:'https://s.shopee.com.br/2Vu8LFzPcT',img:'produtos/chinelo-nuvem-feminino.webp',data:'2026-12-18',conf:'2026-12-25'},
+ {id:'kit-toucas-sapatinhos-luvas-rn',nome:'Kit toucas, sapatinhos e luvas RN',nota:'',loja:'shopee',cat:'bebe',de:null,por:32.04,ate:null,extra:'',link:'https://s.shopee.com.br/1gL1LkJmNg',img:'produtos/kit-toucas-sapatinhos-luvas-rn.webp',video:'videos/kit-toucas-sapatinhos-luvas-rn.mp4',data:'2026-12-18',conf:'2026-12-25'},
+ {id:'kit-2-prendedores-chupeta',nome:'Kit 2 prendedores de chupeta',nota:'',loja:'shopee',cat:'bebe',de:null,por:14.99,ate:null,extra:'',link:'https://s.shopee.com.br/6fjhIwrbwU',img:'produtos/kit-2-prendedores-chupeta.webp',data:'2026-12-18',conf:'2026-12-25'},
+ {id:'perfume-feminino-rosas-edp-100ml',nome:'Perfume feminino de rosas Eau de Parfum 100 ml',nota:'Nota 4,8 · mais de mil vendas',loja:'ml',cat:'beleza',de:null,por:166.90,ate:null,extra:'',link:'https://meli.la/2mxXnZu',img:'produtos/perfume-feminino-rosas-edp-100ml.webp',video:'videos/perfume-feminino-rosas-edp-100ml.mp4',data:'2026-12-19',conf:'2026-12-21'},
+ {id:'perfume-feminino-importado-100ml',nome:'Perfume feminino importado 100 ml',nota:'',loja:'ml',cat:'beleza',de:null,por:158.00,ate:null,extra:'',link:'https://meli.la/1eoeKAU',img:'produtos/perfume-feminino-importado-100ml.webp',video:'videos/perfume-feminino-importado-100ml.mp4',data:'2026-12-19',conf:'2026-12-25'},
+ {id:'perfume-feminino-colonia-100ml',nome:'Perfume feminino colônia 100 ml',nota:'Nota 4,9 · mais de 5 mil vendas',loja:'ml',cat:'beleza',de:null,por:96.84,ate:null,extra:'',link:'https://meli.la/2zh3uox',img:'produtos/perfume-feminino-colonia-100ml.webp',video:'videos/perfume-feminino-colonia-100ml.mp4',data:'2026-12-17',conf:'2026-12-19'},
+ {id:'berco-portatil-balanco',nome:'Berço portátil com balanço e mosquiteiro',nota:'5 posições de balanço, rodinhas com trava, colchão, cesta e trocador; versão elétrica com controle remoto e bluetooth',loja:'shopee',cat:'bebe',de:null,por:null,ate:null,extra:'',link:'https://s.shopee.com.br/50bRmegTd2',img:'produtos/berco-portatil-balanco.webp',data:'2026-12-16',conf:'2026-12-16'},
+ {id:'guarda-roupa-6-portas',nome:'Guarda-roupa 6 portas com 2 gavetas',nota:'Puxadores longos, cabideiros, prateleiras e gavetas internas; várias cores',loja:'shopee',cat:'casa',de:null,por:null,ate:null,extra:'',link:'https://s.shopee.com.br/8Krtktvl1u',img:'produtos/guarda-roupa-6-portas.webp',data:'2026-12-16',conf:'2026-12-16'},
+ {id:'kit-5-sacos-lavar-roupas',nome:'Kit 5 sacos protetores para lavar roupas',nota:'',loja:'shopee',cat:'casa',de:null,por:24.99,ate:68.99,extra:'',link:'https://s.shopee.com.br/1Clli9h1y',img:'produtos/kit-5-sacos-lavar-roupas.webp',video:'videos/kit-5-sacos-lavar-roupas.mp4',data:'2026-12-16',conf:'2026-12-25'},
+ {id:'forma-silicone-air-fryer',nome:'Forma de silicone reutilizável para air fryer',nota:'',loja:'shopee',cat:'casa',de:null,por:10.00,ate:null,extra:'',link:'https://s.shopee.com.br/1BOjAb99KC',img:'produtos/forma-silicone-air-fryer.webp',data:'2026-12-16',conf:'2026-12-25'},
+ {id:'perfume-feminino-30ml',nome:'Perfume feminino eau de parfum 30 ml',nota:'',loja:'ml',cat:'beleza',de:null,por:298.83,ate:null,extra:'no Pix; nos outros meios R$ 332,03',link:'https://meli.la/2CHcwmc',img:'produtos/perfume-feminino-30ml.webp',video:'videos/perfume-feminino-30ml.mp4',data:'2026-12-16',conf:'2026-12-23'},
+ {id:'perfume-feminino-75ml',nome:'Perfume feminino floral 75 ml',nota:'',loja:'ml',cat:'beleza',de:null,por:180.00,ate:null,extra:'',link:'https://meli.la/2TtZvtj',img:'produtos/perfume-feminino-75ml.webp',video:'videos/perfume-feminino-75ml.mp4',data:'2026-12-16',conf:'2026-12-22'},
+ {id:'perfume-feminino-arabe-100ml',nome:'Perfume feminino árabe 100 ml',nota:'',loja:'ml',cat:'beleza',de:null,por:129.90,ate:null,extra:'',link:'https://meli.la/1coHiSi',img:'produtos/perfume-feminino-arabe-100ml.webp',video:'videos/perfume-feminino-arabe-100ml.mp4',data:'2026-12-16',conf:'2026-12-24'},
+ {id:'kit-10-mini-porta-joias',nome:'Kit 10 mini porta-joias de viagem com zíper',nota:'',loja:'ml',cat:'moda',de:null,por:69.99,ate:null,extra:'',link:'https://meli.la/1SNLvzq',img:'produtos/kit-10-mini-porta-joias.webp',video:'videos/kit-10-mini-porta-joias.mp4',data:'2026-12-16',conf:'2026-12-16'},
+ {id:'kit-dourado-relogio-colar-brincos',nome:'Kit dourado com relógio, colar, brincos e porta-joias',nota:'',loja:'ml',cat:'moda',de:null,por:78.90,ate:null,extra:'',link:'https://meli.la/2jGfypF',img:'produtos/kit-dourado-relogio-colar-brincos.webp',video:'videos/kit-dourado-relogio-colar-brincos.mp4',data:'2026-12-15',conf:'2026-12-24'},
+ {id:'porta-joias-branco-chave',nome:'Porta-joias branco com chave e divisórias',nota:'',loja:'ml',cat:'moda',de:null,por:48.39,ate:null,extra:'',link:'https://meli.la/2f1gqZh',img:'produtos/porta-joias-branco-chave.webp',video:'videos/porta-joias-branco-chave.mp4',data:'2026-12-15',conf:'2026-12-16'},
+ {id:'kit-ameixa-body-splash',nome:'Kit ameixa com body splash, hidratante e esfoliante',nota:'',loja:'ml',cat:'beleza',de:null,por:49.90,ate:null,extra:'',link:'https://meli.la/2QUvtHB',img:'produtos/kit-ameixa-body-splash.webp',video:'videos/kit-ameixa-body-splash.mp4',data:'2026-12-15',conf:'2026-12-16'},
+ {id:'kit-body-splash-hidratante',nome:'Kit body splash 130 ml e hidratante 400 ml',nota:'',loja:'ml',cat:'beleza',de:null,por:31.99,ate:null,extra:'',link:'https://meli.la/2C8o2ZG',img:'produtos/kit-body-splash-hidratante.webp',video:'videos/kit-body-splash-hidratante.mp4',data:'2026-12-15',conf:'2026-12-16'},
+ {id:'kit-baunilha-body-splash-creme',nome:'Kit baunilha com body splash e creme 250 ml',nota:'',loja:'ml',cat:'beleza',de:39.90,por:27.00,ate:null,extra:'',link:'https://meli.la/1T1qPZF',img:'produtos/kit-baunilha-body-splash-creme.webp',video:'videos/kit-baunilha-body-splash-creme.mp4',data:'2026-12-15',conf:'2026-12-25'},
+ {id:'luminaria-led-sensor-presenca',nome:'Luminária LED sensor de presença',nota:'',loja:'shopee',cat:'casa',de:null,por:29.90,ate:43.90,extra:'',link:'https://s.shopee.com.br/7VIl6sVuqm',img:'produtos/luminaria-led-sensor-presenca.webp',video:'videos/luminaria-led-sensor-presenca.mp4',data:'2026-12-15',conf:'2026-12-25'},
+ {id:'lixeira-retratil-silicone',nome:'Lixeira retrátil dobrável de silicone',nota:'',loja:'shopee',cat:'casa',de:null,por:21.99,ate:30.99,extra:'',link:'https://s.shopee.com.br/gSQyLmBXW',img:'produtos/lixeira-retratil-silicone.webp',data:'2026-12-15',conf:'2026-12-25'},
+ {id:'vestido-amamentacao-regata',nome:'Vestido amamentação regata',nota:'',loja:'shopee',cat:'mae',de:null,por:43.16,ate:null,extra:'',link:'https://s.shopee.com.br/1CkB9AJkx',img:'produtos/vestido-amamentacao-regata.webp',video:'videos/vestido-amamentacao-regata.mp4',data:'2026-12-15',conf:'2026-12-25'},
+ {id:'bolsa-organizadora-carrinho',nome:'Bolsa organizadora de carrinho',nota:'',loja:'shopee',cat:'bebe',de:null,por:44.50,ate:null,extra:'',link:'https://s.shopee.com.br/1Li7lcVEjE',img:'produtos/bolsa-organizadora-carrinho.webp',video:'videos/bolsa-organizadora-carrinho.mp4',data:'2026-12-15',conf:'2026-12-25'},
+ {id:'kit-higiene-bebe-5-pecas',nome:'Kit higiene bebê 5 peças',nota:'',loja:'shopee',cat:'bebe',de:null,por:32.99,ate:null,extra:'',link:'https://s.shopee.com.br/AKcwUBN2PH',img:'produtos/kit-higiene-bebe-5-pecas.webp',data:'2026-12-15',conf:'2026-12-25'},
+ {id:'kit-saco-vacuo-grande',nome:'Kit saco a vácuo grande',nota:'',loja:'shopee',cat:'casa',de:null,por:16.95,ate:121.95,extra:'',link:'https://s.shopee.com.br/80F07jdlqB',img:'produtos/kit-saco-vacuo-grande.webp',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'prateleira-canto-adesiva',nome:'Prateleira de canto adesiva',nota:'',loja:'shopee',cat:'casa',de:null,por:13.99,ate:48.99,extra:'',link:'https://s.shopee.com.br/30qKAZmiTz',img:'produtos/prateleira-canto-adesiva.webp',video:'videos/prateleira-canto-adesiva.mp4',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'porta-temperos-giratorio',nome:'Porta-temperos giratório',nota:'',loja:'shopee',cat:'casa',de:null,por:34.90,ate:37.90,extra:'com cupom; sem cupom R$ 30,90',link:'https://s.shopee.com.br/6q32jeFiUQ',img:'produtos/porta-temperos-giratorio.webp',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'kit-5-calcinhas-pos-parto',nome:'Kit 5 calcinhas pós-parto',nota:'',loja:'shopee',cat:'mae',de:null,por:37.90,ate:null,extra:'',link:'https://s.shopee.com.br/3VmalYATqO',img:'produtos/kit-5-calcinhas-pos-parto.webp',video:'videos/kit-5-calcinhas-pos-parto.mp4',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'kit-3-blusas-amamentacao',nome:'Kit 3 blusas amamentação',nota:'',loja:'shopee',cat:'mae',de:null,por:51.99,ate:77.00,extra:'',link:'https://s.shopee.com.br/3qPRABqK90',img:'produtos/kit-3-blusas-amamentacao.webp',video:'videos/kit-3-blusas-amamentacao.mp4',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'mini-escova-silicone',nome:'Mini escova de silicone',nota:'',loja:'shopee',cat:'mae',de:null,por:11.58,ate:null,extra:'',link:'https://s.shopee.com.br/8AYQKBZV4v',img:'produtos/mini-escova-silicone.webp',video:'videos/mini-escova-silicone.mp4',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'kit-pano-boca-bebe',nome:'Kit pano de boca bebê',nota:'',loja:'shopee',cat:'bebe',de:null,por:22.90,ate:37.90,extra:'',link:'https://s.shopee.com.br/6q32jlCt9F',img:'produtos/kit-pano-boca-bebe.webp',video:'videos/kit-pano-boca-bebe.mp4',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'copo-treinamento-bebe',nome:'Copo de treinamento bebê',nota:'',loja:'shopee',cat:'bebe',de:null,por:28.90,ate:29.90,extra:'',link:'https://s.shopee.com.br/5LEEx2MBso',img:'produtos/copo-treinamento-bebe.webp',video:'videos/copo-treinamento-bebe.mp4',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'kit-5-body-bebe',nome:'Kit 5 body bebê',nota:'',loja:'shopee',cat:'bebe',de:null,por:39.97,ate:null,extra:'',link:'https://s.shopee.com.br/A004VdmQlh',img:'produtos/kit-5-body-bebe.webp',data:'2026-12-14',conf:'2026-12-25'},
+ {id:'cesto-roupa-dobravel-75l',nome:'Cesto de roupa dobrável 75L',nota:'',loja:'shopee',cat:'casa',de:null,por:29.99,ate:36.99,extra:'',link:'https://s.shopee.com.br/9pgchMVcnU',img:'produtos/cesto-roupa-dobravel-75l.webp',data:'2026-12-13',conf:'2026-12-25'},
+ {id:'porta-ovos-rolante-geladeira',nome:'Porta-ovos rolante de geladeira',nota:'',loja:'shopee',cat:'casa',de:null,por:12.98,ate:null,extra:'',link:'https://s.shopee.com.br/20xlMzPRKv',img:'produtos/porta-ovos-rolante-geladeira.webp',data:'2026-12-13',conf:'2026-12-25'},
+ {id:'necessaire-com-gancho',nome:'Nécessaire com gancho',nota:'',loja:'shopee',cat:'mae',de:null,por:24.99,ate:26.99,extra:'',link:'https://s.shopee.com.br/5VXdXRpNUh',img:'produtos/necessaire-com-gancho.webp',data:'2026-12-13',conf:'2026-12-25'},
+ {id:'kit-camisola-robe-maternidade',nome:'Kit camisola + robe maternidade',nota:'',loja:'shopee',cat:'mae',de:null,por:54.90,ate:75.50,extra:'',link:'https://s.shopee.com.br/8VBF6zH9SR',img:'produtos/kit-camisola-robe-maternidade.webp',data:'2026-12-13',conf:'2026-12-25'},
+ {id:'kit-2-mantas-bebe',nome:'Kit 2 mantas bebê macias',nota:'',loja:'shopee',cat:'bebe',de:null,por:32.66,ate:34.99,extra:'',link:'https://s.shopee.com.br/4qHwkGzVHM',img:'produtos/kit-2-mantas-bebe.webp',data:'2026-12-13',conf:'2026-12-25'},
+ {id:'mosquiteiro-carrinho-universal',nome:'Mosquiteiro de carrinho universal',nota:'',loja:'shopee',cat:'bebe',de:null,por:16.99,ate:25.99,extra:'',link:'https://s.shopee.com.br/5LEDLDna5t',img:'produtos/mosquiteiro-carrinho-universal.webp',data:'2026-12-13',conf:'2026-12-25'},
+ {id:'kit-organizador-modular-acrilico',nome:'Kit organizador modular acrílico',nota:'',loja:'shopee',cat:'casa',de:null,por:31.90,ate:69.90,extra:'',link:'https://s.shopee.com.br/AAJRUtzAA0',img:'produtos/kit-organizador-modular-acrilico.webp',data:'2026-12-12',conf:'2026-12-25'},
+ {id:'porta-detergente-organizador-pia',nome:'Porta detergente organizador de pia',nota:'',loja:'shopee',cat:'casa',de:null,por:20.90,ate:29.90,extra:'',link:'https://s.shopee.com.br/A001IaznUz',img:'produtos/porta-detergente-organizador-pia.webp',data:'2026-12-12',conf:'2026-12-25'},
+ {id:'short-doll-amamentacao',nome:'Short doll amamentação',nota:'',loja:'shopee',cat:'mae',de:null,por:29.60,ate:35.60,extra:'',link:'https://s.shopee.com.br/AUwHtVxtU6',img:'produtos/short-doll-amamentacao.webp',data:'2026-12-12',conf:'2026-12-25'},
+ {id:'toalha-bebe-capuz',nome:'Toalha bebê com capuz',nota:'',loja:'shopee',cat:'bebe',de:null,por:16.98,ate:null,extra:'',link:'https://s.shopee.com.br/AKcrhCyWp5',img:'produtos/toalha-bebe-capuz.webp',data:'2026-12-12',conf:'2026-12-25'},
+ {id:'organizador-porta-fraldas',nome:'Organizador porta-fraldas',nota:'',loja:'shopee',cat:'bebe',de:null,por:10.90,ate:21.80,extra:'',link:'https://s.shopee.com.br/BW5aWbES8',img:'produtos/organizador-porta-fraldas.webp',data:'2026-12-12',conf:'2026-12-25'},
+ {id:'mop-spray-reservatorio',nome:'Mop spray com reservatório',nota:'',loja:'shopee',cat:'casa',de:null,por:40.88,ate:null,extra:'',link:'https://s.shopee.com.br/1CdnJbUG4',img:'produtos/mop-spray-reservatorio.webp',data:'2026-12-11',conf:'2026-12-25'},
+ {id:'tapete-banheiro-secagem-rapida',nome:'Tapete de banheiro secagem rápida',nota:'',loja:'shopee',cat:'casa',de:null,por:14.99,ate:35.99,extra:'',link:'https://s.shopee.com.br/3B9fZ9uJ6K',img:'produtos/tapete-banheiro-secagem-rapida.webp',video:'videos/tapete-banheiro-secagem-rapida.mp4',data:'2026-12-11',conf:'2026-12-25'},
+ {id:'absorvente-seios-cremer-30un',nome:'Absorvente de seios Cremer 30un',nota:'',loja:'shopee',cat:'mae',de:null,por:24.99,ate:null,extra:'',link:'https://s.shopee.com.br/5qAQk4wsk9',img:'produtos/absorvente-seios-cremer-30un.webp',data:'2026-12-11',conf:'2026-12-25'},
+ {id:'kit-2-leggings-gestante',nome:'Kit 2 leggings gestante',nota:'',loja:'shopee',cat:'mae',de:null,por:68.99,ate:119.97,extra:'',link:'https://s.shopee.com.br/4fyTLxmu5g',img:'produtos/kit-2-leggings-gestante.webp',data:'2026-12-11',conf:'2026-12-25'},
+ {id:'trocador-fraldas-portatil',nome:'Trocador de fraldas portátil',nota:'',loja:'shopee',cat:'bebe',de:null,por:25.00,ate:null,extra:'',link:'https://s.shopee.com.br/2BH8NOR9vf',img:'produtos/trocador-fraldas-portatil.webp',data:'2026-12-11',conf:'2026-12-25'},
+ {id:'kit-3-cueiros-flanelados',nome:'Kit 3 cueiros flanelados',nota:'',loja:'shopee',cat:'bebe',de:null,por:19.99,ate:null,extra:'',link:'https://s.shopee.com.br/907SVyHzoi',img:'produtos/kit-3-cueiros-flanelados.webp',data:'2026-12-11',conf:'2026-12-25'},
+ {id:'organizador-vassouras-inox',nome:'Organizador de vassouras inox',nota:'',loja:'shopee',cat:'casa',de:null,por:15.99,ate:52.00,extra:'',link:'https://s.shopee.com.br/5LE8Y8nxyV',img:'produtos/organizador-vassouras-inox.webp',data:'2026-12-10',conf:'2026-12-25'},
+ {id:'travesseiro-corpo-gestante',nome:'Travesseiro de corpo gestante',nota:'',loja:'shopee',cat:'mae',de:null,por:32.90,ate:41.90,extra:'',link:'https://s.shopee.com.br/6L6fk01ldP',img:'produtos/travesseiro-corpo-gestante.webp',video:'videos/travesseiro-corpo-gestante.mp4',data:'2026-12-10',conf:'2026-12-25'},
+ {id:'bomba-tira-leite-manual',nome:'Bomba tira-leite manual',nota:'',loja:'shopee',cat:'mae',de:null,por:34.99,ate:null,extra:'',link:'https://s.shopee.com.br/6fjW8dDIFy',img:'produtos/bomba-tira-leite-manual.webp',data:'2026-12-10',conf:'2026-12-25'},
+ {id:'capa-amamentacao-soft',nome:'Capa de amamentação soft',nota:'',loja:'shopee',cat:'mae',de:null,por:31.12,ate:null,extra:'',link:'https://s.shopee.com.br/8fUaWKa8qk',img:'produtos/capa-amamentacao-soft.webp',data:'2026-12-10',conf:'2026-12-25'},
+ {id:'babador-silicone',nome:'Babador de silicone',nota:'',loja:'shopee',cat:'bebe',de:null,por:13.49,ate:null,extra:'',link:'https://s.shopee.com.br/50bI9brcHI',img:'produtos/babador-silicone.webp',video:'videos/babador-silicone.mp4',data:'2026-12-10',conf:'2026-12-25'},
+ {id:'kit-talheres-bebe-silicone',nome:'Kit talheres bebê silicone',nota:'',loja:'shopee',cat:'bebe',de:null,por:34.90,ate:null,extra:'',link:'https://s.shopee.com.br/7fc3KWlSZe',img:'produtos/kit-talheres-bebe-silicone.webp',data:'2026-12-10',conf:'2026-12-25'},
+ {id:'kit-escova-mamadeira-buba',nome:'Kit escova mamadeira Buba',nota:'',loja:'shopee',cat:'bebe',de:null,por:18.99,ate:null,extra:'',link:'https://s.shopee.com.br/9fN7iDhqKY',img:'produtos/kit-escova-mamadeira-buba.webp',data:'2026-12-10',conf:'2026-12-25'},
+ {id:'kit-potes-hermeticos',nome:'Kit potes herméticos organizador de mantimentos',nota:'',loja:'shopee',cat:'casa',de:null,por:39.90,ate:null,extra:'',link:'https://s.shopee.com.br/8KriWhMT0C',img:'produtos/kit-potes-hermeticos.webp',data:'2026-12-09',conf:'2026-12-25'},
+ {id:'colmeia-organizadora-gavetas',nome:'Kit colmeia organizadora de gavetas',nota:'',loja:'shopee',cat:'casa',de:null,por:19.90,ate:null,extra:'',link:'https://s.shopee.com.br/8AYIKPVdO4',img:'produtos/colmeia-organizadora-gavetas.webp',data:'2026-12-09',conf:'2026-12-25'},
+ {id:'kit-2-sutias-amamentacao',nome:'Kit 2 sutiãs de amamentação',nota:'',loja:'shopee',cat:'mae',de:null,por:59.99,ate:69.99,extra:'',link:'https://s.shopee.com.br/60TnkRqXcB',img:'produtos/kit-2-sutias-amamentacao.webp',data:'2026-12-09',conf:'2026-12-25'},
+ {id:'luva-mordedor-silicone',nome:'Luva mordedor de silicone com som',nota:'',loja:'shopee',cat:'bebe',de:null,por:14.89,ate:32.99,extra:'',link:'https://s.shopee.com.br/9AQpWIzoVs',img:'produtos/luva-mordedor-silicone.webp',video:'videos/luva-mordedor-silicone.mp4',data:'2026-12-09',conf:'2026-12-25'},
+ {id:'tapete-termico-infantil',nome:'Tapete de atividades lavável',nota:'',loja:'shopee',cat:'bebe',de:null,por:25.90,ate:69.99,extra:'',link:'https://s.shopee.com.br/1LhyBvgI9p',img:'produtos/tapete-termico-infantil.webp',data:'2026-12-09',conf:'2026-12-25'},
+ {id:'almofada-amamentacao',nome:'Almofada de amamentação',nota:'',loja:'shopee',cat:'mae',de:null,por:26.07,ate:35.70,extra:'',link:'https://s.shopee.com.br/8Krhj6sL5h',img:'produtos/almofada-amamentacao.webp',video:'videos/almofada-amamentacao.mp4',data:'2026-12-08',conf:'2026-12-25'},
+ {id:'banheira-adoleta-20l',nome:'Banheira Adoleta Baby 20L',nota:'',loja:'shopee',cat:'bebe',de:null,por:25.99,ate:null,extra:'',link:'https://s.shopee.com.br/5fqwYE2V3X',img:'produtos/banheira-adoleta-20l.webp',data:'2026-12-08',conf:'2026-12-25'},
+ {id:'mamadeira-buba-330ml',nome:'Mamadeira Buba anticólica 330ml',nota:'',loja:'shopee',cat:'bebe',de:null,por:30.89,ate:null,extra:'',link:'https://s.shopee.com.br/5fqwYF1gQA',img:'produtos/mamadeira-buba-330ml.webp',data:'2026-12-08',conf:'2026-12-25'},
+ {id:'kit-bolsa-maternidade',nome:'Kit bolsa maternidade 2 peças',nota:'',loja:'shopee',cat:'mae',de:null,por:44.90,ate:49.90,extra:'',link:'https://s.shopee.com.br/9AQoigx69v',img:'produtos/kit-bolsa-maternidade.webp',data:'2026-12-08',conf:'2026-12-25'},
+ {id:'kit-utensilios-silicone',nome:'Kit utensílios de silicone',nota:'',loja:'shopee',cat:'casa',de:null,por:18.90,ate:39.98,extra:'',link:'https://s.shopee.com.br/8pnyK66lL1',img:'produtos/kit-utensilios-silicone.webp',data:'2026-12-08',conf:'2026-12-25'},
+];
+const CATS=[['todas','Todas'],['mae','Para a mamãe'],['bebe','Para o bebê'],['natal','Natal'],['casa','Casa'],['cozinha','Cozinha'],['beleza','Beleza'],['moda','Moda'],['infantil','Infantil'],['tech','Tecnologia']];
+const LOJAS=[['todas','Todas'],['shopee','Shopee'],['ml','Mercado Livre']];
+const ICON={
+ cozinha:'<rect x="14" y="40" width="72" height="44" rx="10" fill="#ff4f2e"/><rect x="8" y="30" width="84" height="14" rx="7" fill="#2b1631"/><rect x="40" y="22" width="20" height="10" rx="4" fill="#2b1631"/><rect x="24" y="54" width="30" height="8" rx="4" fill="#ffd23f"/>',
+ mae:'<path d="M24 40h52l-6 46H30z" fill="#ff4f2e"/><path d="M38 40v-6a12 12 0 0124 0v6" fill="none" stroke="#2b1631" stroke-width="6"/><path d="M50 74s-12-7-12-15a6 6 0 0112-2 6 6 0 0112 2c0 8-12 15-12 15z" fill="#ffd23f"/>',
+ bebe:'<rect x="36" y="36" width="28" height="52" rx="10" fill="#ffd23f"/><rect x="38" y="26" width="24" height="12" rx="4" fill="#2b1631"/><path d="M44 26q6-18 12 0z" fill="#ff4f2e"/><rect x="42" y="52" width="16" height="5" rx="2.5" fill="#2b1631" opacity=".5"/><rect x="42" y="64" width="16" height="5" rx="2.5" fill="#2b1631" opacity=".5"/>',
+ casa:'<path d="M30 20h40l14 34H16z" fill="#ffd23f"/><rect x="46" y="54" width="8" height="24" fill="#2b1631"/><rect x="28" y="78" width="44" height="10" rx="5" fill="#2b1631"/><circle cx="50" cy="62" r="5" fill="#ff4f2e" opacity=".6"/>',
+ beleza:'<rect x="36" y="44" width="28" height="44" rx="6" fill="#2b1631"/><rect x="40" y="30" width="20" height="16" rx="3" fill="#ffd23f"/><path d="M42 30 L42 14 Q50 6 58 18 L58 30z" fill="#ff4f2e"/>',
+ tech:'<path d="M22 54a28 28 0 0156 0" fill="none" stroke="#2b1631" stroke-width="8" stroke-linecap="round"/><rect x="12" y="50" width="20" height="32" rx="9" fill="#ff4f2e"/><rect x="68" y="50" width="20" height="32" rx="9" fill="#ff4f2e"/>',
+ natal:'<path d="M50 10l28 40H62l20 30H18l20-30H22z" fill="#1f8a4c"/><rect x="44" y="80" width="12" height="12" fill="#2b1631"/><circle cx="40" cy="48" r="4" fill="#ffd23f"/><circle cx="60" cy="62" r="4" fill="#ff4f2e"/><circle cx="46" cy="70" r="4" fill="#ffd23f"/>',
+ infantil:'<rect x="16" y="52" width="30" height="30" rx="4" fill="#ff4f2e"/><rect x="54" y="52" width="30" height="30" rx="4" fill="#ffd23f"/><rect x="34" y="22" width="32" height="30" rx="4" fill="#2b1631"/><circle cx="26" cy="52" r="4" fill="#ff4f2e"/><circle cx="74" cy="52" r="4" fill="#ffd23f"/>',
+ moda:'<path d="M22 40h56l6 46H16z" fill="#ff4f2e"/><path d="M36 40v-8a14 14 0 0128 0v8" fill="none" stroke="#2b1631" stroke-width="6"/><rect x="40" y="52" width="20" height="8" rx="4" fill="#ffd23f"/>'
+};
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=o=>o.por!=null&&o.de&&o.de>o.por?Math.round((1-o.por/o.de)*100):0;
+const safe=u=>/^https:\/\//.test(u)?u:'#';
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const $=s=>document.querySelector(s);
+const reais=OFERTAS.filter(o=>!o.exemplo);
+const LISTA=reais.length?reais:OFERTAS;
+$('#preview').hidden=!!reais.length;
+let st={cat:'todas',loja:'todas',ord:'desc',q:''},favs=ls.get('achados-favs',[]);
+
+const best=Math.max(0,...LISTA.map(pct));
+if(!best){st.ord='new';$('#ord').value='new';$('#ord').querySelector('[value=desc]').hidden=true}
+const ult=LISTA.map(o=>o.data).sort().pop()||'';const ultc=LISTA.map(o=>o.conf||o.data).sort().pop()||'';const minp=Math.min(...LISTA.filter(o=>o.por!=null).map(o=>o.por));
+$('#stats').innerHTML=`<span><b>${LISTA.length}</b> achadinhos</span>${best?`<span>até <b>${best}%</b> off</span>`:`<span>a partir de <b>${brl(minp)}</b></span>`}${ultc?`<span>atualizado em <b>${ultc.split('-').reverse().join('/')}</b></span>`:''}`;
+
+const chips=(el,arr,key)=>{el.innerHTML=arr.map(([k,l])=>`<button type="button" class="chip" data-k="${k}" aria-pressed="${st[key]==k}">${l}</button>`).join('');
+  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.k;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));draw()}};
+chips($('#cats'),CATS.filter(([k])=>k=='todas'||LISTA.some(o=>o.cat==k)),'cat');
+$('#lojas').innerHTML=LOJAS.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${st.loja==k}">${l}</button>`).join('');
+$('#lojas').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.loja=b.dataset.k;$('#lojas').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));draw()};
+$('#ord').onchange=e=>{st.ord=e.target.value;draw()};
+$('#q').oninput=e=>{st.q=e.target.value.trim().toLowerCase();draw();if(st.q&&scrollY<200)$('#achados').scrollIntoView({behavior:'smooth'})};
+
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+function draw(){
+  let l=LISTA.filter(o=>(st.cat=='todas'||o.cat==st.cat)&&(st.loja=='todas'||o.loja==st.loja)&&(!st.q||norm(o.nome+' '+(o.nota||'')).includes(norm(st.q))));
+  if(st.ord=='fav')l=l.filter(o=>favs.includes(o.id));
+  l.sort(st.ord=='low'?(a,b)=>(a.por??1e9)-(b.por??1e9):st.ord=='new'?(a,b)=>b.data.localeCompare(a.data):(a,b)=>pct(b)-pct(a));
+  $('#count').textContent=`${l.length} ${l.length==1?'achado':'achados'}`;
+  $('#grid').innerHTML=l.map(o=>{const p=pct(o),ml=o.loja=='ml';
+    return `<article class="card" data-id="${esc(o.id)}">
+    <div class="pic">${o.img?`<img src="${esc(o.img)}" alt="${esc(o.nome)}" loading="lazy">`:`<svg viewBox="0 0 100 100" aria-hidden="true">${ICON[o.cat]||ICON.casa}</svg>`}
+      ${p?`<span class="off">-${p}%</span>`:''}${o.data==ult?'<span class="novo">Novo hoje</span>':''}
+      <button class="fav" type="button" aria-label="Favoritar ${esc(o.nome)}" aria-pressed="${favs.includes(o.id)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></button>
+      ${o.video?`<button class="play" type="button" aria-label="Ver vídeo de ${esc(o.nome)}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Ver vídeo</button>`:''}</div>
+    <div class="info"><span class="store ${ml?'ml':'shopee'}">${ml?'Mercado Livre':'Shopee'}</span>
+      <h3>${esc(o.nome)}</h3>${o.nota?`<p class="n">${esc(o.nota)}</p>`:''}
+      <div class="pr">${o.de&&o.de>o.por?`<s>${brl(o.de)}</s>`:''}<b>${o.por==null?'Ver preço na loja':brl(o.por)}</b></div>${o.ate?`<span class="ate">até ${brl(o.ate)}</span>`:''}
+      ${o.extra?`<span class="extra">${esc(o.extra)}</span>`:''}${o.por==null?'':`<span class="conf">Preço conferido em ${esc((o.conf||o.data).split('-').reverse().join('/'))}</span>`}
+      <div class="row"><a class="btn go ${ml?'ml':''}" href="${esc(safe(o.link))}" rel="sponsored nofollow noopener" target="_blank">Ver ${ml?'no ML':'na Shopee'}</a>
+      <button class="cp" type="button" aria-label="Copiar link de ${esc(o.nome)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg></button></div>
+    </div></article>`}).join('')||`<div class="empty"><b>${st.ord=='fav'?'Nenhum favorito ainda':'Nada por aqui'}</b>${st.ord=='fav'?'Toque no coração dos achados para guardar aqui.':'Tente outra busca, categoria ou loja.'}</div>`;
+}
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)};
+const vid=$('#vid'),vp=$('#vplay');
+function abrirVideo(o){const ml=o.loja=='ml';
+  $('#vnome').textContent=o.nome;$('#vpreco').textContent=o.por==null?'Ver preço na loja':brl(o.por)+(o.ate?` até ${brl(o.ate)}`:'');
+  const a=$('#vlink');a.href=safe(o.link);a.className='btn go'+(ml?' ml':'');a.textContent=ml?'Ver no Mercado Livre':'Ver na Shopee';
+  vp.poster=o.img||'';vp.src=o.video;vid.showModal();vp.play().catch(()=>{})}
+vid.addEventListener('close',()=>{vp.pause();vp.removeAttribute('src');vp.load()});
+vid.addEventListener('click',e=>{if(e.target==vid||e.target.closest('#vx'))vid.close()});
+vp.addEventListener('error',()=>{if(vp.getAttribute('src'))toast('Não deu para abrir o vídeo agora')});
+$('#grid').addEventListener('click',async e=>{
+  const c=e.target.closest('.card');if(!c)return;const o=LISTA.find(x=>x.id==c.dataset.id);
+  if(e.target.closest('.play')){abrirVideo(o);return}
+  if(e.target.closest('.fav')){favs=favs.includes(o.id)?favs.filter(x=>x!=o.id):[...favs,o.id];ls.set('achados-favs',favs);e.target.closest('.fav').setAttribute('aria-pressed',favs.includes(o.id));toast(favs.includes(o.id)?'Salvo nos favoritos':'Removido dos favoritos');if(st.ord=='fav')draw()}
+  if(e.target.closest('.cp')){try{await navigator.clipboard.writeText(`${o.nome}${o.por==null?'':' por '+brl(o.por)}: ${safe(o.link)}`);toast('Link copiado!')}catch(err){toast('Não deu para copiar aqui')}}
+});
+const U='https://loja.uiclap.com/titulo/';
+const B=[
+ ['Cidades para Descobrir',[['01','Florianópolis','ua225368'],['02','Balneário Camboriú','ua225374'],['03','Rio de Janeiro','ua225381'],['04','Paris','ua225392'],['05','Salvador','ua225401'],['06','São Paulo','ua225409'],['07','São Francisco do Sul','ua225413'],['08','Barra Velha','ua225415'],['09','Roma','ua225416'],['10','Londres','ua225418']]],
+ ['Fé e vida cristã',[['ua227907','100 Dias com Jesus','ua227907'],['ua227668','O Silêncio do Inimigo','ua227668'],['ua227672','Quando Deus Parece em Silêncio','ua227672'],['ua227675','Depois do Perdão','ua227675'],['ua230157','A Guerra Dentro de Mim','ua230157'],['ua230167','A Fé em Meio ao Medo','ua230167'],['ua235479','Deus nos Dias Comuns','ua235479'],['ua230631','Amigos do Céu','ua230631'],['ua235467','40 Dias de Oração pelos Filhos','ua235467'],['ua235478','100 Dias de Oração pela Família','ua235478'],['ua235485','A Graça de Cada Dia','ua235485']]],
+ ['Outros livros',[['viagem-floripa.jpg','Florianópolis: uma viagem pela história','ua222050'],['viagem-balneario.jpg','Balneário Camboriú: uma viagem pela história','ua222244'],['war','A Segunda Guerra Mundial','ua225424'],['ua235471','Os Segredos do Banco do Vaticano','ua235471'],['ua235474','Gigantes dos Mares','ua235474'],['ua235489','O Pequeno Príncipe','ua235489'],['ua235736','O Homem É o Que Ele Pensa','ua235736'],['ua235732','O Peso de Ser Útil','ua235732'],['ua235742','Ilha de Santa Catarina','ua235742']]]
+];
+const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+B.unshift(['Todos',mix(B.flatMap(b=>b[1]))]);
+let bt=0;
+const btabs=$('#btabs');
+btabs.innerHTML=B.map(([k,l],i)=>`<button type="button" class="chip" data-t="${i}" aria-pressed="${i==bt}">${k} <span style="opacity:.6">${l.length}</span></button>`).join('');
+btabs.onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;bt=+b.dataset.t;btabs.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));shelf()};
+function shelf(){$('#shelf').innerHTML=B[bt][1].map(([img,t,id])=>`<a class="book" href="${U+id}/"><img src="capas/${img.includes('.')?img:img+'.webp'}" alt="Capa de ${t}" loading="lazy"><h3>${t}</h3><span>Ver na UICLAP →</span></a>`).join('');$('#shelf').scrollLeft=0}
+const bstep=d=>{const s=$('#shelf');s.scrollBy({left:d*s.clientWidth*.8,behavior:'smooth'})};
+$('#bprev').onclick=()=>bstep(-1);$('#bnext').onclick=()=>bstep(1);
+$('#shelf').addEventListener('keydown',e=>{if(e.key=='ArrowLeft'){e.preventDefault();bstep(-1)}if(e.key=='ArrowRight'){e.preventDefault();bstep(1)}});
+shelf();
+draw();
+}
+</script>
+</body>
+</html>
+
+</body></html>
+
+</body></html>
+</body></html>
+</body></html>
