@@ -1,0 +1,76 @@
+{
+ "nome": "140_so-um-segundo_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "titulo": "Como pedir só<br>um segundo?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "140_a",
+     "texto": "Como pedir só um segundo?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Just a second!",
+   "trad": "Só um segundo!",
+   "falas": [
+    {
+     "arq": "140_f1",
+     "texto": "Just a second!",
+     "card": 1
+    },
+    {
+     "arq": "140_t1",
+     "texto": "Só um segundo!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Just a second!",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "140_f1",
+     "texto": "Just a second!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "I’ll be right back!",
+   "trad": "Já volto!",
+   "pergunta": "E pra dizer<br>já volto?",
+   "falas": [
+    {
+     "arq": "140_q2",
+     "texto": "E pra dizer já volto?"
+    },
+    {
+     "arq": "140_f2",
+     "texto": "I'll be right back!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

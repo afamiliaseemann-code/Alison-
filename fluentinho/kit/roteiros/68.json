@@ -1,75 +1,113 @@
 {
- "nome": "68_quiz-it-s-raining-cats-and-dogs_EN_v01",
+ "nome": "68_feliz-aniversario-5-idiomas_MULTI_v01",
  "cenas": [
   {
-   "bg": "menta",
-   "pose": "susto",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em inglês",
-   "frase": "It’s raining cats and dogs!",
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "“Feliz aniversário”<br>em 5 idiomas",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "68_f1",
-     "texto": "It's raining cats and dogs!",
-     "card": 1,
-     "gap": 0.3
+     "arq": "68_a",
+     "texto": "Como se diz feliz aniversário em cinco idiomas?"
     }
    ],
-   "fim": 0.5,
-   "flag": "uk"
-  },
-  {
-   "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Chove muito!",
-    "Olha os bichos!",
-    "Que bagunça!"
-   ],
-   "resposta": 0,
-   "flag": null,
-   "falas": [
-    {
-     "arq": "68_op",
-     "texto": "Letra A: Chove muito. Letra B: Olha os bichos. Ou letra C: Que bagunça?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_A",
-     "texto": "Resposta: letra A!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
+   "fim": 0.4
   },
   {
    "bg": "amarelo",
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "It’s raining cats and dogs!",
-   "trad": "Está chovendo muito!",
+   "frase": "Happy birthday!",
+   "grande": 1,
+   "n": 1,
    "falas": [
     {
-     "arq": "68_f1",
-     "texto": "It's raining cats and dogs!",
+     "arq": "68_en",
+     "texto": "Happy birthday!",
      "card": 1
-    },
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Feliz cumpleaños!",
+   "grande": 1,
+   "n": 2,
+   "falas": [
     {
-     "arq": "68_t1",
-     "texto": "Está chovendo muito!",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "68_es",
+     "texto": "¡Feliz cumpleaños!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Joyeux anniversaire !",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "68_fr",
+     "texto": "Joyeux anniversaire !",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Buon compleanno!",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "68_it",
+     "texto": "Buon compleanno!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Alles Gute!",
+   "grande": 1,
+   "n": 5,
+   "falas": [
+    {
+     "arq": "68_de",
+     "texto": "Alles Gute!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
     }
    ],
    "fim": 0.9

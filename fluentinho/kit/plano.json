@@ -62,6 +62,24 @@
 },
 {
 "n": "13",
+"tema": "conversa-cafe",
+"idioma": "EN",
+"feito": "2026-12-26",
+"dados": [
+"C",
+"en",
+"cafe",
+"cafe",
+"No café",
+"Pedindo um café em inglês!",
+"Hi! What can I get you?=Oi! O que vai querer?",
+"A latte, please.=Um café com leite, por favor.",
+"Anything else?=Mais alguma coisa?",
+"No, that's all. Thanks!=Não, é só isso. Obrigado!"
+]
+},
+{
+"n": "14",
 "tema": "a-conta-por-favor",
 "idioma": "ES",
 "feito": null,
@@ -78,7 +96,7 @@
 ]
 },
 {
-"n": "14",
+"n": "15",
 "tema": "obrigado-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -93,7 +111,7 @@
 ]
 },
 {
-"n": "15",
+"n": "16",
 "tema": "um-cafe-sem-acucar-por-favor",
 "idioma": "FR",
 "feito": null,
@@ -110,7 +128,24 @@
 ]
 },
 {
-"n": "16",
+"n": "17",
+"tema": "curiosidade-arigato",
+"idioma": "JA",
+"feito": "2026-12-26",
+"dados": [
+"K",
+"ja",
+"susto",
+"Arigatô veio do português?",
+"Arigatō!~ありがとう！",
+"Obrigado!",
+"É mito! A palavra já existia antes dos portugueses chegarem!",
+"Mas tem uma que veio!",
+"Em japonês, pão é pan, e essa veio do português mesmo!"
+]
+},
+{
+"n": "18",
 "tema": "um-copo-de-agua-por-favor",
 "idioma": "IT",
 "feito": null,
@@ -127,7 +162,7 @@
 ]
 },
 {
-"n": "17",
+"n": "19",
 "tema": "quiz-que-padre",
 "idioma": "ES",
 "feito": null,
@@ -145,7 +180,7 @@
 ]
 },
 {
-"n": "18",
+"n": "20",
 "tema": "falso-amigo-pretend",
 "idioma": "EN",
 "feito": null,
@@ -159,7 +194,25 @@
 ]
 },
 {
-"n": "19",
+"n": "21",
+"tema": "conversa-encontrando-um-amigo",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"C",
+"es",
+"encontrando-um-amigo",
+"wave",
+"Encontrando um amigo",
+"Encontrou um amigo na Espanha?",
+"¡Hola! ¿Cómo estás?=Oi! Como você está?",
+"Muy bien, ¿y tú?=Muito bem, e você?",
+"Bien. ¿Tomamos algo?=Bem. Vamos beber algo?",
+"¡Claro, vamos!=Claro, vamos!"
+]
+},
+{
+"n": "22",
 "tema": "voce-pode-me-ajudar",
 "idioma": "DE",
 "feito": null,
@@ -176,7 +229,7 @@
 ]
 },
 {
-"n": "20",
+"n": "23",
 "tema": "agua-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -191,7 +244,24 @@
 ]
 },
 {
-"n": "21",
+"n": "24",
+"tema": "curiosidade-kuhlschrank",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"K",
+"de",
+"pensa",
+"Como o alemão diz geladeira?",
+"Kühlschrank",
+"geladeira",
+"Ao pé da letra, é armário gelado!",
+"E tem mais!",
+"Todo substantivo alemão começa com letra maiúscula!"
+]
+},
+{
+"n": "25",
 "tema": "bom-dia",
 "idioma": "JA",
 "feito": null,
@@ -208,7 +278,7 @@
 ]
 },
 {
-"n": "22",
+"n": "26",
 "tema": "quiz-c-est-pas-grave",
 "idioma": "FR",
 "feito": null,
@@ -226,7 +296,7 @@
 ]
 },
 {
-"n": "23",
+"n": "27",
 "tema": "podemos-dividir-a-conta",
 "idioma": "EN",
 "feito": null,
@@ -243,7 +313,25 @@
 ]
 },
 {
-"n": "24",
+"n": "28",
+"tema": "conversa-na-padaria",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"C",
+"fr",
+"na-padaria",
+"boina",
+"Na padaria",
+"Conversa na padaria, em francês!",
+"Bonjour ! Vous désirez ?=Bom dia! O que deseja?",
+"Deux croissants, s'il vous plaît.=Dois croissants, por favor.",
+"Et avec ça ?=Mais alguma coisa?",
+"C'est tout, merci !=É só isso, obrigado!"
+]
+},
+{
+"n": "29",
 "tema": "falso-amigo-burro",
 "idioma": "IT",
 "feito": null,
@@ -257,7 +345,7 @@
 ]
 },
 {
-"n": "25",
+"n": "30",
 "tema": "onde-fica-a-saida",
 "idioma": "ES",
 "feito": null,
@@ -274,7 +362,7 @@
 ]
 },
 {
-"n": "26",
+"n": "31",
 "tema": "bom-dia-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -289,7 +377,24 @@
 ]
 },
 {
-"n": "27",
+"n": "32",
+"tema": "curiosidade-ciao",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"K",
+"it",
+"wave",
+"De onde veio o nosso tchau?",
+"Ciao!",
+"Oi! / Tchau!",
+"Veio de Veneza, e queria dizer: sou seu escravo!",
+"E tem mais!",
+"Na Itália, ele serve pra dizer oi e pra dizer tchau!"
+]
+},
+{
+"n": "33",
 "tema": "quiz-in-bocca-al-lupo",
 "idioma": "IT",
 "feito": null,
@@ -307,7 +412,7 @@
 ]
 },
 {
-"n": "28",
+"n": "34",
 "tema": "voce-pode-repetir",
 "idioma": "FR",
 "feito": null,
@@ -324,7 +429,7 @@
 ]
 },
 {
-"n": "29",
+"n": "35",
 "tema": "uma-mesa-pra-dois-por-favor",
 "idioma": "IT",
 "feito": null,
@@ -341,7 +446,25 @@
 ]
 },
 {
-"n": "30",
+"n": "36",
+"tema": "conversa-na-sorveteria",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"C",
+"it",
+"na-sorveteria",
+"wave",
+"Na sorveteria",
+"Pedindo um sorvete na Itália!",
+"Ciao! Cosa prendi?=Oi! O que vai querer?",
+"Un cono, per favore.=Uma casquinha, por favor.",
+"Che gusti vuoi?=Quais sabores você quer?",
+"Limone e fragola!=Limão e morango!"
+]
+},
+{
+"n": "37",
 "tema": "falso-amigo-entendre",
 "idioma": "FR",
 "feito": null,
@@ -355,7 +478,7 @@
 ]
 },
 {
-"n": "31",
+"n": "38",
 "tema": "onde-fica-a-estacao",
 "idioma": "DE",
 "feito": null,
@@ -372,7 +495,24 @@
 ]
 },
 {
-"n": "32",
+"n": "39",
+"tema": "curiosidade-ok",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"K",
+"en",
+"susto",
+"De onde veio o OK?",
+"OK!",
+"Tudo certo!",
+"A origem mais aceita é uma piada de jornal, em 1839!",
+"Que piada?",
+"Era a sigla de tudo certo, escrito errado de propósito!"
+]
+},
+{
+"n": "40",
 "tema": "quiz-ich-drucke-dir-die-daumen",
 "idioma": "DE",
 "feito": null,
@@ -390,7 +530,7 @@
 ]
 },
 {
-"n": "33",
+"n": "41",
 "tema": "boa-noite-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -405,7 +545,7 @@
 ]
 },
 {
-"n": "34",
+"n": "42",
 "tema": "muito-obrigado",
 "idioma": "JA",
 "feito": null,
@@ -422,7 +562,25 @@
 ]
 },
 {
-"n": "35",
+"n": "43",
+"tema": "conversa-se-conhecendo",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"C",
+"de",
+"se-conhecendo",
+"wave",
+"Se conhecendo",
+"Conversa pra conhecer alguém, em alemão!",
+"Woher kommst du?=De onde você é?",
+"Aus Brasilien!=Do Brasil!",
+"Sprichst du Deutsch?=Você fala alemão?",
+"Ja, ein bisschen!=Sim, um pouco!"
+]
+},
+{
+"n": "44",
 "tema": "um-lugar-na-janela-por-favor",
 "idioma": "EN",
 "feito": null,
@@ -439,7 +597,7 @@
 ]
 },
 {
-"n": "36",
+"n": "45",
 "tema": "falso-amigo-rat",
 "idioma": "DE",
 "feito": null,
@@ -453,7 +611,7 @@
 ]
 },
 {
-"n": "37",
+"n": "46",
 "tema": "quiz-ringo",
 "idioma": "JA",
 "feito": null,
@@ -471,7 +629,24 @@
 ]
 },
 {
-"n": "38",
+"n": "47",
+"tema": "curiosidade-sobremesa",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"K",
+"es",
+"susto",
+"Sobremesa em espanhol não é doce?",
+"Sobremesa",
+"conversa depois de comer",
+"É aquela conversa que continua na mesa depois da comida!",
+"E o doce?",
+"O doce depois da refeição se chama postre!"
+]
+},
+{
+"n": "48",
 "tema": "voce-tem-um-tamanho-maior",
 "idioma": "ES",
 "feito": null,
@@ -488,7 +663,7 @@
 ]
 },
 {
-"n": "39",
+"n": "49",
 "tema": "por-favor-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -503,7 +678,7 @@
 ]
 },
 {
-"n": "40",
+"n": "50",
 "tema": "uma-passagem-pra-paris-por-favor",
 "idioma": "FR",
 "feito": null,
@@ -520,7 +695,25 @@
 ]
 },
 {
-"n": "41",
+"n": "51",
+"tema": "conversa-se-conhecendo",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"C",
+"en",
+"se-conhecendo",
+"wave",
+"Se conhecendo",
+"Como puxar conversa em inglês?",
+"Hi! What's your name?=Oi! Qual é o seu nome?",
+"I'm Lingo. And you?=Eu sou o Lingo. E você?",
+"I'm Bella. Nice to meet you!=Sou a Bella. Prazer!",
+"Nice to meet you too!=O prazer é meu!"
+]
+},
+{
+"n": "52",
 "tema": "vamos-tomar-um-cafe",
 "idioma": "IT",
 "feito": null,
@@ -537,7 +730,7 @@
 ]
 },
 {
-"n": "42",
+"n": "53",
 "tema": "falso-amigo-exquisito",
 "idioma": "ES",
 "feito": null,
@@ -551,7 +744,24 @@
 ]
 },
 {
-"n": "43",
+"n": "54",
+"tema": "curiosidade-quatre-vingt-dix-neuf",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"K",
+"fr",
+"susto",
+"Como se diz 99 em francês?",
+"Quatre-vingt-dix-neuf",
+"noventa e nove",
+"Ao pé da letra: quatro vintes, dez e nove!",
+"Nem todos fazem essa conta!",
+"Na Bélgica e na Suíça, noventa tem uma palavra só!"
+]
+},
+{
+"n": "55",
 "tema": "quiz-buongiorno-come-stai",
 "idioma": "IT",
 "feito": null,
@@ -569,7 +779,7 @@
 ]
 },
 {
-"n": "44",
+"n": "56",
 "tema": "um-cafe-por-favor",
 "idioma": "DE",
 "feito": null,
@@ -586,7 +796,7 @@
 ]
 },
 {
-"n": "45",
+"n": "57",
 "tema": "com-licenca",
 "idioma": "JA",
 "feito": null,
@@ -603,7 +813,25 @@
 ]
 },
 {
-"n": "46",
+"n": "58",
+"tema": "conversa-pedindo-direcao",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"C",
+"es",
+"pedindo-direcao",
+"mala",
+"Pedindo direção",
+"Alguém te pediu direção em espanhol?",
+"Perdón, ¿dónde está el metro?=Com licença, onde fica o metrô?",
+"Todo recto, está cerca.=Siga reto, é perto.",
+"¿Puedo ir a pie?=Dá pra ir a pé?",
+"Sí, son cinco minutos.=Sim, são cinco minutos."
+]
+},
+{
+"n": "59",
 "tema": "desculpa-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -618,7 +846,7 @@
 ]
 },
 {
-"n": "47",
+"n": "60",
 "tema": "quiz-bonne-nuit-a-demain",
 "idioma": "FR",
 "feito": null,
@@ -636,7 +864,7 @@
 ]
 },
 {
-"n": "48",
+"n": "61",
 "tema": "falso-amigo-push",
 "idioma": "EN",
 "feito": null,
@@ -650,7 +878,24 @@
 ]
 },
 {
-"n": "49",
+"n": "62",
+"tema": "curiosidade-ohrwurm",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"K",
+"de",
+"fones",
+"Música grudada na cabeça tem nome?",
+"Ohrwurm",
+"música que não sai da cabeça",
+"Em alemão, ela é um verme de ouvido!",
+"E tem mais!",
+"O inglês gostou tanto que copiou a ideia!"
+]
+},
+{
+"n": "63",
 "tema": "eu-tenho-uma-reserva",
 "idioma": "EN",
 "feito": null,
@@ -667,7 +912,7 @@
 ]
 },
 {
-"n": "50",
+"n": "64",
 "tema": "a-gente-se-ve-as-oito",
 "idioma": "ES",
 "feito": null,
@@ -684,7 +929,7 @@
 ]
 },
 {
-"n": "51",
+"n": "65",
 "tema": "quiz-kore-wa-nan-desu-ka",
 "idioma": "JA",
 "feito": null,
@@ -702,7 +947,25 @@
 ]
 },
 {
-"n": "52",
+"n": "66",
+"tema": "conversa-aceita-um-cafe",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"C",
+"ja",
+"aceita-um-cafe",
+"cafe",
+"Aceita um café?",
+"Uma conversa educada em japonês!",
+"Ogenki desu ka?~お元気ですか？=Tudo bem com você?",
+"Hai, genki desu!~はい、元気です！=Sim, tudo bem!",
+"Kōhī wa ikaga desu ka?~コーヒーはいかがですか？=Aceita um café?",
+"Hai, onegai shimasu!~はい、お願いします！=Sim, por favor!"
+]
+},
+{
+"n": "67",
 "tema": "sinto-sua-falta",
 "idioma": "FR",
 "feito": null,
@@ -719,7 +982,7 @@
 ]
 },
 {
-"n": "53",
+"n": "68",
 "tema": "feliz-aniversario-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -734,7 +997,24 @@
 ]
 },
 {
-"n": "54",
+"n": "69",
+"tema": "curiosidade-tsundoku",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"K",
+"ja",
+"pensa",
+"Você compra livro e não lê?",
+"Tsundoku~積ん読",
+"comprar livros e não ler",
+"Em japonês, esse costume tem nome!",
+"Marca o culpado!",
+"É deixar os livros empilhados em casa, sem ler!"
+]
+},
+{
+"n": "70",
 "tema": "falso-amigo-salire",
 "idioma": "IT",
 "feito": null,
@@ -748,7 +1028,7 @@
 ]
 },
 {
-"n": "55",
+"n": "71",
 "tema": "quanto-custa",
 "idioma": "IT",
 "feito": null,
@@ -765,7 +1045,7 @@
 ]
 },
 {
-"n": "56",
+"n": "72",
 "tema": "bom-apetite",
 "idioma": "DE",
 "feito": null,
@@ -782,7 +1062,25 @@
 ]
 },
 {
-"n": "57",
+"n": "73",
+"tema": "conversa-se-conhecendo",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"C",
+"fr",
+"se-conhecendo",
+"boina",
+"Se conhecendo",
+"Como puxar conversa em francês?",
+"Tu t'appelles comment ?=Como você se chama?",
+"Je m'appelle Lingo.=Eu me chamo Lingo.",
+"Tu viens d'où ?=De onde você é?",
+"Je viens du Brésil !=Eu sou do Brasil!"
+]
+},
+{
+"n": "74",
 "tema": "quiz-como-te-llamas",
 "idioma": "ES",
 "feito": null,
@@ -800,7 +1098,7 @@
 ]
 },
 {
-"n": "58",
+"n": "75",
 "tema": "ate-amanha",
 "idioma": "JA",
 "feito": null,
@@ -817,7 +1115,7 @@
 ]
 },
 {
-"n": "59",
+"n": "76",
 "tema": "falso-amigo-apellido",
 "idioma": "ES",
 "feito": null,
@@ -831,7 +1129,24 @@
 ]
 },
 {
-"n": "60",
+"n": "77",
+"tema": "curiosidade-the-quick-brown-fox-jump",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"K",
+"en",
+"pensa",
+"Que frase usa o alfabeto inteiro?",
+"The quick brown fox jumps over the lazy dog.",
+"A rápida raposa marrom pula sobre o cachorro preguiçoso.",
+"Ela tem todas as letras do alfabeto inglês!",
+"Pra que serve?",
+"É muito usada pra testar teclados e tipos de letra!"
+]
+},
+{
+"n": "78",
 "tema": "saude-no-brinde-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -846,7 +1161,7 @@
 ]
 },
 {
-"n": "61",
+"n": "79",
 "tema": "desculpa-nao-vou-conseguir-ir",
 "idioma": "EN",
 "feito": null,
@@ -863,7 +1178,7 @@
 ]
 },
 {
-"n": "62",
+"n": "80",
 "tema": "quiz-ich-habe-hunger",
 "idioma": "DE",
 "feito": null,
@@ -881,7 +1196,25 @@
 ]
 },
 {
-"n": "63",
+"n": "81",
+"tema": "conversa-no-hotel",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"C",
+"en",
+"no-hotel",
+"mala",
+"No hotel",
+"Chegando no hotel, em inglês!",
+"Good evening! Checking in?=Boa noite! Vai fazer o check-in?",
+"Yes, I have a booking.=Sim, tenho uma reserva.",
+"Your name, please?=Seu nome, por favor?",
+"Lingo, with an L.=Lingo, com L."
+]
+},
+{
+"n": "82",
 "tema": "um-momento-por-favor",
 "idioma": "ES",
 "feito": null,
@@ -898,7 +1231,7 @@
 ]
 },
 {
-"n": "64",
+"n": "83",
 "tema": "uma-sobremesa-por-favor",
 "idioma": "FR",
 "feito": null,
@@ -915,7 +1248,24 @@
 ]
 },
 {
-"n": "65",
+"n": "84",
+"tema": "curiosidade-que",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"K",
+"es",
+"pensa",
+"Por que o espanhol vira o ponto?",
+"¿Qué?",
+"O quê?",
+"O sinal invertido avisa que a pergunta já vai começar!",
+"E tem mais!",
+"Com a exclamação é igual: um no começo, outro no fim!"
+]
+},
+{
+"n": "85",
 "tema": "falso-amigo-parents",
 "idioma": "EN",
 "feito": null,
@@ -929,7 +1279,7 @@
 ]
 },
 {
-"n": "66",
+"n": "86",
 "tema": "amigo-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -944,7 +1294,7 @@
 ]
 },
 {
-"n": "67",
+"n": "87",
 "tema": "sinto-sua-falta",
 "idioma": "IT",
 "feito": null,
@@ -961,7 +1311,25 @@
 ]
 },
 {
-"n": "68",
+"n": "88",
+"tema": "conversa-se-conhecendo",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"C",
+"it",
+"se-conhecendo",
+"wave",
+"Se conhecendo",
+"Conversa pra fazer amigos na Itália!",
+"Di dove sei?=De onde você é?",
+"Sono brasiliano!=Sou brasileiro!",
+"Parli bene l'italiano!=Você fala bem italiano!",
+"Grazie, sto imparando!=Obrigado, estou aprendendo!"
+]
+},
+{
+"n": "89",
 "tema": "quiz-it-s-raining-cats-and-dogs",
 "idioma": "EN",
 "feito": null,
@@ -979,7 +1347,7 @@
 ]
 },
 {
-"n": "69",
+"n": "90",
 "tema": "ate-logo",
 "idioma": "DE",
 "feito": null,
@@ -996,7 +1364,7 @@
 ]
 },
 {
-"n": "70",
+"n": "91",
 "tema": "prazer-em-conhecer",
 "idioma": "JA",
 "feito": null,
@@ -1013,7 +1381,24 @@
 ]
 },
 {
-"n": "71",
+"n": "92",
+"tema": "curiosidade-paparazzi",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"K",
+"it",
+"wave",
+"De onde veio a palavra paparazzi?",
+"Paparazzi",
+"fotógrafos de famosos",
+"Veio de Paparazzo, um fotógrafo de um filme de Fellini!",
+"E tem mais!",
+"Paparazzi já é plural! Um só é paparazzo!"
+]
+},
+{
+"n": "93",
 "tema": "falso-amigo-rato",
 "idioma": "ES",
 "feito": null,
@@ -1027,7 +1412,7 @@
 ]
 },
 {
-"n": "72",
+"n": "94",
 "tema": "quiz-tengo-ganas-de-cafe",
 "idioma": "ES",
 "feito": null,
@@ -1045,7 +1430,7 @@
 ]
 },
 {
-"n": "73",
+"n": "95",
 "tema": "familia-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -1060,7 +1445,25 @@
 ]
 },
 {
-"n": "74",
+"n": "96",
+"tema": "conversa-no-telefone",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"C",
+"es",
+"no-telefone",
+"fones",
+"No telefone",
+"Como atender o telefone na Espanha?",
+"¿Diga?=Alô?",
+"Hola, ¿está Marta?=Oi, a Marta está?",
+"Sí, soy yo. ¿Quién es?=Sim, sou eu. Quem é?",
+"¡Soy Lingo!=É o Lingo!"
+]
+},
+{
+"n": "97",
 "tema": "pra-viagem-por-favor",
 "idioma": "EN",
 "feito": null,
@@ -1077,7 +1480,7 @@
 ]
 },
 {
-"n": "75",
+"n": "98",
 "tema": "quanto-custa",
 "idioma": "ES",
 "feito": null,
@@ -1094,7 +1497,24 @@
 ]
 },
 {
-"n": "76",
+"n": "99",
+"tema": "curiosidade-komorebi",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"K",
+"ja",
+"coracao",
+"Uma palavra só pra luz do sol?",
+"Komorebi~木漏れ日",
+"luz do sol entre as folhas",
+"É a luz do sol que passa entre as folhas das árvores!",
+"Bonito, né?",
+"O português não tem uma palavra só pra isso!"
+]
+},
+{
+"n": "100",
 "tema": "quiz-ca-marche",
 "idioma": "FR",
 "feito": null,
@@ -1112,7 +1532,7 @@
 ]
 },
 {
-"n": "77",
+"n": "101",
 "tema": "falso-amigo-library",
 "idioma": "EN",
 "feito": null,
@@ -1126,7 +1546,7 @@
 ]
 },
 {
-"n": "78",
+"n": "102",
 "tema": "ate-logo",
 "idioma": "FR",
 "feito": null,
@@ -1143,7 +1563,25 @@
 ]
 },
 {
-"n": "79",
+"n": "103",
+"tema": "conversa-na-padaria",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"C",
+"de",
+"na-padaria",
+"wave",
+"Na padaria",
+"Conversa na padaria, em alemão!",
+"Guten Tag! Was möchten Sie?=Boa tarde! O que deseja?",
+"Zwei Brötchen, bitte.=Dois pãezinhos, por favor.",
+"Sonst noch etwas?=Mais alguma coisa?",
+"Nein, danke!=Não, obrigado!"
+]
+},
+{
+"n": "104",
 "tema": "que-horas-sao",
 "idioma": "IT",
 "feito": null,
@@ -1160,7 +1598,7 @@
 ]
 },
 {
-"n": "80",
+"n": "105",
 "tema": "boa-sorte-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -1175,7 +1613,7 @@
 ]
 },
 {
-"n": "81",
+"n": "106",
 "tema": "eu-nao-entendo",
 "idioma": "DE",
 "feito": null,
@@ -1192,7 +1630,24 @@
 ]
 },
 {
-"n": "82",
+"n": "107",
+"tema": "curiosidade-oiseau",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"K",
+"fr",
+"boina",
+"Uma palavra com todas as vogais?",
+"Oiseau",
+"pássaro",
+"Ela tem as cinco vogais: a, e, i, o, u!",
+"E a pronúncia?",
+"Nenhuma dessas vogais soa como a gente espera!"
+]
+},
+{
+"n": "108",
 "tema": "quiz-non-vedo-l-ora",
 "idioma": "IT",
 "feito": null,
@@ -1210,7 +1665,7 @@
 ]
 },
 {
-"n": "83",
+"n": "109",
 "tema": "falso-amigo-oficina",
 "idioma": "ES",
 "feito": null,
@@ -1224,7 +1679,7 @@
 ]
 },
 {
-"n": "84",
+"n": "110",
 "tema": "obrigado-por-esta-comida",
 "idioma": "JA",
 "feito": null,
@@ -1241,7 +1696,25 @@
 ]
 },
 {
-"n": "85",
+"n": "111",
+"tema": "conversa-fazendo-planos",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"C",
+"en",
+"fazendo-planos",
+"pizza",
+"Fazendo planos",
+"Te chamaram pra sair em inglês?",
+"Are you free tonight?=Está livre hoje à noite?",
+"Yes! What's the plan?=Sim! Qual é o plano?",
+"Let's get pizza!=Vamos comer pizza!",
+"I'm in!=Tô dentro!"
+]
+},
+{
+"n": "112",
 "tema": "eu-perdi-meu-voo",
 "idioma": "EN",
 "feito": null,
@@ -1258,7 +1731,7 @@
 ]
 },
 {
-"n": "86",
+"n": "113",
 "tema": "parabens-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -1273,7 +1746,24 @@
 ]
 },
 {
-"n": "87",
+"n": "114",
+"tema": "curiosidade-handschuh",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"K",
+"de",
+"susto",
+"Por que o alemão tem palavras gigantes?",
+"Handschuh",
+"luva",
+"Ele junta palavras! Luva, por exemplo, é sapato de mão!",
+"E tem mais!",
+"Dá pra juntar várias, por isso ficam tão compridas!"
+]
+},
+{
+"n": "115",
 "tema": "quiz-das-ist-mir-wurst",
 "idioma": "DE",
 "feito": null,
@@ -1291,7 +1781,7 @@
 ]
 },
 {
-"n": "88",
+"n": "116",
 "tema": "uma-garrafa-de-agua-por-favor",
 "idioma": "ES",
 "feito": null,
@@ -1308,7 +1798,7 @@
 ]
 },
 {
-"n": "89",
+"n": "117",
 "tema": "falso-amigo-actually",
 "idioma": "EN",
 "feito": null,
@@ -1322,7 +1812,25 @@
 ]
 },
 {
-"n": "90",
+"n": "118",
+"tema": "conversa-cinema",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"C",
+"fr",
+"cinema",
+"coracao",
+"Convite pro cinema",
+"Um convite em francês!",
+"On va au cinéma ?=Vamos ao cinema?",
+"Oui ! À quelle heure ?=Sim! A que horas?",
+"À huit heures.=Às oito horas.",
+"D'accord, à ce soir !=Combinado, até a noite!"
+]
+},
+{
+"n": "119",
 "tema": "perdao",
 "idioma": "FR",
 "feito": null,
@@ -1339,7 +1847,7 @@
 ]
 },
 {
-"n": "91",
+"n": "120",
 "tema": "um-sorvete-de-chocolate-por-favor",
 "idioma": "IT",
 "feito": null,
@@ -1356,7 +1864,7 @@
 ]
 },
 {
-"n": "92",
+"n": "121",
 "tema": "quiz-daijobu",
 "idioma": "JA",
 "feito": null,
@@ -1374,7 +1882,24 @@
 ]
 },
 {
-"n": "93",
+"n": "122",
+"tema": "curiosidade-goodbye",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"K",
+"en",
+"wave",
+"Goodbye já foi uma bênção?",
+"Goodbye!",
+"Tchau!",
+"Sim! Nasceu de uma frase antiga: Deus esteja com você!",
+"E tem mais!",
+"O nosso adeus também tem Deus no nome!"
+]
+},
+{
+"n": "123",
 "tema": "cafe-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -1389,7 +1914,7 @@
 ]
 },
 {
-"n": "94",
+"n": "124",
 "tema": "a-conta-por-favor",
 "idioma": "DE",
 "feito": null,
@@ -1406,7 +1931,7 @@
 ]
 },
 {
-"n": "95",
+"n": "125",
 "tema": "falso-amigo-borracha",
 "idioma": "ES",
 "feito": null,
@@ -1420,7 +1945,25 @@
 ]
 },
 {
-"n": "96",
+"n": "126",
+"tema": "conversa-no-trem",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"C",
+"it",
+"no-trem",
+"mala",
+"No trem",
+"Conversa no trem, em italiano!",
+"Dove vai?=Pra onde você vai?",
+"Vado a Roma.=Vou pra Roma.",
+"Anch'io! A che ora parti?=Eu também! A que horas você sai?",
+"Alle nove.=Às nove."
+]
+},
+{
+"n": "127",
 "tema": "boa-noite-ao-dormir",
 "idioma": "JA",
 "feito": null,
@@ -1437,7 +1980,7 @@
 ]
 },
 {
-"n": "97",
+"n": "128",
 "tema": "quiz-piece-of-cake",
 "idioma": "EN",
 "feito": null,
@@ -1455,7 +1998,24 @@
 ]
 },
 {
-"n": "98",
+"n": "129",
+"tema": "curiosidade-ojala",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"K",
+"es",
+"coracao",
+"Ojalá e oxalá são parentes?",
+"¡Ojalá!",
+"Tomara!",
+"São! As duas vieram do árabe, com a ideia de se Deus quiser!",
+"E tem mais!",
+"O árabe deixou milhares de palavras no espanhol!"
+]
+},
+{
+"n": "130",
 "tema": "estou-morrendo-de-fome",
 "idioma": "EN",
 "feito": null,
@@ -1472,7 +2032,7 @@
 ]
 },
 {
-"n": "99",
+"n": "131",
 "tema": "tchau-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -1487,7 +2047,7 @@
 ]
 },
 {
-"n": "100",
+"n": "132",
 "tema": "eu-me-chamo-lingo",
 "idioma": "ES",
 "feito": null,
@@ -1504,7 +2064,25 @@
 ]
 },
 {
-"n": "101",
+"n": "133",
+"tema": "conversa-no-restaurante",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"C",
+"es",
+"no-restaurante",
+"menu",
+"No restaurante",
+"Conversa com o garçom, em espanhol!",
+"¿Qué desea beber?=O que deseja beber?",
+"Un zumo de naranja.=Um suco de laranja.",
+"¿Y para comer?=E pra comer?",
+"Una tortilla, por favor.=Uma tortilha, por favor."
+]
+},
+{
+"n": "134",
 "tema": "falso-amigo-largo",
 "idioma": "ES",
 "feito": null,
@@ -1518,7 +2096,7 @@
 ]
 },
 {
-"n": "102",
+"n": "135",
 "tema": "quiz-me-da-igual",
 "idioma": "ES",
 "feito": null,
@@ -1536,7 +2114,7 @@
 ]
 },
 {
-"n": "103",
+"n": "136",
 "tema": "voce-pode-me-ajudar",
 "idioma": "FR",
 "feito": null,
@@ -1553,7 +2131,24 @@
 ]
 },
 {
-"n": "104",
+"n": "137",
+"tema": "curiosidade-tempura",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"K",
+"ja",
+"pizza",
+"Tempurá tem a ver com Portugal?",
+"Tempura!~天ぷら！",
+"legumes e peixes fritos",
+"Tudo indica que sim! Os portugueses levaram a receita!",
+"E o nome?",
+"Deve vir de tempero ou de têmporas, mas ninguém tem certeza!"
+]
+},
+{
+"n": "138",
 "tema": "eu-nao-entendi",
 "idioma": "IT",
 "feito": null,
@@ -1570,7 +2165,7 @@
 ]
 },
 {
-"n": "105",
+"n": "139",
 "tema": "bem-vindo-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
@@ -1585,7 +2180,7 @@
 ]
 },
 {
-"n": "106",
+"n": "140",
 "tema": "so-um-segundo",
 "idioma": "EN",
 "feito": null,
@@ -1602,7 +2197,25 @@
 ]
 },
 {
-"n": "107",
+"n": "141",
+"tema": "conversa-na-loja",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"C",
+"en",
+"na-loja",
+"pensa",
+"Na loja",
+"O vendedor falou com você em inglês?",
+"Can I help you?=Posso ajudar?",
+"I'm just looking, thanks.=Só estou olhando, obrigado.",
+"Take your time!=Fique à vontade!",
+"How much is this one?=Quanto custa este?"
+]
+},
+{
+"n": "142",
 "tema": "falso-amigo-cena",
 "idioma": "ES",
 "feito": null,
@@ -1616,7 +2229,7 @@
 ]
 },
 {
-"n": "108",
+"n": "143",
 "tema": "quiz-i-m-under-the-weather",
 "idioma": "EN",
 "feito": null,
@@ -1634,7 +2247,24 @@
 ]
 },
 {
-"n": "109",
+"n": "144",
+"tema": "curiosidade-kanji",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"K",
+"ja",
+"susto",
+"Quantas escritas tem o japonês?",
+"Kanji~漢字",
+"os caracteres que vieram da China",
+"São três: hiragana, katakana e kanji!",
+"E tem mais!",
+"As três podem aparecer juntas na mesma frase!"
+]
+},
+{
+"n": "145",
 "tema": "qual-e-a-senha-do-wi-fi",
 "idioma": "EN",
 "feito": null,

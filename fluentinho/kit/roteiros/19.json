@@ -1,76 +1,78 @@
 {
- "nome": "19_voce-pode-me-ajudar_DE_v01",
+ "nome": "19_quiz-que-padre_ES_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "mala",
-   "titulo": "Como pedir ajuda<br>em alemão?",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em espanhol",
+   "frase": "¡Qué padre!",
    "nome": 1,
    "falas": [
     {
-     "arq": "19_a",
-     "texto": "Como pedir ajuda em alemão?"
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "19_f1",
+     "texto": "¡Qué padre!",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5,
+   "flag": "es"
   },
   {
    "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Que pai!",
+    "Que padre!",
+    "Que legal!"
+   ],
+   "resposta": 2,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "19_op",
+     "texto": "Letra A: Que pai. Letra B: Que padre. Ou letra C: Que legal?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
    "pose": "wave",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Können Sie mir helfen?",
-   "trad": "Você pode me ajudar?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Qué padre!",
+   "trad": "Que legal! (no México)",
    "falas": [
     {
      "arq": "19_f1",
-     "texto": "Können Sie mir helfen?",
+     "texto": "¡Qué padre!",
      "card": 1
     },
     {
      "arq": "19_t1",
-     "texto": "Você pode me ajudar?",
+     "texto": "Que legal!",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "repita": "Können Sie mir helfen?",
-   "flag": "de",
-   "falas": [
-    {
-     "arq": "19_f1",
-     "texto": "Können Sie mir helfen?",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "mala",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Vielen Dank!",
-   "trad": "Muito obrigado(a)!",
-   "pergunta": "E pra agradecer<br>muito?",
-   "falas": [
-    {
-     "arq": "19_q2",
-     "texto": "E pra agradecer muito?"
-    },
-    {
-     "arq": "19_f2",
-     "texto": "Vielen Dank!",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

@@ -1,113 +1,74 @@
 {
- "nome": "60_saude-no-brinde-5-idiomas_MULTI_v01",
+ "nome": "60_quiz-bonne-nuit-a-demain_FR_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Saúde no brinde”<br>em 5 idiomas",
+   "bg": "amarelo",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Bonne nuit, à demain !",
    "nome": 1,
    "falas": [
     {
-     "arq": "60_a",
-     "texto": "Como se diz saúde no brinde em cinco idiomas?"
-    }
-   ],
-   "fim": 0.4
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Cheers!",
-   "grande": 1,
-   "n": 1,
-   "falas": [
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
     {
-     "arq": "60_en",
-     "texto": "Cheers!",
-     "card": 1
+     "arq": "60_f1",
+     "texto": "Bonne nuit, à demain !",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 1.15
+   "fim": 0.5
   },
   {
    "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Salud!",
-   "grande": 1,
-   "n": 2,
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Francês",
+    "Italiano",
+    "Alemão"
+   ],
+   "resposta": 0,
+   "flag": "fr",
    "falas": [
     {
-     "arq": "60_es",
-     "texto": "¡Salud!",
-     "card": 1
+     "arq": "60_op",
+     "texto": "Letra A: Francês. Letra B: Italiano. Ou letra C: Alemão?",
+     "opcoes": 1,
+     "mudo_legenda": 1
     }
    ],
-   "fim": 1.15
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
   },
   {
    "bg": "roxo",
-   "pose": "boina",
+   "pose": "wave",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "Santé !",
-   "grande": 1,
-   "n": 3,
+   "frase": "Bonne nuit, à demain !",
+   "trad": "Boa noite, até amanhã!",
    "falas": [
     {
-     "arq": "60_fr",
-     "texto": "Santé !",
+     "arq": "60_f1",
+     "texto": "Bonne nuit, à demain !",
      "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Salute!",
-   "grande": 1,
-   "n": 4,
-   "falas": [
+    },
     {
-     "arq": "60_it",
-     "texto": "Salute!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Prost!",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "60_de",
-     "texto": "Prost!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "60_t1",
+     "texto": "Boa noite, até amanhã!",
+     "trad": 1,
+     "gap": 0.35
     }
    ],
    "fim": 0.9

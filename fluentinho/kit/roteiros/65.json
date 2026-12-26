@@ -1,85 +1,77 @@
 {
- "nome": "65_falso-amigo-parents_EN_v01",
+ "nome": "65_quiz-kore-wa-nan-desu-ka_JA_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "pensa",
-   "pergunta": "Parece “parentes”,<br>mas não é!",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "parents",
-   "grande": 1,
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Kore wa nan desu ka?",
    "nome": 1,
    "falas": [
     {
-     "arq": "65_a",
-     "texto": "Parece parentes, mas não é!"
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
     },
     {
      "arq": "65_f1",
-     "texto": "parents",
+     "texto": "Kore wa nan desu ka?",
      "card": 1,
-     "gap": 0.2
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5
   },
   {
    "bg": "roxo",
-   "pose": "susto",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "*parents*",
-   "grande": 1,
-   "trad": "pais",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Coreano",
+    "Chinês",
+    "Japonês"
+   ],
+   "resposta": 2,
+   "flag": "jp",
    "falas": [
     {
-     "arq": "65_s",
-     "texto": "Em inglês, isso significa: pais!",
-     "card": 1,
-     "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "arq": "65_op",
+     "texto": "Letra A: Coreano. Letra B: Chinês. Ou letra C: Japonês?",
+     "opcoes": 1,
+     "mudo_legenda": 1
     }
    ],
-   "fim": 0.9
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
   },
   {
    "bg": "amarelo",
    "pose": "wave",
-   "pergunta": "E como se diz<br>“parentes”?",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "*relatives*",
-   "grande": 1,
-   "trad": "parentes",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Kore wa nan desu ka?",
+   "trad": "O que é isto?",
    "falas": [
     {
-     "arq": "65_q2",
-     "texto": "E como se diz parentes?"
+     "arq": "65_f1",
+     "texto": "Kore wa nan desu ka?",
+     "card": 1
     },
     {
-     "arq": "65_f2",
-     "texto": "relatives",
-     "card": 1,
-     "gap": 0.4
+     "arq": "65_t1",
+     "texto": "O que é isto?",
+     "trad": 1,
+     "gap": 0.35
     }
    ],
-   "fim": 1.1
-  },
-  {
-   "bg": "roxo",
-   "pose": "fones",
-   "repita": "relatives",
-   "flag": "uk",
-   "falas": [
-    {
-     "arq": "65_f2",
-     "texto": "relatives",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.4
+   "fim": 0.9
   }
  ]
 }

@@ -1,76 +1,85 @@
 {
- "nome": "85_eu-perdi-meu-voo_EN_v01",
+ "nome": "85_falso-amigo-parents_EN_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "susto",
-   "titulo": "E se você<br>perder o voo?",
+   "pose": "pensa",
+   "pergunta": "Parece “parentes”,<br>mas não é!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "parents",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "85_a",
-     "texto": "E se você perder o voo?"
-    }
-   ],
-   "fim": 0.4
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "I missed my flight.",
-   "trad": "Eu perdi meu voo.",
-   "falas": [
-    {
-     "arq": "85_f1",
-     "texto": "I missed my flight.",
-     "card": 1
+     "texto": "Parece parentes, mas não é!"
     },
     {
-     "arq": "85_t1",
-     "texto": "Eu perdi meu voo.",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "85_f1",
+     "texto": "parents",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "repita": "I missed my flight.",
-   "flag": "uk",
-   "falas": [
-    {
-     "arq": "85_f1",
-     "texto": "I missed my flight.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
   },
   {
    "bg": "amarelo",
    "pose": "susto",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Can you help me?",
-   "trad": "Você pode me ajudar?",
-   "pergunta": "E pra pedir<br>ajuda?",
+   "frase": "*parents*",
+   "grande": 1,
+   "trad": "pais",
+   "falas": [
+    {
+     "arq": "85_s",
+     "texto": "Em inglês, isso significa: pais!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“parentes”?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*relatives*",
+   "grande": 1,
+   "trad": "parentes",
    "falas": [
     {
      "arq": "85_q2",
-     "texto": "E pra pedir ajuda?"
+     "texto": "E como se diz parentes?"
     },
     {
      "arq": "85_f2",
-     "texto": "Can you help me?",
+     "texto": "relatives",
      "card": 1,
-     "gap": 0.6
+     "gap": 0.4
     }
    ],
-   "fim": 1.4
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "relatives",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "85_f2",
+     "texto": "relatives",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

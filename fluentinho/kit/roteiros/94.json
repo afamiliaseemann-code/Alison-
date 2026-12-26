@@ -1,76 +1,78 @@
 {
- "nome": "94_a-conta-por-favor_DE_v01",
+ "nome": "94_quiz-tengo-ganas-de-cafe_ES_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "menu",
-   "titulo": "Como pedir a<br>conta em alemão?",
+   "pose": "cafe",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em espanhol",
+   "frase": "Tengo ganas de café.",
    "nome": 1,
    "falas": [
     {
-     "arq": "94_a",
-     "texto": "Como pedir a conta em alemão?"
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "94_f1",
+     "texto": "Tengo ganas de café.",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5,
+   "flag": "es"
   },
   {
    "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Ganhei um café",
+    "Quero um café",
+    "Acabou o café"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "94_op",
+     "texto": "Letra A: Ganhei um café. Letra B: Quero um café. Ou letra C: Acabou o café?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
    "pose": "wave",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Die Rechnung, bitte.",
-   "trad": "A conta, por favor.",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Tengo ganas de café.",
+   "trad": "Estou com vontade de café.",
    "falas": [
     {
      "arq": "94_f1",
-     "texto": "Die Rechnung, bitte.",
+     "texto": "Tengo ganas de café.",
      "card": 1
     },
     {
      "arq": "94_t1",
-     "texto": "A conta, por favor.",
+     "texto": "Estou com vontade de café.",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "repita": "Die Rechnung, bitte.",
-   "flag": "de",
-   "falas": [
-    {
-     "arq": "94_f1",
-     "texto": "Die Rechnung, bitte.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "menu",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Zusammen, bitte.",
-   "trad": "Tudo junto, por favor.",
-   "pergunta": "E pra pagar<br>tudo junto?",
-   "falas": [
-    {
-     "arq": "94_q2",
-     "texto": "E pra pagar tudo junto?"
-    },
-    {
-     "arq": "94_f2",
-     "texto": "Zusammen, bitte.",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

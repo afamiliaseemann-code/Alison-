@@ -1,76 +1,85 @@
 {
- "nome": "109_qual-e-a-senha-do-wi-fi_EN_v01",
+ "nome": "109_falso-amigo-oficina_ES_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "fones",
-   "titulo": "Como pedir a<br>senha do wi-fi?",
+   "pose": "pensa",
+   "pergunta": "Parece “oficina”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "oficina",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "109_a",
-     "texto": "Como pedir a senha do wi-fi?"
+     "texto": "Parece oficina, mas não é!"
+    },
+    {
+     "arq": "109_f1",
+     "texto": "oficina",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "What’s the wi-fi password?",
-   "trad": "Qual é a senha do wi-fi?",
+   "pose": "susto",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*oficina*",
+   "grande": 1,
+   "trad": "escritório",
    "falas": [
     {
-     "arq": "109_f1",
-     "texto": "What's the wi-fi password?",
-     "card": 1
-    },
-    {
-     "arq": "109_t1",
-     "texto": "Qual é a senha do wi-fi?",
+     "arq": "109_s",
+     "texto": "Em espanhol, isso significa: escritório!",
+     "card": 1,
+     "legenda": 1,
      "trad": 1,
-     "gap": 0.35
+     "trad_em": 4
     }
    ],
-   "fim": 0.4
+   "fim": 0.9
   },
   {
    "bg": "menta",
    "pose": "wave",
-   "repita": "What’s the wi-fi password?",
-   "flag": "uk",
+   "pergunta": "E como se diz<br>“oficina”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*taller*",
+   "grande": 1,
+   "trad": "oficina",
    "falas": [
     {
-     "arq": "109_f1",
-     "texto": "What's the wi-fi password?",
-     "mudo_legenda": 1
+     "arq": "109_q2",
+     "texto": "E como se diz oficina?"
+    },
+    {
+     "arq": "109_f2",
+     "texto": "taller",
+     "card": 1,
+     "gap": 0.4
     }
    ],
-   "conta": 2.6
+   "fim": 1.1
   },
   {
    "bg": "amarelo",
    "pose": "fones",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Can I charge my phone?",
-   "trad": "Posso carregar meu celular?",
-   "pergunta": "E pra carregar<br>o celular?",
+   "repita": "taller",
+   "flag": "es",
    "falas": [
     {
-     "arq": "109_q2",
-     "texto": "E pra carregar o celular?"
-    },
-    {
      "arq": "109_f2",
-     "texto": "Can I charge my phone?",
-     "card": 1,
-     "gap": 0.6
+     "texto": "taller",
+     "mudo_legenda": 1
     }
    ],
-   "fim": 1.4
+   "conta": 2.4
   }
  ]
 }

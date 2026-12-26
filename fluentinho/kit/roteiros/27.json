@@ -1,78 +1,76 @@
 {
- "nome": "27_quiz-in-bocca-al-lupo_IT_v01",
+ "nome": "27_podemos-dividir-a-conta_EN_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "susto",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em italiano",
-   "frase": "In bocca al lupo!",
+   "pose": "menu",
+   "titulo": "Como dividir a<br>conta em inglês?",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "27_f1",
-     "texto": "In bocca al lupo!",
-     "card": 1,
-     "gap": 0.3
+     "arq": "27_a",
+     "texto": "Como dividir a conta em inglês?"
     }
    ],
-   "fim": 0.5,
-   "flag": "it"
+   "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Olha o lobo!",
-    "Fecha a boca!",
-    "Boa sorte!"
-   ],
-   "resposta": 2,
-   "flag": null,
-   "falas": [
-    {
-     "arq": "27_op",
-     "texto": "Letra A: Olha o lobo. Letra B: Fecha a boca. Ou letra C: Boa sorte?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_C",
-     "texto": "Resposta: letra C!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "roxo",
    "pose": "wave",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "In bocca al lupo!",
-   "trad": "Boa sorte!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Can we split the bill?",
+   "trad": "Podemos dividir a conta?",
    "falas": [
     {
      "arq": "27_f1",
-     "texto": "In bocca al lupo!",
+     "texto": "Can we split the bill?",
      "card": 1
     },
     {
      "arq": "27_t1",
-     "texto": "Boa sorte!",
+     "texto": "Podemos dividir a conta?",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Can we split the bill?",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "27_f1",
+     "texto": "Can we split the bill?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "menu",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "The check, please.",
+   "trad": "A conta, por favor.",
+   "pergunta": "E pra pedir<br>a conta?",
+   "falas": [
+    {
+     "arq": "27_q2",
+     "texto": "E pra pedir a conta?"
+    },
+    {
+     "arq": "27_f2",
+     "texto": "The check, please.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

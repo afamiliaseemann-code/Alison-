@@ -1,116 +1,85 @@
 {
- "nome": "20_agua-5-idiomas_MULTI_v01",
+ "nome": "20_falso-amigo-pretend_EN_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "cafe",
-   "titulo": "“Água” em<br>5 idiomas",
+   "bg": "menta",
+   "pose": "pensa",
+   "pergunta": "Parece “pretender”,<br>mas não é!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "pretend",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "20_a",
-     "texto": "Como se diz água em cinco idiomas?"
+     "texto": "Parece pretender, mas não é!"
+    },
+    {
+     "arq": "20_f1",
+     "texto": "pretend",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
   },
   {
-   "bg": "amarelo",
-   "pose": "wave",
+   "bg": "roxo",
+   "pose": "susto",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Water",
+   "frase": "*pretend*",
    "grande": 1,
-   "n": 1,
+   "trad": "fingir",
    "falas": [
     {
-     "arq": "20_en",
-     "texto": "Water",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Agua",
-   "grande": 1,
-   "n": 2,
-   "falas": [
-    {
-     "arq": "20_es",
-     "texto": "Agua",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Eau",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "20_fr",
-     "texto": "Eau",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Acqua",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "20_it",
-     "texto": "Acqua",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Wasser",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "20_de",
-     "texto": "Wasser",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "20_s",
+     "texto": "Em inglês, isso significa: fingir!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
     }
    ],
    "fim": 0.9
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“pretender”?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*intend*",
+   "grande": 1,
+   "trad": "pretender",
+   "falas": [
+    {
+     "arq": "20_q2",
+     "texto": "E como se diz pretender?"
+    },
+    {
+     "arq": "20_f2",
+     "texto": "intend",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "intend",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "20_f2",
+     "texto": "intend",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

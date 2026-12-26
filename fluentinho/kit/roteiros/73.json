@@ -1,116 +1,111 @@
 {
- "nome": "73_familia-5-idiomas_MULTI_v01",
+ "nome": "73_conversa-se-conhecendo_FR_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Família” em<br>5 idiomas",
+   "pose": "boina",
+   "titulo": "Como puxar conversa<br>em francês?",
    "nome": 1,
    "falas": [
     {
      "arq": "73_a",
-     "texto": "Como se diz família em cinco idiomas?"
+     "texto": "Como puxar conversa em francês?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Family",
-   "grande": 1,
-   "n": 1,
-   "falas": [
-    {
-     "arq": "73_en",
-     "texto": "Family",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Familia",
-   "grande": 1,
-   "n": 2,
-   "falas": [
-    {
-     "arq": "73_es",
-     "texto": "Familia",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "roxo",
    "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Famille",
-   "grande": 1,
-   "n": 3,
-   "falas": [
+   "chat": [
     {
-     "arq": "73_fr",
-     "texto": "Famille",
-     "card": 1
+     "lado": 0,
+     "texto": "Tu t’appelles comment ?",
+     "trad": "Como você se chama?"
+    },
+    {
+     "lado": 1,
+     "texto": "Je m’appelle Lingo.",
+     "trad": "Eu me chamo Lingo."
+    },
+    {
+     "lado": 0,
+     "texto": "Tu viens d’où ?",
+     "trad": "De onde você é?"
+    },
+    {
+     "lado": 1,
+     "texto": "Je viens du Brésil !",
+     "trad": "Eu sou do Brasil!"
     }
    ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Famiglia",
-   "grande": 1,
-   "n": 4,
    "falas": [
     {
-     "arq": "73_it",
-     "texto": "Famiglia",
-     "card": 1
+     "arq": "73_c1",
+     "texto": "Tu t'appelles comment ?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "73_c2",
+     "texto": "Je m'appelle Lingo.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "73_c3",
+     "texto": "Tu viens d'où ?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "73_c4",
+     "texto": "Je viens du Brésil !",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
     }
    ],
-   "fim": 1.15
+   "fim": 1.3
   },
   {
    "bg": "menta",
    "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Familie",
-   "grande": 1,
-   "n": 5,
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "fr",
+   "chat": [
     {
-     "arq": "73_de",
-     "texto": "Familie",
-     "card": 1
+     "lado": 0,
+     "texto": "Tu t’appelles comment ?",
+     "trad": "Como você se chama?"
+    },
+    {
+     "lado": 1,
+     "texto": "Je m’appelle Lingo.",
+     "trad": "Eu me chamo Lingo."
     }
    ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
    "falas": [
     {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "73_c1",
+     "texto": "Tu t'appelles comment ?",
+     "mudo_legenda": 1,
+     "chat": 0
     }
    ],
-   "fim": 0.9
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "73_c2",
+     "texto": "Je m'appelle Lingo.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

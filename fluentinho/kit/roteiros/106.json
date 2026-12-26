@@ -1,35 +1,35 @@
 {
- "nome": "106_so-um-segundo_EN_v01",
+ "nome": "106_eu-nao-entendo_DE_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "wave",
-   "titulo": "Como pedir só<br>um segundo?",
+   "pose": "fones",
+   "titulo": "E se você não<br>entender o alemão?",
    "nome": 1,
    "falas": [
     {
      "arq": "106_a",
-     "texto": "Como pedir só um segundo?"
+     "texto": "E se você não entender o alemão?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "coracao",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Just a second!",
-   "trad": "Só um segundo!",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Ich verstehe nicht.",
+   "trad": "Eu não entendo.",
    "falas": [
     {
      "arq": "106_f1",
-     "texto": "Just a second!",
+     "texto": "Ich verstehe nicht.",
      "card": 1
     },
     {
      "arq": "106_t1",
-     "texto": "Só um segundo!",
+     "texto": "Eu não entendo.",
      "trad": 1,
      "gap": 0.35
     }
@@ -38,13 +38,13 @@
   },
   {
    "bg": "menta",
-   "pose": "fones",
-   "repita": "Just a second!",
-   "flag": "uk",
+   "pose": "wave",
+   "repita": "Ich verstehe nicht.",
+   "flag": "de",
    "falas": [
     {
      "arq": "106_f1",
-     "texto": "Just a second!",
+     "texto": "Ich verstehe nicht.",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "I’ll be right back!",
-   "trad": "Já volto!",
-   "pergunta": "E pra dizer<br>já volto?",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Langsamer, bitte.",
+   "trad": "Mais devagar, por favor.",
+   "pergunta": "E mais<br>devagar?",
    "falas": [
     {
      "arq": "106_q2",
-     "texto": "E pra dizer já volto?"
+     "texto": "E mais devagar?"
     },
     {
      "arq": "106_f2",
-     "texto": "I'll be right back!",
+     "texto": "Langsamer, bitte.",
      "card": 1,
      "gap": 0.6
     }

@@ -1,77 +1,54 @@
 {
- "nome": "62_quiz-ich-habe-hunger_DE_v01",
+ "nome": "62_curiosidade-ohrwurm_DE_v01",
  "cenas": [
   {
    "bg": "menta",
    "pose": "fones",
-   "pergunta": "Que língua<br>é essa?",
-   "idioma": "Escuta só...",
-   "frase": "Ich habe Hunger!",
+   "titulo": "Música grudada na<br>cabeça tem nome?",
    "nome": 1,
    "falas": [
     {
-     "arq": "07_a",
-     "texto": "Que língua é essa?"
-    },
-    {
-     "arq": "62_f1",
-     "texto": "Ich habe Hunger!",
-     "card": 1,
-     "gap": 0.3
+     "arq": "62_a",
+     "texto": "Música grudada na cabeça tem nome?"
     }
    ],
-   "fim": 0.5
+   "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "Que língua é essa?",
-   "opcoes": [
-    "Holandês",
-    "Sueco",
-    "Alemão"
-   ],
-   "resposta": 2,
-   "flag": "de",
-   "falas": [
-    {
-     "arq": "62_op",
-     "texto": "Letra A: Holandês. Letra B: Sueco. Ou letra C: Alemão?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_C",
-     "texto": "Resposta: letra C!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "amarelo",
    "pose": "wave",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Ich habe Hunger!",
-   "trad": "Estou com fome!",
+   "frase": "*Ohrwurm*",
+   "trad": "música que não sai da cabeça",
+   "grande": 1,
    "falas": [
     {
      "arq": "62_f1",
-     "texto": "Ich habe Hunger!",
+     "texto": "Ohrwurm",
      "card": 1
     },
     {
-     "arq": "62_t1",
-     "texto": "Estou com fome!",
+     "arq": "62_k1",
+     "texto": "Em alemão, ela é um verme de ouvido!",
      "trad": 1,
-     "gap": 0.35
+     "gap": 0.4
     }
    ],
-   "fim": 0.9
+   "fim": 0.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "titulo": "E tem mais!",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "62_k2",
+     "texto": "O inglês gostou tanto que copiou a ideia!"
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

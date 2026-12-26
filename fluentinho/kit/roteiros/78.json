@@ -1,76 +1,116 @@
 {
- "nome": "78_ate-logo_FR_v01",
+ "nome": "78_saude-no-brinde-5-idiomas_MULTI_v01",
  "cenas": [
   {
-   "bg": "amarelo",
-   "pose": "boina",
-   "titulo": "Como se despedir<br>em francês?",
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "“Saúde no brinde”<br>em 5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "78_a",
-     "texto": "Como se despedir em francês?"
+     "texto": "Como se diz saúde no brinde em cinco idiomas?"
     }
    ],
    "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "À bientôt !",
-   "trad": "Até logo!",
-   "falas": [
-    {
-     "arq": "78_f1",
-     "texto": "À bientôt !",
-     "card": 1
-    },
-    {
-     "arq": "78_t1",
-     "texto": "Até logo!",
-     "trad": 1,
-     "gap": 0.35
-    }
-   ],
-   "fim": 0.4
-  },
-  {
-   "bg": "roxo",
-   "pose": "fones",
-   "repita": "À bientôt !",
-   "flag": "fr",
-   "falas": [
-    {
-     "arq": "78_f1",
-     "texto": "À bientôt !",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
   },
   {
    "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Cheers!",
+   "grande": 1,
+   "n": 1,
+   "falas": [
+    {
+     "arq": "78_en",
+     "texto": "Cheers!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Salud!",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "78_es",
+     "texto": "¡Salud!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
    "pose": "boina",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "À demain !",
-   "trad": "Até amanhã!",
-   "pergunta": "E só até<br>amanhã?",
+   "frase": "Santé !",
+   "grande": 1,
+   "n": 3,
    "falas": [
     {
-     "arq": "78_q2",
-     "texto": "E só até amanhã?"
-    },
-    {
-     "arq": "78_f2",
-     "texto": "À demain !",
-     "card": 1,
-     "gap": 0.6
+     "arq": "78_fr",
+     "texto": "Santé !",
+     "card": 1
     }
    ],
-   "fim": 1.4
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Salute!",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "78_it",
+     "texto": "Salute!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Prost!",
+   "grande": 1,
+   "n": 5,
+   "falas": [
+    {
+     "arq": "78_de",
+     "texto": "Prost!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
+    }
+   ],
+   "fim": 0.9
   }
  ]
 }

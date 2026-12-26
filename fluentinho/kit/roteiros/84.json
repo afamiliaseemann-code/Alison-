@@ -1,15 +1,15 @@
 {
- "nome": "84_obrigado-por-esta-comida_JA_v01",
+ "nome": "84_curiosidade-que_ES_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pizza",
-   "titulo": "O que o japonês diz<br>antes de comer?",
+   "pose": "pensa",
+   "titulo": "Por que o espanhol<br>vira o ponto?",
    "nome": 1,
    "falas": [
     {
      "arq": "84_a",
-     "texto": "O que o japonês diz antes de comer?"
+     "texto": "Por que o espanhol vira o ponto?"
     }
    ],
    "fim": 0.4
@@ -17,60 +17,38 @@
   {
    "bg": "menta",
    "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Itadakimasu!",
-   "trad": "Obrigado por esta comida!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*¿Qué?*",
+   "trad": "O quê?",
+   "grande": 1,
    "falas": [
     {
      "arq": "84_f1",
-     "texto": "Itadakimasu!",
+     "texto": "¿Qué?",
      "card": 1
     },
     {
-     "arq": "84_t1",
-     "texto": "Obrigado por esta comida!",
+     "arq": "84_k1",
+     "texto": "O sinal invertido avisa que a pergunta já vai começar!",
      "trad": 1,
-     "gap": 0.35
+     "gap": 0.4
     }
    ],
-   "fim": 0.4
+   "fim": 0.6
   },
   {
    "bg": "roxo",
-   "pose": "fones",
-   "repita": "Itadakimasu!",
-   "flag": "jp",
+   "pose": "pensa",
+   "titulo": "E tem mais!",
+   "selo": "Você sabia?",
    "falas": [
     {
-     "arq": "84_f1",
-     "texto": "Itadakimasu!",
-     "mudo_legenda": 1
+     "arq": "84_k2",
+     "texto": "Com a exclamação é igual: um no começo, outro no fim!"
     }
    ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Gochisōsama deshita!",
-   "trad": "Obrigado, estava ótimo!",
-   "pergunta": "E depois<br>de comer?",
-   "falas": [
-    {
-     "arq": "84_q2",
-     "texto": "E depois de comer?"
-    },
-    {
-     "arq": "84_f2",
-     "texto": "Gochisōsama deshita!",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 1.0
   }
  ]
 }

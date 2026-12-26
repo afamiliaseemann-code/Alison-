@@ -1,15 +1,15 @@
 {
- "nome": "31_onde-fica-a-estacao_DE_v01",
+ "nome": "31_bom-dia-5-idiomas_MULTI_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "mala",
-   "titulo": "Como achar a<br>estação em alemão?",
+   "pose": "cafe",
+   "titulo": "“Bom dia” em<br>5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "31_a",
-     "texto": "Como achar a estação em alemão?"
+     "texto": "Como se diz bom dia em cinco idiomas?"
     }
    ],
    "fim": 0.4
@@ -17,60 +17,100 @@
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Wo ist der Bahnhof?",
-   "trad": "Onde fica a estação?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Good morning!",
+   "grande": 1,
+   "n": 1,
    "falas": [
     {
-     "arq": "31_f1",
-     "texto": "Wo ist der Bahnhof?",
+     "arq": "31_en",
+     "texto": "Good morning!",
      "card": 1
-    },
-    {
-     "arq": "31_t1",
-     "texto": "Onde fica a estação?",
-     "trad": 1,
-     "gap": 0.35
     }
    ],
-   "fim": 0.4
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Buenos días!",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "31_es",
+     "texto": "¡Buenos días!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Bonjour !",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "31_fr",
+     "texto": "Bonjour !",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Buongiorno!",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "31_it",
+     "texto": "Buongiorno!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
   },
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Wo ist der Bahnhof?",
    "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Guten Morgen!",
+   "grande": 1,
+   "n": 5,
    "falas": [
     {
-     "arq": "31_f1",
-     "texto": "Wo ist der Bahnhof?",
-     "mudo_legenda": 1
+     "arq": "31_de",
+     "texto": "Guten Morgen!",
+     "card": 1
     }
    ],
-   "conta": 2.6
+   "fim": 1.15
   },
   {
    "bg": "amarelo",
-   "pose": "mala",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Wo ist der Flughafen?",
-   "trad": "Onde fica o aeroporto?",
-   "pergunta": "E o<br>aeroporto?",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
    "falas": [
     {
-     "arq": "31_q2",
-     "texto": "E o aeroporto?"
-    },
-    {
-     "arq": "31_f2",
-     "texto": "Wo ist der Flughafen?",
-     "card": 1,
-     "gap": 0.6
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
     }
    ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

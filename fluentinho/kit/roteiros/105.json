@@ -1,15 +1,15 @@
 {
- "nome": "105_bem-vindo-5-idiomas_MULTI_v01",
+ "nome": "105_boa-sorte-5-idiomas_MULTI_v01",
  "cenas": [
   {
    "bg": "roxo",
    "pose": "coracao",
-   "titulo": "“Bem-vindo”<br>em 5 idiomas",
+   "titulo": "“Boa sorte”<br>em 5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "105_a",
-     "texto": "Como se diz bem-vindo em cinco idiomas?"
+     "texto": "Como se diz boa sorte em cinco idiomas?"
     }
    ],
    "fim": 0.4
@@ -19,13 +19,13 @@
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Welcome!",
+   "frase": "Good luck!",
    "grande": 1,
    "n": 1,
    "falas": [
     {
      "arq": "105_en",
-     "texto": "Welcome!",
+     "texto": "Good luck!",
      "card": 1
     }
    ],
@@ -36,13 +36,13 @@
    "pose": "coracao",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "¡Bienvenido!",
+   "frase": "¡Buena suerte!",
    "grande": 1,
    "n": 2,
    "falas": [
     {
      "arq": "105_es",
-     "texto": "¡Bienvenido!",
+     "texto": "¡Buena suerte!",
      "card": 1
     }
    ],
@@ -53,13 +53,13 @@
    "pose": "boina",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "Bienvenue !",
+   "frase": "Bonne chance !",
    "grande": 1,
    "n": 3,
    "falas": [
     {
      "arq": "105_fr",
-     "texto": "Bienvenue !",
+     "texto": "Bonne chance !",
      "card": 1
     }
    ],
@@ -70,13 +70,13 @@
    "pose": "pizza",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Benvenuto!",
+   "frase": "Buona fortuna!",
    "grande": 1,
    "n": 4,
    "falas": [
     {
      "arq": "105_it",
-     "texto": "Benvenuto!",
+     "texto": "Buona fortuna!",
      "card": 1
     }
    ],
@@ -87,13 +87,13 @@
    "pose": "fones",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Willkommen!",
+   "frase": "Viel Glück!",
    "grande": 1,
    "n": 5,
    "falas": [
     {
      "arq": "105_de",
-     "texto": "Willkommen!",
+     "texto": "Viel Glück!",
      "card": 1
     }
    ],

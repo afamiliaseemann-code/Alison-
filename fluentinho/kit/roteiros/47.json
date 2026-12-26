@@ -1,77 +1,54 @@
 {
- "nome": "47_quiz-bonne-nuit-a-demain_FR_v01",
+ "nome": "47_curiosidade-sobremesa_ES_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "fones",
-   "pergunta": "Que língua<br>é essa?",
-   "idioma": "Escuta só...",
-   "frase": "Bonne nuit, à demain !",
+   "pose": "susto",
+   "titulo": "Sobremesa em<br>espanhol não é doce?",
    "nome": 1,
    "falas": [
     {
-     "arq": "07_a",
-     "texto": "Que língua é essa?"
-    },
-    {
-     "arq": "47_f1",
-     "texto": "Bonne nuit, à demain !",
-     "card": 1,
-     "gap": 0.3
+     "arq": "47_a",
+     "texto": "Sobremesa em espanhol não é doce?"
     }
    ],
-   "fim": 0.5
+   "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "Que língua é essa?",
-   "opcoes": [
-    "Francês",
-    "Italiano",
-    "Alemão"
-   ],
-   "resposta": 0,
-   "flag": "fr",
-   "falas": [
-    {
-     "arq": "47_op",
-     "texto": "Letra A: Francês. Letra B: Italiano. Ou letra C: Alemão?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_A",
-     "texto": "Resposta: letra A!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "amarelo",
    "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Bonne nuit, à demain !",
-   "trad": "Boa noite, até amanhã!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*Sobremesa*",
+   "trad": "conversa depois de comer",
+   "grande": 1,
    "falas": [
     {
      "arq": "47_f1",
-     "texto": "Bonne nuit, à demain !",
+     "texto": "Sobremesa",
      "card": 1
     },
     {
-     "arq": "47_t1",
-     "texto": "Boa noite, até amanhã!",
+     "arq": "47_k1",
+     "texto": "É aquela conversa que continua na mesa depois da comida!",
      "trad": 1,
-     "gap": 0.35
+     "gap": 0.4
     }
    ],
-   "fim": 0.9
+   "fim": 0.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "E o doce?",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "47_k2",
+     "texto": "O doce depois da refeição se chama postre!"
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

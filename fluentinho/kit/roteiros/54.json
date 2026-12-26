@@ -1,85 +1,54 @@
 {
- "nome": "54_falso-amigo-salire_IT_v01",
+ "nome": "54_curiosidade-quatre-vingt-dix-neuf_FR_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "pergunta": "Parece “sair”,<br>mas não é!",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "salire",
-   "grande": 1,
+   "pose": "susto",
+   "titulo": "Como se diz 99<br>em francês?",
    "nome": 1,
    "falas": [
     {
      "arq": "54_a",
-     "texto": "Parece sair, mas não é!"
-    },
-    {
-     "arq": "54_f1",
-     "texto": "salire",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Como se diz 99 em francês?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "susto",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "*salire*",
-   "grande": 1,
-   "trad": "subir",
-   "falas": [
-    {
-     "arq": "54_s",
-     "texto": "Em italiano, isso significa: subir!",
-     "card": 1,
-     "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
-    }
-   ],
-   "fim": 0.9
-  },
-  {
-   "bg": "roxo",
    "pose": "wave",
-   "pergunta": "E como se<br>diz “sair”?",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "*uscire*",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "*Quatre-vingt-dix-neuf*",
+   "trad": "noventa e nove",
    "grande": 1,
-   "trad": "sair",
    "falas": [
     {
-     "arq": "54_q2",
-     "texto": "E como se diz sair?"
+     "arq": "54_f1",
+     "texto": "Quatre-vingt-dix-neuf",
+     "card": 1
     },
     {
-     "arq": "54_f2",
-     "texto": "uscire",
-     "card": 1,
+     "arq": "54_k1",
+     "texto": "Ao pé da letra: quatro vintes, dez e nove!",
+     "trad": 1,
      "gap": 0.4
     }
    ],
-   "fim": 1.1
+   "fim": 0.6
   },
   {
-   "bg": "amarelo",
-   "pose": "fones",
-   "repita": "uscire",
-   "flag": "it",
+   "bg": "roxo",
+   "pose": "susto",
+   "titulo": "Nem todos fazem<br>essa conta!",
+   "selo": "Você sabia?",
    "falas": [
     {
-     "arq": "54_f2",
-     "texto": "uscire",
-     "mudo_legenda": 1
+     "arq": "54_k2",
+     "texto": "Na Bélgica e na Suíça, noventa tem uma palavra só!"
     }
    ],
-   "conta": 2.4
+   "fim": 1.0
   }
  ]
 }

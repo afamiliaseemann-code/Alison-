@@ -1,0 +1,111 @@
+{
+ "nome": "126_conversa-no-trem_IT_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "mala",
+   "titulo": "Conversa no trem,<br>em italiano",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "126_a",
+     "texto": "Conversa no trem, em italiano!"
+    }
+   ],
+   "fim": 0.35
+  },
+  {
+   "bg": "menta",
+   "pose": "mala",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Dove vai?",
+     "trad": "Pra onde você vai?"
+    },
+    {
+     "lado": 1,
+     "texto": "Vado a Roma.",
+     "trad": "Vou pra Roma."
+    },
+    {
+     "lado": 0,
+     "texto": "Anch’io! A che ora parti?",
+     "trad": "Eu também! A que horas você sai?"
+    },
+    {
+     "lado": 1,
+     "texto": "Alle nove.",
+     "trad": "Às nove."
+    }
+   ],
+   "falas": [
+    {
+     "arq": "126_c1",
+     "texto": "Dove vai?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "126_c2",
+     "texto": "Vado a Roma.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "126_c3",
+     "texto": "Anch'io! A che ora parti?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "126_c4",
+     "texto": "Alle nove.",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "it",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Dove vai?",
+     "trad": "Pra onde você vai?"
+    },
+    {
+     "lado": 1,
+     "texto": "Vado a Roma.",
+     "trad": "Vou pra Roma."
+    }
+   ],
+   "falas": [
+    {
+     "arq": "126_c1",
+     "texto": "Dove vai?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "126_c2",
+     "texto": "Vado a Roma.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

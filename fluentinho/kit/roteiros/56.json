@@ -1,15 +1,15 @@
 {
- "nome": "56_bom-apetite_DE_v01",
+ "nome": "56_um-cafe-por-favor_DE_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "pizza",
-   "titulo": "Como desejar bom<br>apetite em alemão?",
+   "pose": "cafe",
+   "titulo": "Como pedir um<br>café em alemão?",
    "nome": 1,
    "falas": [
     {
      "arq": "56_a",
-     "texto": "Como desejar bom apetite em alemão?"
+     "texto": "Como pedir um café em alemão?"
     }
    ],
    "fim": 0.4
@@ -19,17 +19,17 @@
    "pose": "wave",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Guten Appetit!",
-   "trad": "Bom apetite!",
+   "frase": "Einen Kaffee, bitte.",
+   "trad": "Um café, por favor.",
    "falas": [
     {
      "arq": "56_f1",
-     "texto": "Guten Appetit!",
+     "texto": "Einen Kaffee, bitte.",
      "card": 1
     },
     {
      "arq": "56_t1",
-     "texto": "Bom apetite!",
+     "texto": "Um café, por favor.",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "Guten Appetit!",
+   "repita": "Einen Kaffee, bitte.",
    "flag": "de",
    "falas": [
     {
      "arq": "56_f1",
-     "texto": "Guten Appetit!",
+     "texto": "Einen Kaffee, bitte.",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "roxo",
-   "pose": "pizza",
+   "pose": "cafe",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Danke, gleichfalls!",
-   "trad": "Obrigado, igualmente!",
-   "pergunta": "E pra<br>responder?",
+   "frase": "Mit Milch, bitte.",
+   "trad": "Com leite, por favor.",
+   "pergunta": "E com leite?",
    "falas": [
     {
      "arq": "56_q2",
-     "texto": "E pra responder?"
+     "texto": "E com leite?"
     },
     {
      "arq": "56_f2",
-     "texto": "Danke, gleichfalls!",
+     "texto": "Mit Milch, bitte.",
      "card": 1,
      "gap": 0.6
     }

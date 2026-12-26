@@ -1,78 +1,54 @@
 {
- "nome": "92_quiz-daijobu_JA_v01",
+ "nome": "92_curiosidade-paparazzi_IT_v01",
  "cenas": [
   {
    "bg": "menta",
    "pose": "wave",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em japonês",
-   "frase": "Daijōbu?",
+   "titulo": "De onde veio a<br>palavra paparazzi?",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "92_f1",
-     "texto": "Daijōbu?",
-     "card": 1,
-     "gap": 0.3
+     "arq": "92_a",
+     "texto": "De onde veio a palavra paparazzi?"
     }
    ],
-   "fim": 0.5,
-   "flag": "jp"
+   "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Tudo bem?",
-    "Que horas são?",
-    "Quem é?"
-   ],
-   "resposta": 0,
-   "flag": null,
+   "pose": "coracao",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*Paparazzi*",
+   "trad": "fotógrafos de famosos",
+   "grande": 1,
    "falas": [
     {
-     "arq": "92_op",
-     "texto": "Letra A: Tudo bem. Letra B: Que horas são. Ou letra C: Quem é?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
+     "arq": "92_f1",
+     "texto": "Paparazzi",
+     "card": 1
+    },
     {
-     "arq": "resp_A",
-     "texto": "Resposta: letra A!",
-     "revela": 1
+     "arq": "92_k1",
+     "texto": "Veio de Paparazzo, um fotógrafo de um filme de Fellini!",
+     "trad": 1,
+     "gap": 0.4
     }
    ],
-   "fim": 0.5
+   "fim": 0.6
   },
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Daijōbu?",
-   "trad": "Está tudo bem?",
+   "titulo": "E tem mais!",
+   "selo": "Você sabia?",
    "falas": [
     {
-     "arq": "92_f1",
-     "texto": "Daijōbu?",
-     "card": 1
-    },
-    {
-     "arq": "92_t1",
-     "texto": "Está tudo bem?",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "92_k2",
+     "texto": "Paparazzi já é plural! Um só é paparazzo!"
     }
    ],
-   "fim": 0.9
+   "fim": 1.0
   }
  ]
 }

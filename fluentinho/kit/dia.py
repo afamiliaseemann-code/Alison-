@@ -3,7 +3,7 @@
  python3 dia.py checar USADO LIMITE   diz se pode gravar (para em 75%)
  python3 dia.py feito NN       marca como feito"""
 import json,sys,os,datetime,re
-VOZ=dict(pt="o1OFbwdvCgUIEgO4HfqF",en="hpp4J3VqNfWAUOO0d1Us",es="yCLssSosdMTxyB24Ts1n",fr="CaxQ8vNEQtKr78mnCEH6",it="7itfebRFmfmZSBSR31JR",de="rIJLAEbZtTuf9dMdQv5G",ja="RF4oMoZmVy1Skhsh3ueo")
+VOZ=dict(en2="bIHbv24MWmeRgasZH58o",es2="tomkxGQGz4b1kE0EM722",fr2="5Qfm4RqcAer0xoyWtoHC",it2="MTgv1KRJpUnc34UMGTHK",de2="zKHQdbB8oaQ7roNTiDTK",ja2="j210dv0vWm7fCknyQpbA",pt="o1OFbwdvCgUIEgO4HfqF",en="hpp4J3VqNfWAUOO0d1Us",es="yCLssSosdMTxyB24Ts1n",fr="CaxQ8vNEQtKr78mnCEH6",it="7itfebRFmfmZSBSR31JR",de="rIJLAEbZtTuf9dMdQv5G",ja="RF4oMoZmVy1Skhsh3ueo")
 NO=dict(en="em inglês",es="em espanhol",fr="em francês",it="em italiano",de="em alemão",ja="em japonês")
 FL=dict(en="uk",ja="jp");T=str.split
 pl=json.load(open("plano.json"))
@@ -34,6 +34,19 @@ def monta(p):
            dict(bg=BG[2],pose="wave",flag=g,idioma=NO[l],frase=v,trad=tr,falas=[f("f1",l,fr,card=1),f("t1","pt",re.sub(r"\(.*?\)","",tr).strip(),"cheerful",trad=1,gap=.35)],fim=.9)]
         if tipo=="L" and BG[1]=="amarelo":c[1]["bg"]="roxo"
         leg=f"{per} {{}} A, B ou C?\nResponde antes de ver o final!\nMarca quem jura que sabe tudo de idiomas."
+    elif t=="C":
+        _,l,_s,pose,tit,ab,*fs=x;g=FL.get(l,l);A,B=(l+"2",l) if l=="de" else (l,l+"2");P=[z.split("=") for z in fs];vs=[ap(a.split("~")[0]) for a,_ in P]
+        bal=[dict(lado=i%2,texto=vs[i],trad=P[i][1]) for i in range(4)];fa=lambda i,**o:f(f"c{i+1}",(A,B)[i%2],P[i][0],mudo_legenda=1,**o)
+        c=[dict(bg=BG[0],pose=pose,titulo=br(ab.rstrip("!")),nome=1,falas=[f("a","pt",ab,"cheerful")],fim=.35),
+           dict(bg=BG[1],pose=pose if pose!="menu" else "wave",chat=bal,falas=[fa(i,chat=i,gap=.3 if i else .1) for i in range(4)],fim=1.3),
+           dict(bg=BG[2],pose="fones",titulo="Agora é você!",flag=g,chat=[bal[0],bal[1]],falas=[fa(0,chat=0)],conta=2.6,depois=[fa(1,chat=1)],fim=1.0)]
+        leg=f"{tit}, {NO[l]} {{}}\nTreina essa conversa: “{vs[0]}” “{vs[1]}”\nChama um amigo pra treinar com você!"
+    elif t=="K":
+        _,l,pose,ga,w,tr,f1,t2,f2=x;g=FL.get(l,l);v=ap(w.split("~")[0])
+        c=[dict(bg=BG[0],pose=pose,titulo=br(ga),nome=1,falas=[f("a","pt",ga,"curious")],fim=.4),
+           dict(bg=BG[1],pose="wave" if pose!="wave" else "coracao",flag=g,idioma=NO[l],frase=f"*{v}*",trad=tr,**({"grande":1} if len(v)<24 else {}),falas=[f("f1",l,w,card=1),f("k1","pt",f1,"excited",trad=1,gap=.4)],fim=.6),
+           dict(bg=BG[2],pose=pose,titulo=br(t2),selo="Você sabia?",falas=[f("k2","pt",f2,"cheerful")],fim=1.0)]
+        leg=f"{ga} {{}}\n{f1} {f2}\nVocê sabia? Conta aqui!"
     elif t=="V":
         _,l,w,par,sig,cer=x;g=FL.get(l,l);nm=NO[l]
         c=[dict(bg=BG[0],pose="pensa",pergunta=br(f"Parece “{par}”, mas não é!"),flag=g,idioma=nm,frase=w,grande=1,nome=1,falas=[f("a","pt",f"Parece {par}, mas não é!","playful"),f("f1",l,w,card=1,gap=.2)],fim=.4),

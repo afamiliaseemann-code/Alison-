@@ -1,77 +1,111 @@
 {
- "nome": "43_quiz-buongiorno-come-stai_IT_v01",
+ "nome": "43_conversa-se-conhecendo_DE_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "fones",
-   "pergunta": "Que língua<br>é essa?",
-   "idioma": "Escuta só...",
-   "frase": "Buongiorno! Come stai?",
+   "pose": "wave",
+   "titulo": "Conversa pra conhecer<br>alguém, em alemão",
    "nome": 1,
    "falas": [
     {
-     "arq": "07_a",
-     "texto": "Que língua é essa?"
+     "arq": "43_a",
+     "texto": "Conversa pra conhecer alguém, em alemão!"
+    }
+   ],
+   "fim": 0.35
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Woher kommst du?",
+     "trad": "De onde você é?"
     },
     {
-     "arq": "43_f1",
-     "texto": "Buongiorno! Come stai?",
-     "card": 1,
+     "lado": 1,
+     "texto": "Aus Brasilien!",
+     "trad": "Do Brasil!"
+    },
+    {
+     "lado": 0,
+     "texto": "Sprichst du Deutsch?",
+     "trad": "Você fala alemão?"
+    },
+    {
+     "lado": 1,
+     "texto": "Ja, ein bisschen!",
+     "trad": "Sim, um pouco!"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "43_c1",
+     "texto": "Woher kommst du?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "43_c2",
+     "texto": "Aus Brasilien!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "43_c3",
+     "texto": "Sprichst du Deutsch?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "43_c4",
+     "texto": "Ja, ein bisschen!",
+     "mudo_legenda": 1,
+     "chat": 3,
      "gap": 0.3
     }
    ],
-   "fim": 0.5
-  },
-  {
-   "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "Que língua é essa?",
-   "opcoes": [
-    "Espanhol",
-    "Italiano",
-    "Francês"
-   ],
-   "resposta": 1,
-   "flag": "it",
-   "falas": [
-    {
-     "arq": "43_op",
-     "texto": "Letra A: Espanhol. Letra B: Italiano. Ou letra C: Francês?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_B",
-     "texto": "Resposta: letra B!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
+   "fim": 1.3
   },
   {
    "bg": "menta",
-   "pose": "wave",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Buongiorno! Come stai?",
-   "trad": "Bom dia! Como você está?",
-   "falas": [
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "de",
+   "chat": [
     {
-     "arq": "43_f1",
-     "texto": "Buongiorno! Come stai?",
-     "card": 1
+     "lado": 0,
+     "texto": "Woher kommst du?",
+     "trad": "De onde você é?"
     },
     {
-     "arq": "43_t1",
-     "texto": "Bom dia! Como você está?",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Aus Brasilien!",
+     "trad": "Do Brasil!"
     }
    ],
-   "fim": 0.9
+   "falas": [
+    {
+     "arq": "43_c1",
+     "texto": "Woher kommst du?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "43_c2",
+     "texto": "Aus Brasilien!",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

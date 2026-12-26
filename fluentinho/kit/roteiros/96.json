@@ -1,76 +1,111 @@
 {
- "nome": "96_boa-noite-ao-dormir_JA_v01",
+ "nome": "96_conversa-no-telefone_ES_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Boa noite<br>em japonês?",
+   "pose": "fones",
+   "titulo": "Como atender o<br>telefone na Espanha?",
    "nome": 1,
    "falas": [
     {
      "arq": "96_a",
-     "texto": "Boa noite em japonês?"
+     "texto": "Como atender o telefone na Espanha?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "menta",
-   "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Oyasumi!",
-   "trad": "Boa noite! (ao dormir)",
-   "falas": [
+   "pose": "fones",
+   "chat": [
     {
-     "arq": "96_f1",
-     "texto": "Oyasumi!",
-     "card": 1
+     "lado": 0,
+     "texto": "¿Diga?",
+     "trad": "Alô?"
     },
     {
-     "arq": "96_t1",
-     "texto": "Boa noite!",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Hola, ¿está Marta?",
+     "trad": "Oi, a Marta está?"
+    },
+    {
+     "lado": 0,
+     "texto": "Sí, soy yo. ¿Quién es?",
+     "trad": "Sim, sou eu. Quem é?"
+    },
+    {
+     "lado": 1,
+     "texto": "¡Soy Lingo!",
+     "trad": "É o Lingo!"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "96_c1",
+     "texto": "¿Diga?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "96_c2",
+     "texto": "Hola, ¿está Marta?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "96_c3",
+     "texto": "Sí, soy yo. ¿Quién es?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "96_c4",
+     "texto": "¡Soy Lingo!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "roxo",
    "pose": "fones",
-   "repita": "Oyasumi!",
-   "flag": "jp",
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "es",
+   "chat": [
     {
-     "arq": "96_f1",
-     "texto": "Oyasumi!",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Oyasuminasai.",
-   "trad": "Boa noite! (mais educado)",
-   "pergunta": "E mais<br>educado?",
-   "falas": [
-    {
-     "arq": "96_q2",
-     "texto": "E mais educado?"
+     "lado": 0,
+     "texto": "¿Diga?",
+     "trad": "Alô?"
     },
     {
-     "arq": "96_f2",
-     "texto": "Oyasuminasai.",
-     "card": 1,
-     "gap": 0.6
+     "lado": 1,
+     "texto": "Hola, ¿está Marta?",
+     "trad": "Oi, a Marta está?"
     }
    ],
-   "fim": 1.4
+   "falas": [
+    {
+     "arq": "96_c1",
+     "texto": "¿Diga?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "96_c2",
+     "texto": "Hola, ¿está Marta?",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

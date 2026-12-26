@@ -1,0 +1,54 @@
+{
+ "nome": "122_curiosidade-goodbye_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "titulo": "Goodbye já foi<br>uma bênção?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "122_a",
+     "texto": "Goodbye já foi uma bênção?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*Goodbye!*",
+   "trad": "Tchau!",
+   "grande": 1,
+   "falas": [
+    {
+     "arq": "122_f1",
+     "texto": "Goodbye!",
+     "card": 1
+    },
+    {
+     "arq": "122_k1",
+     "texto": "Sim! Nasceu de uma frase antiga: Deus esteja com você!",
+     "trad": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 0.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "titulo": "E tem mais!",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "122_k2",
+     "texto": "O nosso adeus também tem Deus no nome!"
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

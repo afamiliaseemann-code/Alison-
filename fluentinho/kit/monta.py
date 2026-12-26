@@ -18,10 +18,17 @@ for i,c in enumerate(C):
         else:n=len(x)/S;p=f"{VO}/{f['arq']}.json";W=[[w,s/v] for w,s in json.load(open(p))] if os.path.exists(p) else []
         if f.get("card"):c["card"]=q
         if f.get("trad"):c["tradt"]=q+(W[f["trad_em"]][1] if "trad_em" in f else 0)
+        if "chat" in f:c.setdefault("chatT",[]).append(q)
         if f.get("revela"):c["revela"]=q
         if f.get("opcoes"):c["opt"]=[q+next(s for w,s in W if w.strip(".,:?!")==L) for L in "ABC"]
         # legenda so nas falas em portugues; a frase estrangeira ja esta no cartao
-        F.append(dict(t=q,dur=n,x=x,palavras=W,legenda=bool(f.get("legenda")) or not(f.get("card") or f.get("mudo_legenda"))));q+=n
+        lg=bool(f.get("legenda")) or not(f.get("card") or f.get("mudo_legenda"))
+        k=len(W)
+        if lg and sum(len(w)+1 for w,_ in W)>50:  # fala longa: legenda em duas partes, cortando na pontuacao mais central
+            tot=sum(len(w)+1 for w,_ in W);ac=np.cumsum([len(w)+1 for w,_ in W]);k=1+min(range(len(W)-1),key=lambda i:abs(ac[i]-tot/2)-(9 if W[i][0][-1] in ",.!?:" else 0))
+        F.append(dict(t=q,dur=n,x=x,palavras=W[:k],legenda=lg))
+        if k<len(W):o=W[k][1];F.append(dict(t=q+o,dur=n-o,x=None,palavras=[[w,s-o] for w,s in W[k:]],legenda=lg))
+        q+=n
     t=c["ini"]+c["dur"] if "dur" in c else q+c.get("fim",.1)
     c["fimabs"]=t
 for a,b in zip(F,F[1:]+[None]):
@@ -40,7 +47,7 @@ for c in C:
     if c["ini"]:add(fx,c["ini"]-.2,whoosh(),.5)
     if "card" in c:add(fx,c["card"]-.05,pop(),.35)
     if "tradt" in c:add(fx,c["tradt"],pop(),.3)
-    for o in c.get("opt",[]):add(fx,o-.05,pop(),.3)
+    for o in c.get("opt",[])+c.get("chatT",[]):add(fx,o-.05,pop(),.3)
     if "revela" in c:add(fx,c["revela"],bell(88,1.2),.16);add(fx,c["revela"]+.09,bell(93,1.2),.14)
     if "containi" in c:
         for j in range(3):add(fx,c["containi"]+j*c["conta"]/3,bell(84,.25),.16)

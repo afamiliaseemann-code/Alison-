@@ -1,15 +1,15 @@
 {
- "nome": "38_voce-tem-um-tamanho-maior_ES_v01",
+ "nome": "38_onde-fica-a-estacao_DE_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "pensa",
-   "titulo": "Como pedir um<br>tamanho maior?",
+   "pose": "mala",
+   "titulo": "Como achar a<br>estação em alemão?",
    "nome": 1,
    "falas": [
     {
      "arq": "38_a",
-     "texto": "Como pedir um tamanho maior?"
+     "texto": "Como achar a estação em alemão?"
     }
    ],
    "fim": 0.4
@@ -17,19 +17,19 @@
   {
    "bg": "roxo",
    "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Tiene una talla más grande?",
-   "trad": "Você tem um tamanho maior?",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Wo ist der Bahnhof?",
+   "trad": "Onde fica a estação?",
    "falas": [
     {
      "arq": "38_f1",
-     "texto": "¿Tiene una talla más grande?",
+     "texto": "Wo ist der Bahnhof?",
      "card": 1
     },
     {
      "arq": "38_t1",
-     "texto": "Você tem um tamanho maior?",
+     "texto": "Onde fica a estação?",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "¿Tiene una talla más grande?",
-   "flag": "es",
+   "repita": "Wo ist der Bahnhof?",
+   "flag": "de",
    "falas": [
     {
      "arq": "38_f1",
-     "texto": "¿Tiene una talla más grande?",
+     "texto": "Wo ist der Bahnhof?",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Tiene una talla más pequeña?",
-   "trad": "Você tem um tamanho menor?",
-   "pergunta": "E um menor?",
+   "pose": "mala",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Wo ist der Flughafen?",
+   "trad": "Onde fica o aeroporto?",
+   "pergunta": "E o<br>aeroporto?",
    "falas": [
     {
      "arq": "38_q2",
-     "texto": "E um menor?"
+     "texto": "E o aeroporto?"
     },
     {
      "arq": "38_f2",
-     "texto": "¿Tiene una talla más pequeña?",
+     "texto": "Wo ist der Flughafen?",
      "card": 1,
      "gap": 0.6
     }

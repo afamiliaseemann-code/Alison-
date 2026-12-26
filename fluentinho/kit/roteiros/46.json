@@ -1,113 +1,75 @@
 {
- "nome": "46_desculpa-5-idiomas_MULTI_v01",
+ "nome": "46_quiz-ringo_JA_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Desculpa”<br>em 5 idiomas",
+   "pose": "pensa",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em japonês",
+   "frase": "Ringo",
    "nome": 1,
    "falas": [
     {
-     "arq": "46_a",
-     "texto": "Como se diz desculpa em cinco idiomas?"
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "46_f1",
+     "texto": "Ringo",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5,
+   "flag": "jp"
   },
   {
    "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Cérebro",
+    "Maçã",
+    "Óculos"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "46_op",
+     "texto": "Letra A: Cérebro. Letra B: Maçã. Ou letra C: Óculos?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
    "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Sorry!",
-   "grande": 1,
-   "n": 1,
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Ringo",
+   "trad": "Maçã",
    "falas": [
     {
-     "arq": "46_en",
-     "texto": "Sorry!",
+     "arq": "46_f1",
+     "texto": "Ringo",
      "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Perdón!",
-   "grande": 1,
-   "n": 2,
-   "falas": [
+    },
     {
-     "arq": "46_es",
-     "texto": "¡Perdón!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Pardon !",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "46_fr",
-     "texto": "Pardon !",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Scusa!",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "46_it",
-     "texto": "Scusa!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Entschuldigung!",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "46_de",
-     "texto": "Entschuldigung!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "46_t1",
+     "texto": "Maçã",
+     "trad": 1,
+     "gap": 0.35
     }
    ],
    "fim": 0.9

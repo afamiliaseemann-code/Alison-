@@ -1,78 +1,76 @@
 {
- "nome": "82_quiz-non-vedo-l-ora_IT_v01",
+ "nome": "82_um-momento-por-favor_ES_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em italiano",
-   "frase": "Non vedo l’ora!",
+   "pose": "wave",
+   "titulo": "Como pedir um<br>momento em espanhol?",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "82_f1",
-     "texto": "Non vedo l'ora!",
-     "card": 1,
-     "gap": 0.3
+     "arq": "82_a",
+     "texto": "Como pedir um momento em espanhol?"
     }
    ],
-   "fim": 0.5,
-   "flag": "it"
+   "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Que horas são?",
-    "Mal posso esperar!",
-    "Não vejo nada!"
-   ],
-   "resposta": 1,
-   "flag": null,
-   "falas": [
-    {
-     "arq": "82_op",
-     "texto": "Letra A: Que horas são. Letra B: Mal posso esperar. Ou letra C: Não vejo nada?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_B",
-     "texto": "Resposta: letra B!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "menta",
-   "pose": "wave",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Non vedo l’ora!",
-   "trad": "Mal posso esperar!",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Un momento, por favor.",
+   "trad": "Um momento, por favor.",
    "falas": [
     {
      "arq": "82_f1",
-     "texto": "Non vedo l'ora!",
+     "texto": "Un momento, por favor.",
      "card": 1
     },
     {
      "arq": "82_t1",
-     "texto": "Mal posso esperar!",
+     "texto": "Um momento, por favor.",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Un momento, por favor.",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "82_f1",
+     "texto": "Un momento, por favor.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Ya voy!",
+   "trad": "Já vou!",
+   "pergunta": "E pra dizer<br>já vou?",
+   "falas": [
+    {
+     "arq": "82_q2",
+     "texto": "E pra dizer já vou?"
+    },
+    {
+     "arq": "82_f2",
+     "texto": "¡Ya voy!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

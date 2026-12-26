@@ -1,76 +1,85 @@
 {
- "nome": "61_desculpa-nao-vou-conseguir-ir_EN_v01",
+ "nome": "61_falso-amigo-push_EN_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "susto",
-   "titulo": "Como recusar um<br>convite em inglês?",
+   "pose": "pensa",
+   "pergunta": "Parece “puxe”,<br>mas não é!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "push",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "61_a",
-     "texto": "Como recusar um convite em inglês?"
-    }
-   ],
-   "fim": 0.4
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Sorry, I can’t make it.",
-   "trad": "Desculpa, não vou conseguir ir.",
-   "falas": [
-    {
-     "arq": "61_f1",
-     "texto": "Sorry, I can't make it.",
-     "card": 1
+     "texto": "Parece puxe, mas não é!"
     },
     {
-     "arq": "61_t1",
-     "texto": "Desculpa, não vou conseguir ir.",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "61_f1",
+     "texto": "push",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "repita": "Sorry, I can’t make it.",
-   "flag": "uk",
-   "falas": [
-    {
-     "arq": "61_f1",
-     "texto": "Sorry, I can't make it.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
   },
   {
    "bg": "amarelo",
    "pose": "susto",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Maybe next time!",
-   "trad": "Quem sabe na próxima!",
-   "pergunta": "E pra deixar<br>pra depois?",
+   "frase": "*push*",
+   "grande": 1,
+   "trad": "empurre",
+   "falas": [
+    {
+     "arq": "61_s",
+     "texto": "Em inglês, isso significa: empurre!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "pergunta": "E como se<br>diz “puxe”?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*pull*",
+   "grande": 1,
+   "trad": "puxe",
    "falas": [
     {
      "arq": "61_q2",
-     "texto": "E pra deixar pra depois?"
+     "texto": "E como se diz puxe?"
     },
     {
      "arq": "61_f2",
-     "texto": "Maybe next time!",
+     "texto": "pull",
      "card": 1,
-     "gap": 0.6
+     "gap": 0.4
     }
    ],
-   "fim": 1.4
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "pull",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "61_f2",
+     "texto": "pull",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

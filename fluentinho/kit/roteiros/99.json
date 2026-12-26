@@ -1,116 +1,54 @@
 {
- "nome": "99_tchau-5-idiomas_MULTI_v01",
+ "nome": "99_curiosidade-komorebi_JA_v01",
  "cenas": [
   {
-   "bg": "roxo",
+   "bg": "amarelo",
    "pose": "coracao",
-   "titulo": "“Tchau” em<br>5 idiomas",
+   "titulo": "Uma palavra só<br>pra luz do sol?",
    "nome": 1,
    "falas": [
     {
      "arq": "99_a",
-     "texto": "Como se diz tchau em cinco idiomas?"
+     "texto": "Uma palavra só pra luz do sol?"
     }
    ],
    "fim": 0.4
   },
   {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Bye!",
-   "grande": 1,
-   "n": 1,
-   "falas": [
-    {
-     "arq": "99_en",
-     "texto": "Bye!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
    "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Adiós!",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "*Komorebi*",
+   "trad": "luz do sol entre as folhas",
    "grande": 1,
-   "n": 2,
    "falas": [
     {
-     "arq": "99_es",
-     "texto": "¡Adiós!",
+     "arq": "99_f1",
+     "texto": "Komorebi",
      "card": 1
+    },
+    {
+     "arq": "99_k1",
+     "texto": "É a luz do sol que passa entre as folhas das árvores!",
+     "trad": 1,
+     "gap": 0.4
     }
    ],
-   "fim": 1.15
+   "fim": 0.6
   },
   {
    "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Salut !",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "99_fr",
-     "texto": "Salut !",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Ciao!",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "99_it",
-     "texto": "Ciao!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Tschüss!",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "99_de",
-     "texto": "Tschüss!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
    "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
+   "titulo": "Bonito, né?",
+   "selo": "Você sabia?",
    "falas": [
     {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "99_k2",
+     "texto": "O português não tem uma palavra só pra isso!"
     }
    ],
-   "fim": 0.9
+   "fim": 1.0
   }
  ]
 }

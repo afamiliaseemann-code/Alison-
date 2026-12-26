@@ -1,35 +1,35 @@
 {
- "nome": "64_uma-sobremesa-por-favor_FR_v01",
+ "nome": "64_a-gente-se-ve-as-oito_ES_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "boina",
-   "titulo": "Como pedir sobremesa<br>em francês?",
+   "pose": "wave",
+   "titulo": "Como combinar<br>um horário?",
    "nome": 1,
    "falas": [
     {
      "arq": "64_a",
-     "texto": "Como pedir sobremesa em francês?"
+     "texto": "Como combinar um horário?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Un dessert, s’il vous plaît.",
-   "trad": "Uma sobremesa, por favor.",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Nos vemos a las ocho?",
+   "trad": "A gente se vê às oito?",
    "falas": [
     {
      "arq": "64_f1",
-     "texto": "Un dessert, s'il vous plaît.",
+     "texto": "¿Nos vemos a las ocho?",
      "card": 1
     },
     {
      "arq": "64_t1",
-     "texto": "Uma sobremesa, por favor.",
+     "texto": "A gente se vê às oito?",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Un dessert, s’il vous plaît.",
-   "flag": "fr",
+   "repita": "¿Nos vemos a las ocho?",
+   "flag": "es",
    "falas": [
     {
      "arq": "64_f1",
-     "texto": "Un dessert, s'il vous plaît.",
+     "texto": "¿Nos vemos a las ocho?",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "C’est délicieux !",
-   "trad": "Está delicioso!",
-   "pergunta": "E pra<br>elogiar?",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡De acuerdo!",
+   "trad": "Combinado!",
+   "pergunta": "E pra dizer<br>combinado?",
    "falas": [
     {
      "arq": "64_q2",
-     "texto": "E pra elogiar?"
+     "texto": "E pra dizer combinado?"
     },
     {
      "arq": "64_f2",
-     "texto": "C'est délicieux !",
+     "texto": "¡De acuerdo!",
      "card": 1,
      "gap": 0.6
     }

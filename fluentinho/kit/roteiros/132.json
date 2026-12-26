@@ -1,0 +1,76 @@
+{
+ "nome": "132_eu-me-chamo-lingo_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "titulo": "Como se apresentar<br>em espanhol?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "132_a",
+     "texto": "Como se apresentar em espanhol?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Me llamo Lingo.",
+   "trad": "Eu me chamo Lingo.",
+   "falas": [
+    {
+     "arq": "132_f1",
+     "texto": "Me llamo Lingo.",
+     "card": 1
+    },
+    {
+     "arq": "132_t1",
+     "texto": "Eu me chamo Lingo.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Me llamo Lingo.",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "132_f1",
+     "texto": "Me llamo Lingo.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Mucho gusto!",
+   "trad": "Muito prazer!",
+   "pergunta": "E pra dizer<br>prazer?",
+   "falas": [
+    {
+     "arq": "132_q2",
+     "texto": "E pra dizer prazer?"
+    },
+    {
+     "arq": "132_f2",
+     "texto": "¡Mucho gusto!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

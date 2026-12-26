@@ -1,0 +1,85 @@
+{
+ "nome": "117_falso-amigo-actually_EN_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "Parece “atualmente”,<br>mas não é!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "actually",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "117_a",
+     "texto": "Parece atualmente, mas não é!"
+    },
+    {
+     "arq": "117_f1",
+     "texto": "actually",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*actually*",
+   "grande": 1,
+   "trad": "na verdade",
+   "falas": [
+    {
+     "arq": "117_s",
+     "texto": "Em inglês, isso significa: na verdade!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“atualmente”?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*currently*",
+   "grande": 1,
+   "trad": "atualmente",
+   "falas": [
+    {
+     "arq": "117_q2",
+     "texto": "E como se diz atualmente?"
+    },
+    {
+     "arq": "117_f2",
+     "texto": "currently",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "currently",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "117_f2",
+     "texto": "currently",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

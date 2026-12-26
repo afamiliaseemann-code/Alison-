@@ -1,15 +1,15 @@
 {
- "nome": "86_parabens-5-idiomas_MULTI_v01",
+ "nome": "86_amigo-5-idiomas_MULTI_v01",
  "cenas": [
   {
    "bg": "roxo",
    "pose": "coracao",
-   "titulo": "“Parabéns”<br>em 5 idiomas",
+   "titulo": "“Amigo” em<br>5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "86_a",
-     "texto": "Como se diz parabéns em cinco idiomas?"
+     "texto": "Como se diz amigo em cinco idiomas?"
     }
    ],
    "fim": 0.4
@@ -19,13 +19,13 @@
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Congratulations!",
+   "frase": "Friend",
    "grande": 1,
    "n": 1,
    "falas": [
     {
      "arq": "86_en",
-     "texto": "Congratulations!",
+     "texto": "Friend",
      "card": 1
     }
    ],
@@ -36,13 +36,13 @@
    "pose": "coracao",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "¡Felicidades!",
+   "frase": "Amigo",
    "grande": 1,
    "n": 2,
    "falas": [
     {
      "arq": "86_es",
-     "texto": "¡Felicidades!",
+     "texto": "Amigo",
      "card": 1
     }
    ],
@@ -53,13 +53,13 @@
    "pose": "boina",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "Félicitations !",
+   "frase": "Ami",
    "grande": 1,
    "n": 3,
    "falas": [
     {
      "arq": "86_fr",
-     "texto": "Félicitations !",
+     "texto": "Ami",
      "card": 1
     }
    ],
@@ -70,13 +70,13 @@
    "pose": "pizza",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Congratulazioni!",
+   "frase": "Amico",
    "grande": 1,
    "n": 4,
    "falas": [
     {
      "arq": "86_it",
-     "texto": "Congratulazioni!",
+     "texto": "Amico",
      "card": 1
     }
    ],
@@ -87,13 +87,13 @@
    "pose": "fones",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Glückwunsch!",
+   "frase": "Freund",
    "grande": 1,
    "n": 5,
    "falas": [
     {
      "arq": "86_de",
-     "texto": "Glückwunsch!",
+     "texto": "Freund",
      "card": 1
     }
    ],

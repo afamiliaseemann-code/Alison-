@@ -1,85 +1,76 @@
 {
- "nome": "83_falso-amigo-oficina_ES_v01",
+ "nome": "83_uma-sobremesa-por-favor_FR_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "pensa",
-   "pergunta": "Parece “oficina”,<br>mas não é!",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "oficina",
-   "grande": 1,
+   "pose": "boina",
+   "titulo": "Como pedir sobremesa<br>em francês?",
    "nome": 1,
    "falas": [
     {
      "arq": "83_a",
-     "texto": "Parece oficina, mas não é!"
-    },
-    {
-     "arq": "83_f1",
-     "texto": "oficina",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Como pedir sobremesa em francês?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "susto",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*oficina*",
-   "grande": 1,
-   "trad": "escritório",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un dessert, s’il vous plaît.",
+   "trad": "Uma sobremesa, por favor.",
    "falas": [
     {
-     "arq": "83_s",
-     "texto": "Em espanhol, isso significa: escritório!",
-     "card": 1,
-     "legenda": 1,
+     "arq": "83_f1",
+     "texto": "Un dessert, s'il vous plaît.",
+     "card": 1
+    },
+    {
+     "arq": "83_t1",
+     "texto": "Uma sobremesa, por favor.",
      "trad": 1,
-     "trad_em": 4
+     "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "pergunta": "E como se diz<br>“oficina”?",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*taller*",
-   "grande": 1,
-   "trad": "oficina",
-   "falas": [
-    {
-     "arq": "83_q2",
-     "texto": "E como se diz oficina?"
-    },
-    {
-     "arq": "83_f2",
-     "texto": "taller",
-     "card": 1,
-     "gap": 0.4
-    }
-   ],
-   "fim": 1.1
-  },
-  {
-   "bg": "roxo",
    "pose": "fones",
-   "repita": "taller",
-   "flag": "es",
+   "repita": "Un dessert, s’il vous plaît.",
+   "flag": "fr",
    "falas": [
     {
-     "arq": "83_f2",
-     "texto": "taller",
+     "arq": "83_f1",
+     "texto": "Un dessert, s'il vous plaît.",
      "mudo_legenda": 1
     }
    ],
-   "conta": 2.4
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "C’est délicieux !",
+   "trad": "Está delicioso!",
+   "pergunta": "E pra<br>elogiar?",
+   "falas": [
+    {
+     "arq": "83_q2",
+     "texto": "E pra elogiar?"
+    },
+    {
+     "arq": "83_f2",
+     "texto": "C'est délicieux !",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

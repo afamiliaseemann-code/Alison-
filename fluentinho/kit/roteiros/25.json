@@ -1,15 +1,15 @@
 {
- "nome": "25_onde-fica-a-saida_ES_v01",
+ "nome": "25_bom-dia_JA_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "mala",
-   "titulo": "Como achar a saída<br>em espanhol?",
+   "pose": "cafe",
+   "titulo": "Bom dia em<br>japonês?",
    "nome": 1,
    "falas": [
     {
      "arq": "25_a",
-     "texto": "Como achar a saída em espanhol?"
+     "texto": "Bom dia em japonês?"
     }
    ],
    "fim": 0.4
@@ -17,19 +17,19 @@
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Dónde está la salida?",
-   "trad": "Onde fica a saída?",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Ohayō!",
+   "trad": "Bom dia!",
    "falas": [
     {
      "arq": "25_f1",
-     "texto": "¿Dónde está la salida?",
+     "texto": "Ohayō!",
      "card": 1
     },
     {
      "arq": "25_t1",
-     "texto": "Onde fica a saída?",
+     "texto": "Bom dia!",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "¿Dónde está la salida?",
-   "flag": "es",
+   "repita": "Ohayō!",
+   "flag": "jp",
    "falas": [
     {
      "arq": "25_f1",
-     "texto": "¿Dónde está la salida?",
+     "texto": "Ohayō!",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "mala",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Dónde está la entrada?",
-   "trad": "Onde fica a entrada?",
-   "pergunta": "E a entrada?",
+   "pose": "cafe",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Ohayō gozaimasu!",
+   "trad": "Bom dia! (mais educado)",
+   "pergunta": "E se for seu<br>professor?",
    "falas": [
     {
      "arq": "25_q2",
-     "texto": "E a entrada?"
+     "texto": "E se for seu professor?"
     },
     {
      "arq": "25_f2",
-     "texto": "¿Dónde está la entrada?",
+     "texto": "Ohayō gozaimasu!",
      "card": 1,
      "gap": 0.6
     }

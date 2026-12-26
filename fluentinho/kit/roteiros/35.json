@@ -1,15 +1,15 @@
 {
- "nome": "35_um-lugar-na-janela-por-favor_EN_v01",
+ "nome": "35_uma-mesa-pra-dois-por-favor_IT_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "mala",
-   "titulo": "Janela ou corredor<br>no avião?",
+   "pose": "menu",
+   "titulo": "Como pedir uma<br>mesa em italiano?",
    "nome": 1,
    "falas": [
     {
      "arq": "35_a",
-     "texto": "Janela ou corredor no avião?"
+     "texto": "Como pedir uma mesa em italiano?"
     }
    ],
    "fim": 0.4
@@ -17,19 +17,19 @@
   {
    "bg": "roxo",
    "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "A window seat, please.",
-   "trad": "Um lugar na janela, por favor.",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Un tavolo per due, per favore.",
+   "trad": "Uma mesa pra dois, por favor.",
    "falas": [
     {
      "arq": "35_f1",
-     "texto": "A window seat, please.",
+     "texto": "Un tavolo per due, per favore.",
      "card": 1
     },
     {
      "arq": "35_t1",
-     "texto": "Um lugar na janela, por favor.",
+     "texto": "Uma mesa pra dois, por favor.",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "A window seat, please.",
-   "flag": "uk",
+   "repita": "Un tavolo per due, per favore.",
+   "flag": "it",
    "falas": [
     {
      "arq": "35_f1",
-     "texto": "A window seat, please.",
+     "texto": "Un tavolo per due, per favore.",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "roxo",
-   "pose": "mala",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "An aisle seat, please.",
-   "trad": "Um lugar no corredor, por favor.",
-   "pergunta": "E se quiser<br>corredor?",
+   "pose": "menu",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Il menù, per favore.",
+   "trad": "O cardápio, por favor.",
+   "pergunta": "E pra ver o<br>cardápio?",
    "falas": [
     {
      "arq": "35_q2",
-     "texto": "E se quiser corredor?"
+     "texto": "E pra ver o cardápio?"
     },
     {
      "arq": "35_f2",
-     "texto": "An aisle seat, please.",
+     "texto": "Il menù, per favore.",
      "card": 1,
      "gap": 0.6
     }

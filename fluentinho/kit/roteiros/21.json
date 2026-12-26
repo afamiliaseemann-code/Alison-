@@ -1,76 +1,111 @@
 {
- "nome": "21_bom-dia_JA_v01",
+ "nome": "21_conversa-encontrando-um-amigo_ES_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "cafe",
-   "titulo": "Bom dia em<br>japonês?",
+   "pose": "wave",
+   "titulo": "Encontrou um<br>amigo na Espanha?",
    "nome": 1,
    "falas": [
     {
      "arq": "21_a",
-     "texto": "Bom dia em japonês?"
+     "texto": "Encontrou um amigo na Espanha?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "menta",
    "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Ohayō!",
-   "trad": "Bom dia!",
-   "falas": [
+   "chat": [
     {
-     "arq": "21_f1",
-     "texto": "Ohayō!",
-     "card": 1
+     "lado": 0,
+     "texto": "¡Hola! ¿Cómo estás?",
+     "trad": "Oi! Como você está?"
     },
     {
-     "arq": "21_t1",
-     "texto": "Bom dia!",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Muy bien, ¿y tú?",
+     "trad": "Muito bem, e você?"
+    },
+    {
+     "lado": 0,
+     "texto": "Bien. ¿Tomamos algo?",
+     "trad": "Bem. Vamos beber algo?"
+    },
+    {
+     "lado": 1,
+     "texto": "¡Claro, vamos!",
+     "trad": "Claro, vamos!"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "21_c1",
+     "texto": "¡Hola! ¿Cómo estás?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "21_c2",
+     "texto": "Muy bien, ¿y tú?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "21_c3",
+     "texto": "Bien. ¿Tomamos algo?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "21_c4",
+     "texto": "¡Claro, vamos!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "roxo",
    "pose": "fones",
-   "repita": "Ohayō!",
-   "flag": "jp",
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "es",
+   "chat": [
     {
-     "arq": "21_f1",
-     "texto": "Ohayō!",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "cafe",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Ohayō gozaimasu!",
-   "trad": "Bom dia! (mais educado)",
-   "pergunta": "E se for seu<br>professor?",
-   "falas": [
-    {
-     "arq": "21_q2",
-     "texto": "E se for seu professor?"
+     "lado": 0,
+     "texto": "¡Hola! ¿Cómo estás?",
+     "trad": "Oi! Como você está?"
     },
     {
-     "arq": "21_f2",
-     "texto": "Ohayō gozaimasu!",
-     "card": 1,
-     "gap": 0.6
+     "lado": 1,
+     "texto": "Muy bien, ¿y tú?",
+     "trad": "Muito bem, e você?"
     }
    ],
-   "fim": 1.4
+   "falas": [
+    {
+     "arq": "21_c1",
+     "texto": "¡Hola! ¿Cómo estás?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "21_c2",
+     "texto": "Muy bien, ¿y tú?",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

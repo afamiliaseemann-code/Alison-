@@ -1,0 +1,54 @@
+{
+ "nome": "114_curiosidade-handschuh_DE_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "Por que o alemão tem<br>palavras gigantes?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "114_a",
+     "texto": "Por que o alemão tem palavras gigantes?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "*Handschuh*",
+   "trad": "luva",
+   "grande": 1,
+   "falas": [
+    {
+     "arq": "114_f1",
+     "texto": "Handschuh",
+     "card": 1
+    },
+    {
+     "arq": "114_k1",
+     "texto": "Ele junta palavras! Luva, por exemplo, é sapato de mão!",
+     "trad": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 0.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "titulo": "E tem mais!",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "114_k2",
+     "texto": "Dá pra juntar várias, por isso ficam tão compridas!"
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

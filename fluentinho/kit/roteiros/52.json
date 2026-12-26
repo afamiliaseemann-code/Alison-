@@ -1,15 +1,15 @@
 {
- "nome": "52_sinto-sua-falta_FR_v01",
+ "nome": "52_vamos-tomar-um-cafe_IT_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "Como dizer que<br>está com saudade?",
+   "pose": "cafe",
+   "titulo": "Como chamar alguém<br>pra um café?",
    "nome": 1,
    "falas": [
     {
      "arq": "52_a",
-     "texto": "Como dizer que está com saudade?"
+     "texto": "Como chamar alguém pra um café?"
     }
    ],
    "fim": 0.4
@@ -17,19 +17,19 @@
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Tu me manques.",
-   "trad": "Sinto sua falta.",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Andiamo a prendere un caffè?",
+   "trad": "Vamos tomar um café?",
    "falas": [
     {
      "arq": "52_f1",
-     "texto": "Tu me manques.",
+     "texto": "Andiamo a prendere un caffè?",
      "card": 1
     },
     {
      "arq": "52_t1",
-     "texto": "Sinto sua falta.",
+     "texto": "Vamos tomar um café?",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Tu me manques.",
-   "flag": "fr",
+   "repita": "Andiamo a prendere un caffè?",
+   "flag": "it",
    "falas": [
     {
      "arq": "52_f1",
-     "texto": "Tu me manques.",
+     "texto": "Andiamo a prendere un caffè?",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "coracao",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Bisous !",
-   "trad": "Beijos!",
-   "pergunta": "E pra mandar<br>beijos?",
+   "pose": "cafe",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Volentieri!",
+   "trad": "Com prazer!",
+   "pergunta": "E pra aceitar<br>o convite?",
    "falas": [
     {
      "arq": "52_q2",
-     "texto": "E pra mandar beijos?"
+     "texto": "E pra aceitar o convite?"
     },
     {
      "arq": "52_f2",
-     "texto": "Bisous !",
+     "texto": "Volentieri!",
      "card": 1,
      "gap": 0.6
     }

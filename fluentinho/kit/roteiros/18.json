@@ -1,85 +1,76 @@
 {
- "nome": "18_falso-amigo-pretend_EN_v01",
+ "nome": "18_um-copo-de-agua-por-favor_IT_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "pergunta": "Parece “pretender”,<br>mas não é!",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "pretend",
-   "grande": 1,
+   "pose": "pizza",
+   "titulo": "Como pedir água<br>em italiano?",
    "nome": 1,
    "falas": [
     {
      "arq": "18_a",
-     "texto": "Parece pretender, mas não é!"
-    },
-    {
-     "arq": "18_f1",
-     "texto": "pretend",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Como pedir água em italiano?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "susto",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "*pretend*",
-   "grande": 1,
-   "trad": "fingir",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Un bicchiere d’acqua, per favore.",
+   "trad": "Um copo de água, por favor.",
    "falas": [
     {
-     "arq": "18_s",
-     "texto": "Em inglês, isso significa: fingir!",
-     "card": 1,
-     "legenda": 1,
+     "arq": "18_f1",
+     "texto": "Un bicchiere d'acqua, per favore.",
+     "card": 1
+    },
+    {
+     "arq": "18_t1",
+     "texto": "Um copo de água, por favor.",
      "trad": 1,
-     "trad_em": 4
+     "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "wave",
-   "pergunta": "E como se diz<br>“pretender”?",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "*intend*",
-   "grande": 1,
-   "trad": "pretender",
-   "falas": [
-    {
-     "arq": "18_q2",
-     "texto": "E como se diz pretender?"
-    },
-    {
-     "arq": "18_f2",
-     "texto": "intend",
-     "card": 1,
-     "gap": 0.4
-    }
-   ],
-   "fim": 1.1
-  },
-  {
-   "bg": "amarelo",
    "pose": "fones",
-   "repita": "intend",
-   "flag": "uk",
+   "repita": "Un bicchiere d’acqua, per favore.",
+   "flag": "it",
    "falas": [
     {
-     "arq": "18_f2",
-     "texto": "intend",
+     "arq": "18_f1",
+     "texto": "Un bicchiere d'acqua, per favore.",
      "mudo_legenda": 1
     }
    ],
-   "conta": 2.4
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Acqua frizzante, per favore.",
+   "trad": "Água com gás, por favor.",
+   "pergunta": "E com gás?",
+   "falas": [
+    {
+     "arq": "18_q2",
+     "texto": "E com gás?"
+    },
+    {
+     "arq": "18_f2",
+     "texto": "Acqua frizzante, per favore.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

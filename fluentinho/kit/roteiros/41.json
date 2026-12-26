@@ -1,76 +1,116 @@
 {
- "nome": "41_vamos-tomar-um-cafe_IT_v01",
+ "nome": "41_boa-noite-5-idiomas_MULTI_v01",
  "cenas": [
   {
-   "bg": "menta",
-   "pose": "cafe",
-   "titulo": "Como chamar alguém<br>pra um café?",
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "“Boa noite”<br>em 5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "41_a",
-     "texto": "Como chamar alguém pra um café?"
-    }
-   ],
-   "fim": 0.4
-  },
-  {
-   "bg": "roxo",
-   "pose": "wave",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Andiamo a prendere un caffè?",
-   "trad": "Vamos tomar um café?",
-   "falas": [
-    {
-     "arq": "41_f1",
-     "texto": "Andiamo a prendere un caffè?",
-     "card": 1
-    },
-    {
-     "arq": "41_t1",
-     "texto": "Vamos tomar um café?",
-     "trad": 1,
-     "gap": 0.35
+     "texto": "Como se diz boa noite em cinco idiomas?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "fones",
-   "repita": "Andiamo a prendere un caffè?",
-   "flag": "it",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Good night!",
+   "grande": 1,
+   "n": 1,
    "falas": [
     {
-     "arq": "41_f1",
-     "texto": "Andiamo a prendere un caffè?",
-     "mudo_legenda": 1
+     "arq": "41_en",
+     "texto": "Good night!",
+     "card": 1
     }
    ],
-   "conta": 2.6
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Buenas noches!",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "41_es",
+     "texto": "¡Buenas noches!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
   },
   {
    "bg": "roxo",
-   "pose": "cafe",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Volentieri!",
-   "trad": "Com prazer!",
-   "pergunta": "E pra aceitar<br>o convite?",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Bonne nuit !",
+   "grande": 1,
+   "n": 3,
    "falas": [
     {
-     "arq": "41_q2",
-     "texto": "E pra aceitar o convite?"
-    },
-    {
-     "arq": "41_f2",
-     "texto": "Volentieri!",
-     "card": 1,
-     "gap": 0.6
+     "arq": "41_fr",
+     "texto": "Bonne nuit !",
+     "card": 1
     }
    ],
-   "fim": 1.4
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Buonanotte!",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "41_it",
+     "texto": "Buonanotte!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Gute Nacht!",
+   "grande": 1,
+   "n": 5,
+   "falas": [
+    {
+     "arq": "41_de",
+     "texto": "Gute Nacht!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
+    }
+   ],
+   "fim": 0.9
   }
  ]
 }

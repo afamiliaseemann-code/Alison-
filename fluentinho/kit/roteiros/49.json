@@ -1,15 +1,15 @@
 {
- "nome": "49_eu-tenho-uma-reserva_EN_v01",
+ "nome": "49_por-favor-5-idiomas_MULTI_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "mala",
-   "titulo": "Como chegar no hotel<br>falando inglês?",
+   "pose": "coracao",
+   "titulo": "“Por favor”<br>em 5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "49_a",
-     "texto": "Como chegar no hotel falando inglês?"
+     "texto": "Como se diz por favor em cinco idiomas?"
     }
    ],
    "fim": 0.4
@@ -19,58 +19,98 @@
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "I have a reservation.",
-   "trad": "Eu tenho uma reserva.",
+   "frase": "Please",
+   "grande": 1,
+   "n": 1,
    "falas": [
     {
-     "arq": "49_f1",
-     "texto": "I have a reservation.",
+     "arq": "49_en",
+     "texto": "Please",
      "card": 1
-    },
-    {
-     "arq": "49_t1",
-     "texto": "Eu tenho uma reserva.",
-     "trad": 1,
-     "gap": 0.35
     }
    ],
-   "fim": 0.4
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Por favor",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "49_es",
+     "texto": "Por favor",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "S’il vous plaît",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "49_fr",
+     "texto": "S'il vous plaît",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Per favore",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "49_it",
+     "texto": "Per favore",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
   },
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "I have a reservation.",
-   "flag": "uk",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Bitte",
+   "grande": 1,
+   "n": 5,
    "falas": [
     {
-     "arq": "49_f1",
-     "texto": "I have a reservation.",
-     "mudo_legenda": 1
+     "arq": "49_de",
+     "texto": "Bitte",
+     "card": 1
     }
    ],
-   "conta": 2.6
+   "fim": 1.15
   },
   {
    "bg": "amarelo",
-   "pose": "mala",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "My room key, please.",
-   "trad": "A chave do quarto, por favor.",
-   "pergunta": "E pra pedir<br>a chave?",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
    "falas": [
     {
-     "arq": "49_q2",
-     "texto": "E pra pedir a chave?"
-    },
-    {
-     "arq": "49_f2",
-     "texto": "My room key, please.",
-     "card": 1,
-     "gap": 0.6
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
     }
    ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

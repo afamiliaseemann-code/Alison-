@@ -1,35 +1,35 @@
 {
- "nome": "75_quanto-custa_ES_v01",
+ "nome": "75_ate-amanha_JA_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "menu",
-   "titulo": "Como perguntar o<br>preço em espanhol?",
+   "pose": "wave",
+   "titulo": "Até amanhã<br>em japonês?",
    "nome": 1,
    "falas": [
     {
      "arq": "75_a",
-     "texto": "Como perguntar o preço em espanhol?"
+     "texto": "Até amanhã em japonês?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Cuánto cuesta?",
-   "trad": "Quanto custa?",
+   "pose": "coracao",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Mata ashita!",
+   "trad": "Até amanhã!",
    "falas": [
     {
      "arq": "75_f1",
-     "texto": "¿Cuánto cuesta?",
+     "texto": "Mata ashita!",
      "card": 1
     },
     {
      "arq": "75_t1",
-     "texto": "Quanto custa?",
+     "texto": "Até amanhã!",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "roxo",
    "pose": "fones",
-   "repita": "¿Cuánto cuesta?",
-   "flag": "es",
+   "repita": "Mata ashita!",
+   "flag": "jp",
    "falas": [
     {
      "arq": "75_f1",
-     "texto": "¿Cuánto cuesta?",
+     "texto": "Mata ashita!",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "menu",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Es muy caro.",
-   "trad": "É muito caro.",
-   "pergunta": "E se achar<br>caro?",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Jā, mata!",
+   "trad": "Até mais!",
+   "pergunta": "E só até<br>mais?",
    "falas": [
     {
      "arq": "75_q2",
-     "texto": "E se achar caro?"
+     "texto": "E só até mais?"
     },
     {
      "arq": "75_f2",
-     "texto": "Es muy caro.",
+     "texto": "Jā, mata!",
      "card": 1,
      "gap": 0.6
     }

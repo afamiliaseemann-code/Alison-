@@ -1,15 +1,15 @@
 {
- "nome": "79_que-horas-sao_IT_v01",
+ "nome": "79_desculpa-nao-vou-conseguir-ir_EN_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "Como perguntar as<br>horas em italiano?",
+   "pose": "susto",
+   "titulo": "Como recusar um<br>convite em inglês?",
    "nome": 1,
    "falas": [
     {
      "arq": "79_a",
-     "texto": "Como perguntar as horas em italiano?"
+     "texto": "Como recusar um convite em inglês?"
     }
    ],
    "fim": 0.4
@@ -17,19 +17,19 @@
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Che ore sono?",
-   "trad": "Que horas são?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Sorry, I can’t make it.",
+   "trad": "Desculpa, não vou conseguir ir.",
    "falas": [
     {
      "arq": "79_f1",
-     "texto": "Che ore sono?",
+     "texto": "Sorry, I can't make it.",
      "card": 1
     },
     {
      "arq": "79_t1",
-     "texto": "Que horas são?",
+     "texto": "Desculpa, não vou conseguir ir.",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Che ore sono?",
-   "flag": "it",
+   "repita": "Sorry, I can’t make it.",
+   "flag": "uk",
    "falas": [
     {
      "arq": "79_f1",
-     "texto": "Che ore sono?",
+     "texto": "Sorry, I can't make it.",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "A che ora apre?",
-   "trad": "A que horas abre?",
-   "pergunta": "E a que<br>horas abre?",
+   "pose": "susto",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Maybe next time!",
+   "trad": "Quem sabe na próxima!",
+   "pergunta": "E pra deixar<br>pra depois?",
    "falas": [
     {
      "arq": "79_q2",
-     "texto": "E a que horas abre?"
+     "texto": "E pra deixar pra depois?"
     },
     {
      "arq": "79_f2",
-     "texto": "A che ora apre?",
+     "texto": "Maybe next time!",
      "card": 1,
      "gap": 0.6
     }

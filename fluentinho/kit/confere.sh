@@ -17,7 +17,7 @@ for k in sys.argv[1:]:
         for f in c["falas"]+c.get("depois",[]):
             if f["arq"] in v:continue
             v.add(f["arq"]);x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f"{'vo_p' if json.load(open(f'roteiros/{k}.json')).get('voz') else 'vo'}/{f['arq']}.mp3","-ac","1","-ar","16000","-f","f32le","-"],capture_output=True).stdout,np.float32)
-            est=c.get("flag") if f.get("card") and not f.get("trad") or f["arq"].endswith(("_f1","_f2")) else None
+            cod=json.load(open(f"roteiros/{k}.json"))["nome"].split("_")[-2].lower();est={"en":"uk","ja":"jp"}.get(cod,cod) if f["arq"].split("_")[-1] in("c1","c2","c3","c4") else c.get("flag") if f.get("card") and not f.get("trad") or f["arq"].endswith(("_f1","_f2")) else None
             if f["arq"].endswith("_f1") and not est:est=next((d["flag"] for d in json.load(open(f"roteiros/{k}.json"))["cenas"] if d.get("flag")),None)
             print(f["arq"],"|",f["texto"],"|",*[s.text for s in m.transcribe(x,language={"uk":"en","jp":"ja",None:"pt"}.get(est,est))[0]])
 P

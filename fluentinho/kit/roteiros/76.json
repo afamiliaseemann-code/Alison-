@@ -1,78 +1,85 @@
 {
- "nome": "76_quiz-ca-marche_FR_v01",
+ "nome": "76_falso-amigo-apellido_ES_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "boina",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em francês",
-   "frase": "Ça marche !",
+   "pose": "pensa",
+   "pergunta": "Parece “apelido”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "apellido",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
+     "arq": "76_a",
+     "texto": "Parece apelido, mas não é!"
     },
     {
      "arq": "76_f1",
-     "texto": "Ça marche !",
+     "texto": "apellido",
      "card": 1,
-     "gap": 0.3
+     "gap": 0.2
     }
    ],
-   "fim": 0.5,
-   "flag": "fr"
+   "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Vamos andar!",
-    "Combinado!",
-    "Já é março!"
-   ],
-   "resposta": 1,
-   "flag": null,
+   "pose": "susto",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*apellido*",
+   "grande": 1,
+   "trad": "sobrenome",
    "falas": [
     {
-     "arq": "76_op",
-     "texto": "Letra A: Vamos andar. Letra B: Combinado. Ou letra C: Já é março?",
-     "opcoes": 1,
-     "mudo_legenda": 1
+     "arq": "76_s",
+     "texto": "Em espanhol, isso significa: sobrenome!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
     }
    ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_B",
-     "texto": "Resposta: letra B!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
+   "fim": 0.9
   },
   {
    "bg": "menta",
    "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Ça marche !",
-   "trad": "Combinado!",
+   "pergunta": "E como se diz<br>“apelido”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*apodo*",
+   "grande": 1,
+   "trad": "apelido",
    "falas": [
     {
-     "arq": "76_f1",
-     "texto": "Ça marche !",
-     "card": 1
+     "arq": "76_q2",
+     "texto": "E como se diz apelido?"
     },
     {
-     "arq": "76_t1",
-     "texto": "Combinado!",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "76_f2",
+     "texto": "apodo",
+     "card": 1,
+     "gap": 0.4
     }
    ],
-   "fim": 0.9
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "apodo",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "76_f2",
+     "texto": "apodo",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

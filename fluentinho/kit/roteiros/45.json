@@ -1,76 +1,85 @@
 {
- "nome": "45_com-licenca_JA_v01",
+ "nome": "45_falso-amigo-rat_DE_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "susto",
-   "titulo": "Como pedir licença<br>em japonês?",
+   "pose": "pensa",
+   "pergunta": "Parece “rato”,<br>mas não é!",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Rat",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "45_a",
-     "texto": "Como pedir licença em japonês?"
+     "texto": "Parece rato, mas não é!"
+    },
+    {
+     "arq": "45_f1",
+     "texto": "Rat",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Sumimasen!",
-   "trad": "Com licença!",
+   "pose": "susto",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "*Rat*",
+   "grande": 1,
+   "trad": "conselho",
    "falas": [
     {
-     "arq": "45_f1",
-     "texto": "Sumimasen!",
-     "card": 1
-    },
-    {
-     "arq": "45_t1",
-     "texto": "Com licença!",
+     "arq": "45_s",
+     "texto": "Em alemão, isso significa: conselho!",
+     "card": 1,
+     "legenda": 1,
      "trad": 1,
-     "gap": 0.35
+     "trad_em": 4
     }
    ],
-   "fim": 0.4
+   "fim": 0.9
   },
   {
    "bg": "roxo",
-   "pose": "fones",
-   "repita": "Sumimasen!",
-   "flag": "jp",
-   "falas": [
-    {
-     "arq": "45_f1",
-     "texto": "Sumimasen!",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "susto",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Gomen nasai!",
-   "trad": "Me desculpa!",
-   "pergunta": "E pra pedir<br>desculpa?",
+   "pose": "wave",
+   "pergunta": "E como se<br>diz “rato”?",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "*Ratte*",
+   "grande": 1,
+   "trad": "rato",
    "falas": [
     {
      "arq": "45_q2",
-     "texto": "E pra pedir desculpa?"
+     "texto": "E como se diz rato?"
     },
     {
      "arq": "45_f2",
-     "texto": "Gomen nasai!",
+     "texto": "Ratte",
      "card": 1,
-     "gap": 0.6
+     "gap": 0.4
     }
    ],
-   "fim": 1.4
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Ratte",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "45_f2",
+     "texto": "Ratte",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

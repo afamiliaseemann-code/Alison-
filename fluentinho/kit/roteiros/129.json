@@ -1,0 +1,54 @@
+{
+ "nome": "129_curiosidade-ojala_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Ojalá e oxalá<br>são parentes?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "129_a",
+     "texto": "Ojalá e oxalá são parentes?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*¡Ojalá!*",
+   "trad": "Tomara!",
+   "grande": 1,
+   "falas": [
+    {
+     "arq": "129_f1",
+     "texto": "¡Ojalá!",
+     "card": 1
+    },
+    {
+     "arq": "129_k1",
+     "texto": "São! As duas vieram do árabe, com a ideia de se Deus quiser!",
+     "trad": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 0.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "E tem mais!",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "129_k2",
+     "texto": "O árabe deixou milhares de palavras no espanhol!"
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

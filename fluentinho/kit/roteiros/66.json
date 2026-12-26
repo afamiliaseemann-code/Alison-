@@ -1,116 +1,111 @@
 {
- "nome": "66_amigo-5-idiomas_MULTI_v01",
+ "nome": "66_conversa-aceita-um-cafe_JA_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Amigo” em<br>5 idiomas",
+   "bg": "amarelo",
+   "pose": "cafe",
+   "titulo": "Uma conversa<br>educada em japonês",
    "nome": 1,
    "falas": [
     {
      "arq": "66_a",
-     "texto": "Como se diz amigo em cinco idiomas?"
+     "texto": "Uma conversa educada em japonês!"
     }
    ],
-   "fim": 0.4
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Friend",
-   "grande": 1,
-   "n": 1,
-   "falas": [
-    {
-     "arq": "66_en",
-     "texto": "Friend",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
+   "fim": 0.35
   },
   {
    "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Amigo",
-   "grande": 1,
-   "n": 2,
-   "falas": [
+   "pose": "cafe",
+   "chat": [
     {
-     "arq": "66_es",
-     "texto": "Amigo",
-     "card": 1
+     "lado": 0,
+     "texto": "Ogenki desu ka?",
+     "trad": "Tudo bem com você?"
+    },
+    {
+     "lado": 1,
+     "texto": "Hai, genki desu!",
+     "trad": "Sim, tudo bem!"
+    },
+    {
+     "lado": 0,
+     "texto": "Kōhī wa ikaga desu ka?",
+     "trad": "Aceita um café?"
+    },
+    {
+     "lado": 1,
+     "texto": "Hai, onegai shimasu!",
+     "trad": "Sim, por favor!"
     }
    ],
-   "fim": 1.15
+   "falas": [
+    {
+     "arq": "66_c1",
+     "texto": "Ogenki desu ka?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "66_c2",
+     "texto": "Hai, genki desu!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "66_c3",
+     "texto": "Kōhī wa ikaga desu ka?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "66_c4",
+     "texto": "Hai, onegai shimasu!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Ami",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "66_fr",
-     "texto": "Ami",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Amico",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "66_it",
-     "texto": "Amico",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
    "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Freund",
-   "grande": 1,
-   "n": 5,
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "jp",
+   "chat": [
     {
-     "arq": "66_de",
-     "texto": "Freund",
-     "card": 1
+     "lado": 0,
+     "texto": "Ogenki desu ka?",
+     "trad": "Tudo bem com você?"
+    },
+    {
+     "lado": 1,
+     "texto": "Hai, genki desu!",
+     "trad": "Sim, tudo bem!"
     }
    ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
    "falas": [
     {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "66_c1",
+     "texto": "Ogenki desu ka?",
+     "mudo_legenda": 1,
+     "chat": 0
     }
    ],
-   "fim": 0.9
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "66_c2",
+     "texto": "Hai, genki desu!",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

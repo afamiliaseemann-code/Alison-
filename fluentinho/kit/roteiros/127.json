@@ -1,0 +1,76 @@
+{
+ "nome": "127_boa-noite-ao-dormir_JA_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "Boa noite<br>em japonês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "127_a",
+     "texto": "Boa noite em japonês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Oyasumi!",
+   "trad": "Boa noite! (ao dormir)",
+   "falas": [
+    {
+     "arq": "127_f1",
+     "texto": "Oyasumi!",
+     "card": 1
+    },
+    {
+     "arq": "127_t1",
+     "texto": "Boa noite!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Oyasumi!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "127_f1",
+     "texto": "Oyasumi!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Oyasuminasai.",
+   "trad": "Boa noite! (mais educado)",
+   "pergunta": "E mais<br>educado?",
+   "falas": [
+    {
+     "arq": "127_q2",
+     "texto": "E mais educado?"
+    },
+    {
+     "arq": "127_f2",
+     "texto": "Oyasuminasai.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

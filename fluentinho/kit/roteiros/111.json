@@ -1,0 +1,111 @@
+{
+ "nome": "111_conversa-fazendo-planos_EN_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "titulo": "Te chamaram pra<br>sair em inglês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "111_a",
+     "texto": "Te chamaram pra sair em inglês?"
+    }
+   ],
+   "fim": 0.35
+  },
+  {
+   "bg": "menta",
+   "pose": "pizza",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Are you free tonight?",
+     "trad": "Está livre hoje à noite?"
+    },
+    {
+     "lado": 1,
+     "texto": "Yes! What’s the plan?",
+     "trad": "Sim! Qual é o plano?"
+    },
+    {
+     "lado": 0,
+     "texto": "Let’s get pizza!",
+     "trad": "Vamos comer pizza!"
+    },
+    {
+     "lado": 1,
+     "texto": "I’m in!",
+     "trad": "Tô dentro!"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "111_c1",
+     "texto": "Are you free tonight?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "111_c2",
+     "texto": "Yes! What's the plan?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "111_c3",
+     "texto": "Let's get pizza!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "111_c4",
+     "texto": "I'm in!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "uk",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Are you free tonight?",
+     "trad": "Está livre hoje à noite?"
+    },
+    {
+     "lado": 1,
+     "texto": "Yes! What’s the plan?",
+     "trad": "Sim! Qual é o plano?"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "111_c1",
+     "texto": "Are you free tonight?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "111_c2",
+     "texto": "Yes! What's the plan?",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

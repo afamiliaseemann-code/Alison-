@@ -1,85 +1,116 @@
 {
- "nome": "95_falso-amigo-borracha_ES_v01",
+ "nome": "95_familia-5-idiomas_MULTI_v01",
  "cenas": [
   {
-   "bg": "menta",
-   "pose": "pensa",
-   "pergunta": "Parece “borracha”,<br>mas não é!",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "borracha",
-   "grande": 1,
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "“Família” em<br>5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "95_a",
-     "texto": "Parece borracha, mas não é!"
-    },
-    {
-     "arq": "95_f1",
-     "texto": "borracha",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Como se diz família em cinco idiomas?"
     }
    ],
    "fim": 0.4
   },
   {
-   "bg": "roxo",
-   "pose": "susto",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*borracha*",
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Family",
    "grande": 1,
-   "trad": "bêbada",
+   "n": 1,
    "falas": [
     {
-     "arq": "95_s",
-     "texto": "Em espanhol, isso significa: bêbada!",
-     "card": 1,
-     "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "arq": "95_en",
+     "texto": "Family",
+     "card": 1
     }
    ],
-   "fim": 0.9
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Familia",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "95_es",
+     "texto": "Familia",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Famille",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "95_fr",
+     "texto": "Famille",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "pergunta": "E como se diz<br>“borracha”?",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*goma de borrar*",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Famiglia",
    "grande": 1,
-   "trad": "borracha",
+   "n": 4,
    "falas": [
     {
-     "arq": "95_q2",
-     "texto": "E como se diz borracha?"
-    },
-    {
-     "arq": "95_f2",
-     "texto": "goma de borrar",
-     "card": 1,
-     "gap": 0.4
+     "arq": "95_it",
+     "texto": "Famiglia",
+     "card": 1
     }
    ],
-   "fim": 1.1
+   "fim": 1.15
   },
   {
-   "bg": "roxo",
+   "bg": "menta",
    "pose": "fones",
-   "repita": "goma de borrar",
-   "flag": "es",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Familie",
+   "grande": 1,
+   "n": 5,
    "falas": [
     {
-     "arq": "95_f2",
-     "texto": "goma de borrar",
-     "mudo_legenda": 1
+     "arq": "95_de",
+     "texto": "Familie",
+     "card": 1
     }
    ],
-   "conta": 2.4
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
+    }
+   ],
+   "fim": 0.9
   }
  ]
 }

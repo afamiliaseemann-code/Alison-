@@ -1,76 +1,85 @@
 {
- "nome": "70_prazer-em-conhecer_JA_v01",
+ "nome": "70_falso-amigo-salire_IT_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "wave",
-   "titulo": "Conheceu alguém<br>no Japão?",
+   "pose": "pensa",
+   "pergunta": "Parece “sair”,<br>mas não é!",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "salire",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "70_a",
-     "texto": "Conheceu alguém no Japão?"
+     "texto": "Parece sair, mas não é!"
+    },
+    {
+     "arq": "70_f1",
+     "texto": "salire",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "coracao",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Hajimemashite!",
-   "trad": "Prazer em conhecer!",
+   "pose": "susto",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*salire*",
+   "grande": 1,
+   "trad": "subir",
    "falas": [
     {
-     "arq": "70_f1",
-     "texto": "Hajimemashite!",
-     "card": 1
-    },
-    {
-     "arq": "70_t1",
-     "texto": "Prazer em conhecer!",
+     "arq": "70_s",
+     "texto": "Em italiano, isso significa: subir!",
+     "card": 1,
+     "legenda": 1,
      "trad": 1,
-     "gap": 0.35
+     "trad_em": 4
     }
    ],
-   "fim": 0.4
+   "fim": 0.9
   },
   {
    "bg": "menta",
-   "pose": "fones",
-   "repita": "Hajimemashite!",
-   "flag": "jp",
-   "falas": [
-    {
-     "arq": "70_f1",
-     "texto": "Hajimemashite!",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
    "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Yoroshiku onegai shimasu.",
-   "trad": "Conto com você!",
-   "pergunta": "E pra<br>completar?",
+   "pergunta": "E como se<br>diz “sair”?",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*uscire*",
+   "grande": 1,
+   "trad": "sair",
    "falas": [
     {
      "arq": "70_q2",
-     "texto": "E pra completar?"
+     "texto": "E como se diz sair?"
     },
     {
      "arq": "70_f2",
-     "texto": "Yoroshiku onegai shimasu.",
+     "texto": "uscire",
      "card": 1,
-     "gap": 0.6
+     "gap": 0.4
     }
    ],
-   "fim": 1.4
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "uscire",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "70_f2",
+     "texto": "uscire",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

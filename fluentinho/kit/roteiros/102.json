@@ -1,78 +1,76 @@
 {
- "nome": "102_quiz-me-da-igual_ES_v01",
+ "nome": "102_ate-logo_FR_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em espanhol",
-   "frase": "Me da igual.",
+   "pose": "boina",
+   "titulo": "Como se despedir<br>em francês?",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "102_f1",
-     "texto": "Me da igual.",
-     "card": 1,
-     "gap": 0.3
+     "arq": "102_a",
+     "texto": "Como se despedir em francês?"
     }
    ],
-   "fim": 0.5,
-   "flag": "es"
+   "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Tanto faz",
-    "Quero igual",
-    "Me dá um"
-   ],
-   "resposta": 0,
-   "flag": null,
-   "falas": [
-    {
-     "arq": "102_op",
-     "texto": "Letra A: Tanto faz. Letra B: Quero igual. Ou letra C: Me dá um?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_A",
-     "texto": "Resposta: letra A!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "roxo",
    "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Me da igual.",
-   "trad": "Pra mim, tanto faz.",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "À bientôt !",
+   "trad": "Até logo!",
    "falas": [
     {
      "arq": "102_f1",
-     "texto": "Me da igual.",
+     "texto": "À bientôt !",
      "card": 1
     },
     {
      "arq": "102_t1",
-     "texto": "Pra mim, tanto faz.",
+     "texto": "Até logo!",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "À bientôt !",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "102_f1",
+     "texto": "À bientôt !",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "À demain !",
+   "trad": "Até amanhã!",
+   "pergunta": "E só até<br>amanhã?",
+   "falas": [
+    {
+     "arq": "102_q2",
+     "texto": "E só até amanhã?"
+    },
+    {
+     "arq": "102_f2",
+     "texto": "À demain !",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

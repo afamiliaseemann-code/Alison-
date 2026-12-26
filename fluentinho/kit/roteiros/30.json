@@ -1,85 +1,76 @@
 {
- "nome": "30_falso-amigo-entendre_FR_v01",
+ "nome": "30_onde-fica-a-saida_ES_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "pergunta": "Parece “entender”,<br>mas não é!",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "entendre",
-   "grande": 1,
+   "pose": "mala",
+   "titulo": "Como achar a saída<br>em espanhol?",
    "nome": 1,
    "falas": [
     {
      "arq": "30_a",
-     "texto": "Parece entender, mas não é!"
-    },
-    {
-     "arq": "30_f1",
-     "texto": "entendre",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Como achar a saída em espanhol?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "susto",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "*entendre*",
-   "grande": 1,
-   "trad": "ouvir",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Dónde está la salida?",
+   "trad": "Onde fica a saída?",
    "falas": [
     {
-     "arq": "30_s",
-     "texto": "Em francês, isso significa: ouvir!",
-     "card": 1,
-     "legenda": 1,
+     "arq": "30_f1",
+     "texto": "¿Dónde está la salida?",
+     "card": 1
+    },
+    {
+     "arq": "30_t1",
+     "texto": "Onde fica a saída?",
      "trad": 1,
-     "trad_em": 4
+     "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "wave",
-   "pergunta": "E como se diz<br>“entender”?",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "*comprendre*",
-   "grande": 1,
-   "trad": "entender",
-   "falas": [
-    {
-     "arq": "30_q2",
-     "texto": "E como se diz entender?"
-    },
-    {
-     "arq": "30_f2",
-     "texto": "comprendre",
-     "card": 1,
-     "gap": 0.4
-    }
-   ],
-   "fim": 1.1
-  },
-  {
-   "bg": "amarelo",
    "pose": "fones",
-   "repita": "comprendre",
-   "flag": "fr",
+   "repita": "¿Dónde está la salida?",
+   "flag": "es",
    "falas": [
     {
-     "arq": "30_f2",
-     "texto": "comprendre",
+     "arq": "30_f1",
+     "texto": "¿Dónde está la salida?",
      "mudo_legenda": 1
     }
    ],
-   "conta": 2.4
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "mala",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Dónde está la entrada?",
+   "trad": "Onde fica a entrada?",
+   "pergunta": "E a entrada?",
+   "falas": [
+    {
+     "arq": "30_q2",
+     "texto": "E a entrada?"
+    },
+    {
+     "arq": "30_f2",
+     "texto": "¿Dónde está la entrada?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

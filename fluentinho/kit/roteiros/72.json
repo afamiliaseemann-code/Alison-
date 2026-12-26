@@ -1,78 +1,76 @@
 {
- "nome": "72_quiz-tengo-ganas-de-cafe_ES_v01",
+ "nome": "72_bom-apetite_DE_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "cafe",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em espanhol",
-   "frase": "Tengo ganas de café.",
+   "pose": "pizza",
+   "titulo": "Como desejar bom<br>apetite em alemão?",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "72_f1",
-     "texto": "Tengo ganas de café.",
-     "card": 1,
-     "gap": 0.3
+     "arq": "72_a",
+     "texto": "Como desejar bom apetite em alemão?"
     }
    ],
-   "fim": 0.5,
-   "flag": "es"
+   "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Ganhei um café",
-    "Quero um café",
-    "Acabou o café"
-   ],
-   "resposta": 1,
-   "flag": null,
-   "falas": [
-    {
-     "arq": "72_op",
-     "texto": "Letra A: Ganhei um café. Letra B: Quero um café. Ou letra C: Acabou o café?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_B",
-     "texto": "Resposta: letra B!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "roxo",
    "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Tengo ganas de café.",
-   "trad": "Estou com vontade de café.",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Guten Appetit!",
+   "trad": "Bom apetite!",
    "falas": [
     {
      "arq": "72_f1",
-     "texto": "Tengo ganas de café.",
+     "texto": "Guten Appetit!",
      "card": 1
     },
     {
      "arq": "72_t1",
-     "texto": "Estou com vontade de café.",
+     "texto": "Bom apetite!",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Guten Appetit!",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "72_f1",
+     "texto": "Guten Appetit!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Danke, gleichfalls!",
+   "trad": "Obrigado, igualmente!",
+   "pergunta": "E pra<br>responder?",
+   "falas": [
+    {
+     "arq": "72_q2",
+     "texto": "E pra responder?"
+    },
+    {
+     "arq": "72_f2",
+     "texto": "Danke, gleichfalls!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

@@ -1,0 +1,54 @@
+{
+ "nome": "137_curiosidade-tempura_JA_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pizza",
+   "titulo": "Tempurá tem a ver<br>com Portugal?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "137_a",
+     "texto": "Tempurá tem a ver com Portugal?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "*Tempura!*",
+   "trad": "legumes e peixes fritos",
+   "grande": 1,
+   "falas": [
+    {
+     "arq": "137_f1",
+     "texto": "Tempura!",
+     "card": 1
+    },
+    {
+     "arq": "137_k1",
+     "texto": "Tudo indica que sim! Os portugueses levaram a receita!",
+     "trad": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 0.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "titulo": "E o nome?",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "137_k2",
+     "texto": "Deve vir de tempero ou de têmporas, mas ninguém tem certeza!"
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "nome": "133_conversa-no-restaurante_ES_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "menu",
+   "titulo": "Conversa com o<br>garçom, em espanhol",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "133_a",
+     "texto": "Conversa com o garçom, em espanhol!"
+    }
+   ],
+   "fim": 0.35
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "¿Qué desea beber?",
+     "trad": "O que deseja beber?"
+    },
+    {
+     "lado": 1,
+     "texto": "Un zumo de naranja.",
+     "trad": "Um suco de laranja."
+    },
+    {
+     "lado": 0,
+     "texto": "¿Y para comer?",
+     "trad": "E pra comer?"
+    },
+    {
+     "lado": 1,
+     "texto": "Una tortilla, por favor.",
+     "trad": "Uma tortilha, por favor."
+    }
+   ],
+   "falas": [
+    {
+     "arq": "133_c1",
+     "texto": "¿Qué desea beber?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "133_c2",
+     "texto": "Un zumo de naranja.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "133_c3",
+     "texto": "¿Y para comer?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "133_c4",
+     "texto": "Una tortilla, por favor.",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "es",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "¿Qué desea beber?",
+     "trad": "O que deseja beber?"
+    },
+    {
+     "lado": 1,
+     "texto": "Un zumo de naranja.",
+     "trad": "Um suco de laranja."
+    }
+   ],
+   "falas": [
+    {
+     "arq": "133_c1",
+     "texto": "¿Qué desea beber?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "133_c2",
+     "texto": "Un zumo de naranja.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

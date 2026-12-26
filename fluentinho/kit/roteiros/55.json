@@ -1,76 +1,77 @@
 {
- "nome": "55_quanto-custa_IT_v01",
+ "nome": "55_quiz-buongiorno-come-stai_IT_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "Como perguntar o<br>preço em italiano?",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Buongiorno! Come stai?",
    "nome": 1,
    "falas": [
     {
-     "arq": "55_a",
-     "texto": "Como perguntar o preço em italiano?"
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "55_f1",
+     "texto": "Buongiorno! Come stai?",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5
   },
   {
-   "bg": "amarelo",
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Espanhol",
+    "Italiano",
+    "Francês"
+   ],
+   "resposta": 1,
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "55_op",
+     "texto": "Letra A: Espanhol. Letra B: Italiano. Ou letra C: Francês?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
    "pose": "wave",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Quanto costa?",
-   "trad": "Quanto custa?",
+   "frase": "Buongiorno! Come stai?",
+   "trad": "Bom dia! Como você está?",
    "falas": [
     {
      "arq": "55_f1",
-     "texto": "Quanto costa?",
+     "texto": "Buongiorno! Come stai?",
      "card": 1
     },
     {
      "arq": "55_t1",
-     "texto": "Quanto custa?",
+     "texto": "Bom dia! Como você está?",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "repita": "Quanto costa?",
-   "flag": "it",
-   "falas": [
-    {
-     "arq": "55_f1",
-     "texto": "Quanto costa?",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pensa",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Posso pagare con la carta?",
-   "trad": "Posso pagar com cartão?",
-   "pergunta": "E pra pagar<br>no cartão?",
-   "falas": [
-    {
-     "arq": "55_q2",
-     "texto": "E pra pagar no cartão?"
-    },
-    {
-     "arq": "55_f2",
-     "texto": "Posso pagare con la carta?",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

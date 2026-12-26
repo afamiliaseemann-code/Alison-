@@ -1,35 +1,35 @@
 {
- "nome": "91_um-sorvete-de-chocolate-por-favor_IT_v01",
+ "nome": "91_prazer-em-conhecer_JA_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "pizza",
-   "titulo": "Como pedir sorvete<br>em italiano?",
+   "pose": "wave",
+   "titulo": "Conheceu alguém<br>no Japão?",
    "nome": 1,
    "falas": [
     {
      "arq": "91_a",
-     "texto": "Como pedir sorvete em italiano?"
+     "texto": "Conheceu alguém no Japão?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Un gelato al cioccolato, per favore.",
-   "trad": "Um sorvete de chocolate, por favor.",
+   "pose": "coracao",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Hajimemashite!",
+   "trad": "Prazer em conhecer!",
    "falas": [
     {
      "arq": "91_f1",
-     "texto": "Un gelato al cioccolato, per favore.",
+     "texto": "Hajimemashite!",
      "card": 1
     },
     {
      "arq": "91_t1",
-     "texto": "Um sorvete de chocolate, por favor.",
+     "texto": "Prazer em conhecer!",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Un gelato al cioccolato, per favore.",
-   "flag": "it",
+   "repita": "Hajimemashite!",
+   "flag": "jp",
    "falas": [
     {
      "arq": "91_f1",
-     "texto": "Un gelato al cioccolato, per favore.",
+     "texto": "Hajimemashite!",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "È buonissimo!",
-   "trad": "Está uma delícia!",
-   "pergunta": "E pra<br>elogiar?",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Yoroshiku onegai shimasu.",
+   "trad": "Conto com você!",
+   "pergunta": "E pra<br>completar?",
    "falas": [
     {
      "arq": "91_q2",
-     "texto": "E pra elogiar?"
+     "texto": "E pra completar?"
     },
     {
      "arq": "91_f2",
-     "texto": "È buonissimo!",
+     "texto": "Yoroshiku onegai shimasu.",
      "card": 1,
      "gap": 0.6
     }

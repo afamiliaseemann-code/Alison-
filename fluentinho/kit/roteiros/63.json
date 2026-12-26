@@ -1,35 +1,35 @@
 {
- "nome": "63_um-momento-por-favor_ES_v01",
+ "nome": "63_eu-tenho-uma-reserva_EN_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "titulo": "Como pedir um<br>momento em espanhol?",
+   "pose": "mala",
+   "titulo": "Como chegar no hotel<br>falando inglês?",
    "nome": 1,
    "falas": [
     {
      "arq": "63_a",
-     "texto": "Como pedir um momento em espanhol?"
+     "texto": "Como chegar no hotel falando inglês?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Un momento, por favor.",
-   "trad": "Um momento, por favor.",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "I have a reservation.",
+   "trad": "Eu tenho uma reserva.",
    "falas": [
     {
      "arq": "63_f1",
-     "texto": "Un momento, por favor.",
+     "texto": "I have a reservation.",
      "card": 1
     },
     {
      "arq": "63_t1",
-     "texto": "Um momento, por favor.",
+     "texto": "Eu tenho uma reserva.",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "roxo",
    "pose": "fones",
-   "repita": "Un momento, por favor.",
-   "flag": "es",
+   "repita": "I have a reservation.",
+   "flag": "uk",
    "falas": [
     {
      "arq": "63_f1",
-     "texto": "Un momento, por favor.",
+     "texto": "I have a reservation.",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Ya voy!",
-   "trad": "Já vou!",
-   "pergunta": "E pra dizer<br>já vou?",
+   "pose": "mala",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "My room key, please.",
+   "trad": "A chave do quarto, por favor.",
+   "pergunta": "E pra pedir<br>a chave?",
    "falas": [
     {
      "arq": "63_q2",
-     "texto": "E pra dizer já vou?"
+     "texto": "E pra pedir a chave?"
     },
     {
      "arq": "63_f2",
-     "texto": "¡Ya voy!",
+     "texto": "My room key, please.",
      "card": 1,
      "gap": 0.6
     }

@@ -1,76 +1,78 @@
 {
- "nome": "40_uma-passagem-pra-paris-por-favor_FR_v01",
+ "nome": "40_quiz-ich-drucke-dir-die-daumen_DE_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "mala",
-   "titulo": "Como comprar<br>passagem em francês?",
+   "pose": "pensa",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em alemão",
+   "frase": "Ich drücke dir die Daumen!",
    "nome": 1,
    "falas": [
     {
-     "arq": "40_a",
-     "texto": "Como comprar passagem em francês?"
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "40_f1",
+     "texto": "Ich drücke dir die Daumen!",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5,
+   "flag": "de"
   },
   {
    "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Estou torcendo!",
+    "Me dá a mão!",
+    "Meu dedo dói!"
+   ],
+   "resposta": 0,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "40_op",
+     "texto": "Letra A: Estou torcendo. Letra B: Me dá a mão. Ou letra C: Meu dedo dói?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
    "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Un billet pour Paris, s’il vous plaît.",
-   "trad": "Uma passagem pra Paris, por favor.",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Ich drücke dir die Daumen!",
+   "trad": "Estou torcendo por você!",
    "falas": [
     {
      "arq": "40_f1",
-     "texto": "Un billet pour Paris, s'il vous plaît.",
+     "texto": "Ich drücke dir die Daumen!",
      "card": 1
     },
     {
      "arq": "40_t1",
-     "texto": "Uma passagem pra Paris, por favor.",
+     "texto": "Estou torcendo por você!",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "repita": "Un billet pour Paris, s’il vous plaît.",
-   "flag": "fr",
-   "falas": [
-    {
-     "arq": "40_f1",
-     "texto": "Un billet pour Paris, s'il vous plaît.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "mala",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Un aller-retour, s’il vous plaît.",
-   "trad": "Ida e volta, por favor.",
-   "pergunta": "E ida e<br>volta?",
-   "falas": [
-    {
-     "arq": "40_q2",
-     "texto": "E ida e volta?"
-    },
-    {
-     "arq": "40_f2",
-     "texto": "Un aller-retour, s'il vous plaît.",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

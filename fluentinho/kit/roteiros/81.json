@@ -1,76 +1,111 @@
 {
- "nome": "81_eu-nao-entendo_DE_v01",
+ "nome": "81_conversa-no-hotel_EN_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "fones",
-   "titulo": "E se você não<br>entender o alemão?",
+   "pose": "mala",
+   "titulo": "Chegando no<br>hotel, em inglês",
    "nome": 1,
    "falas": [
     {
      "arq": "81_a",
-     "texto": "E se você não entender o alemão?"
+     "texto": "Chegando no hotel, em inglês!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "menta",
-   "pose": "wave",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Ich verstehe nicht.",
-   "trad": "Eu não entendo.",
-   "falas": [
+   "pose": "mala",
+   "chat": [
     {
-     "arq": "81_f1",
-     "texto": "Ich verstehe nicht.",
-     "card": 1
+     "lado": 0,
+     "texto": "Good evening! Checking in?",
+     "trad": "Boa noite! Vai fazer o check-in?"
     },
     {
-     "arq": "81_t1",
-     "texto": "Eu não entendo.",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Yes, I have a booking.",
+     "trad": "Sim, tenho uma reserva."
+    },
+    {
+     "lado": 0,
+     "texto": "Your name, please?",
+     "trad": "Seu nome, por favor?"
+    },
+    {
+     "lado": 1,
+     "texto": "Lingo, with an L.",
+     "trad": "Lingo, com L."
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "81_c1",
+     "texto": "Good evening! Checking in?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "81_c2",
+     "texto": "Yes, I have a booking.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "81_c3",
+     "texto": "Your name, please?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "81_c4",
+     "texto": "Lingo, with an L.",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "roxo",
-   "pose": "wave",
-   "repita": "Ich verstehe nicht.",
-   "flag": "de",
-   "falas": [
-    {
-     "arq": "81_f1",
-     "texto": "Ich verstehe nicht.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
    "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Langsamer, bitte.",
-   "trad": "Mais devagar, por favor.",
-   "pergunta": "E mais<br>devagar?",
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "uk",
+   "chat": [
     {
-     "arq": "81_q2",
-     "texto": "E mais devagar?"
+     "lado": 0,
+     "texto": "Good evening! Checking in?",
+     "trad": "Boa noite! Vai fazer o check-in?"
     },
     {
-     "arq": "81_f2",
-     "texto": "Langsamer, bitte.",
-     "card": 1,
-     "gap": 0.6
+     "lado": 1,
+     "texto": "Yes, I have a booking.",
+     "trad": "Sim, tenho uma reserva."
     }
    ],
-   "fim": 1.4
+   "falas": [
+    {
+     "arq": "81_c1",
+     "texto": "Good evening! Checking in?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "81_c2",
+     "texto": "Yes, I have a booking.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

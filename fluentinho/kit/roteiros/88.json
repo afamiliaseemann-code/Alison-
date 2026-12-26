@@ -1,76 +1,111 @@
 {
- "nome": "88_uma-garrafa-de-agua-por-favor_ES_v01",
+ "nome": "88_conversa-se-conhecendo_IT_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "cafe",
-   "titulo": "Como pedir água<br>em espanhol?",
+   "pose": "wave",
+   "titulo": "Conversa pra fazer<br>amigos na Itália",
    "nome": 1,
    "falas": [
     {
      "arq": "88_a",
-     "texto": "Como pedir água em espanhol?"
+     "texto": "Conversa pra fazer amigos na Itália!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Una botella de agua, por favor.",
-   "trad": "Uma garrafa de água, por favor.",
-   "falas": [
+   "chat": [
     {
-     "arq": "88_f1",
-     "texto": "Una botella de agua, por favor.",
-     "card": 1
+     "lado": 0,
+     "texto": "Di dove sei?",
+     "trad": "De onde você é?"
     },
     {
-     "arq": "88_t1",
-     "texto": "Uma garrafa de água, por favor.",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Sono brasiliano!",
+     "trad": "Sou brasileiro!"
+    },
+    {
+     "lado": 0,
+     "texto": "Parli bene l’italiano!",
+     "trad": "Você fala bem italiano!"
+    },
+    {
+     "lado": 1,
+     "texto": "Grazie, sto imparando!",
+     "trad": "Obrigado, estou aprendendo!"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "88_c1",
+     "texto": "Di dove sei?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "88_c2",
+     "texto": "Sono brasiliano!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "88_c3",
+     "texto": "Parli bene l'italiano!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "88_c4",
+     "texto": "Grazie, sto imparando!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Una botella de agua, por favor.",
-   "flag": "es",
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "it",
+   "chat": [
     {
-     "arq": "88_f1",
-     "texto": "Una botella de agua, por favor.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "cafe",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Sin gas, por favor.",
-   "trad": "Sem gás, por favor.",
-   "pergunta": "E sem gás?",
-   "falas": [
-    {
-     "arq": "88_q2",
-     "texto": "E sem gás?"
+     "lado": 0,
+     "texto": "Di dove sei?",
+     "trad": "De onde você é?"
     },
     {
-     "arq": "88_f2",
-     "texto": "Sin gas, por favor.",
-     "card": 1,
-     "gap": 0.6
+     "lado": 1,
+     "texto": "Sono brasiliano!",
+     "trad": "Sou brasileiro!"
     }
    ],
-   "fim": 1.4
+   "falas": [
+    {
+     "arq": "88_c1",
+     "texto": "Di dove sei?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "88_c2",
+     "texto": "Sono brasiliano!",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

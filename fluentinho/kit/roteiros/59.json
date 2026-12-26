@@ -1,85 +1,116 @@
 {
- "nome": "59_falso-amigo-apellido_ES_v01",
+ "nome": "59_desculpa-5-idiomas_MULTI_v01",
  "cenas": [
   {
-   "bg": "menta",
-   "pose": "pensa",
-   "pergunta": "Parece “apelido”,<br>mas não é!",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "apellido",
-   "grande": 1,
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "“Desculpa”<br>em 5 idiomas",
    "nome": 1,
    "falas": [
     {
      "arq": "59_a",
-     "texto": "Parece apelido, mas não é!"
-    },
-    {
-     "arq": "59_f1",
-     "texto": "apellido",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Como se diz desculpa em cinco idiomas?"
     }
    ],
    "fim": 0.4
   },
   {
-   "bg": "roxo",
-   "pose": "susto",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*apellido*",
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Sorry!",
    "grande": 1,
-   "trad": "sobrenome",
+   "n": 1,
    "falas": [
     {
-     "arq": "59_s",
-     "texto": "Em espanhol, isso significa: sobrenome!",
-     "card": 1,
-     "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "arq": "59_en",
+     "texto": "Sorry!",
+     "card": 1
     }
    ],
-   "fim": 0.9
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Perdón!",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "59_es",
+     "texto": "¡Perdón!",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Pardon !",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "59_fr",
+     "texto": "Pardon !",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "pergunta": "E como se diz<br>“apelido”?",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*apodo*",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Scusa!",
    "grande": 1,
-   "trad": "apelido",
+   "n": 4,
    "falas": [
     {
-     "arq": "59_q2",
-     "texto": "E como se diz apelido?"
-    },
-    {
-     "arq": "59_f2",
-     "texto": "apodo",
-     "card": 1,
-     "gap": 0.4
+     "arq": "59_it",
+     "texto": "Scusa!",
+     "card": 1
     }
    ],
-   "fim": 1.1
+   "fim": 1.15
   },
   {
-   "bg": "roxo",
+   "bg": "menta",
    "pose": "fones",
-   "repita": "apodo",
-   "flag": "es",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Entschuldigung!",
+   "grande": 1,
+   "n": 5,
    "falas": [
     {
-     "arq": "59_f2",
-     "texto": "apodo",
-     "mudo_legenda": 1
+     "arq": "59_de",
+     "texto": "Entschuldigung!",
+     "card": 1
     }
    ],
-   "conta": 2.4
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
+    }
+   ],
+   "fim": 0.9
   }
  ]
 }

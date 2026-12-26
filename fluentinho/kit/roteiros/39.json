@@ -1,116 +1,54 @@
 {
- "nome": "39_por-favor-5-idiomas_MULTI_v01",
+ "nome": "39_curiosidade-ok_EN_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Por favor”<br>em 5 idiomas",
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "De onde<br>veio o OK?",
    "nome": 1,
    "falas": [
     {
      "arq": "39_a",
-     "texto": "Como se diz por favor em cinco idiomas?"
+     "texto": "De onde veio o OK?"
     }
    ],
    "fim": 0.4
   },
   {
-   "bg": "amarelo",
+   "bg": "menta",
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Please",
+   "frase": "*OK!*",
+   "trad": "Tudo certo!",
    "grande": 1,
-   "n": 1,
    "falas": [
     {
-     "arq": "39_en",
-     "texto": "Please",
+     "arq": "39_f1",
+     "texto": "OK!",
      "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Por favor",
-   "grande": 1,
-   "n": 2,
-   "falas": [
+    },
     {
-     "arq": "39_es",
-     "texto": "Por favor",
-     "card": 1
+     "arq": "39_k1",
+     "texto": "A origem mais aceita é uma piada de jornal, em 1839!",
+     "trad": 1,
+     "gap": 0.4
     }
    ],
-   "fim": 1.15
+   "fim": 0.6
   },
   {
    "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "S’il vous plaît",
-   "grande": 1,
-   "n": 3,
+   "pose": "susto",
+   "titulo": "Que piada?",
+   "selo": "Você sabia?",
    "falas": [
     {
-     "arq": "39_fr",
-     "texto": "S'il vous plaît",
-     "card": 1
+     "arq": "39_k2",
+     "texto": "Era a sigla de tudo certo, escrito errado de propósito!"
     }
    ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Per favore",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "39_it",
-     "texto": "Per favore",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Bitte",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "39_de",
-     "texto": "Bitte",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
-    }
-   ],
-   "fim": 0.9
+   "fim": 1.0
   }
  ]
 }

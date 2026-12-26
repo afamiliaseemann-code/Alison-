@@ -1,85 +1,76 @@
 {
- "nome": "42_falso-amigo-exquisito_ES_v01",
+ "nome": "42_muito-obrigado_JA_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "pergunta": "Parece “esquisito”,<br>mas não é!",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "exquisito",
-   "grande": 1,
+   "pose": "wave",
+   "titulo": "Como agradecer<br>em japonês?",
    "nome": 1,
    "falas": [
     {
      "arq": "42_a",
-     "texto": "Parece esquisito, mas não é!"
-    },
-    {
-     "arq": "42_f1",
-     "texto": "exquisito",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Como agradecer em japonês?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "susto",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*exquisito*",
-   "grande": 1,
-   "trad": "delicioso",
+   "pose": "coracao",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Arigatō gozaimasu!",
+   "trad": "Muito obrigado!",
    "falas": [
     {
-     "arq": "42_s",
-     "texto": "Em espanhol, isso significa: delicioso!",
-     "card": 1,
-     "legenda": 1,
+     "arq": "42_f1",
+     "texto": "Arigatō gozaimasu!",
+     "card": 1
+    },
+    {
+     "arq": "42_t1",
+     "texto": "Muito obrigado!",
      "trad": 1,
-     "trad_em": 4
+     "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "wave",
-   "pergunta": "E como se diz<br>“esquisito”?",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*raro*",
-   "grande": 1,
-   "trad": "esquisito",
-   "falas": [
-    {
-     "arq": "42_q2",
-     "texto": "E como se diz esquisito?"
-    },
-    {
-     "arq": "42_f2",
-     "texto": "raro",
-     "card": 1,
-     "gap": 0.4
-    }
-   ],
-   "fim": 1.1
-  },
-  {
-   "bg": "amarelo",
    "pose": "fones",
-   "repita": "raro",
-   "flag": "es",
+   "repita": "Arigatō gozaimasu!",
+   "flag": "jp",
    "falas": [
     {
-     "arq": "42_f2",
-     "texto": "raro",
+     "arq": "42_f1",
+     "texto": "Arigatō gozaimasu!",
      "mudo_legenda": 1
     }
    ],
-   "conta": 2.4
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Arigatō!",
+   "trad": "Valeu!",
+   "pergunta": "E com os<br>amigos?",
+   "falas": [
+    {
+     "arq": "42_q2",
+     "texto": "E com os amigos?"
+    },
+    {
+     "arq": "42_f2",
+     "texto": "Arigatō!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

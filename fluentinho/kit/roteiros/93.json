@@ -1,116 +1,85 @@
 {
- "nome": "93_cafe-5-idiomas_MULTI_v01",
+ "nome": "93_falso-amigo-rato_ES_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "cafe",
-   "titulo": "“Café” em<br>5 idiomas",
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "Parece “rato”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "rato",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "93_a",
-     "texto": "Como se diz café em cinco idiomas?"
+     "texto": "Parece rato, mas não é!"
+    },
+    {
+     "arq": "93_f1",
+     "texto": "rato",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
   },
   {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Coffee",
-   "grande": 1,
-   "n": 1,
-   "falas": [
-    {
-     "arq": "93_en",
-     "texto": "Coffee",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
    "bg": "menta",
-   "pose": "coracao",
+   "pose": "susto",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "Café",
+   "frase": "*rato*",
    "grande": 1,
-   "n": 2,
+   "trad": "um tempinho",
    "falas": [
     {
-     "arq": "93_es",
-     "texto": "Café",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Café",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "93_fr",
-     "texto": "Café",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Caffè",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "93_it",
-     "texto": "Caffè",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Kaffee",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "93_de",
-     "texto": "Kaffee",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "93_s",
+     "texto": "Em espanhol, isso significa: um tempinho!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
     }
    ],
    "fim": 0.9
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E como se<br>diz “rato”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*ratón*",
+   "grande": 1,
+   "trad": "rato",
+   "falas": [
+    {
+     "arq": "93_q2",
+     "texto": "E como se diz rato?"
+    },
+    {
+     "arq": "93_f2",
+     "texto": "ratón",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "ratón",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "93_f2",
+     "texto": "ratón",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

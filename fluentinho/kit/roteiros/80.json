@@ -1,113 +1,74 @@
 {
- "nome": "80_boa-sorte-5-idiomas_MULTI_v01",
+ "nome": "80_quiz-ich-habe-hunger_DE_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Boa sorte”<br>em 5 idiomas",
+   "bg": "menta",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Ich habe Hunger!",
    "nome": 1,
    "falas": [
     {
-     "arq": "80_a",
-     "texto": "Como se diz boa sorte em cinco idiomas?"
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "80_f1",
+     "texto": "Ich habe Hunger!",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Holandês",
+    "Sueco",
+    "Alemão"
+   ],
+   "resposta": 2,
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "80_op",
+     "texto": "Letra A: Holandês. Letra B: Sueco. Ou letra C: Alemão?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
   },
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Good luck!",
-   "grande": 1,
-   "n": 1,
-   "falas": [
-    {
-     "arq": "80_en",
-     "texto": "Good luck!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Buena suerte!",
-   "grande": 1,
-   "n": 2,
-   "falas": [
-    {
-     "arq": "80_es",
-     "texto": "¡Buena suerte!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Bonne chance !",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "80_fr",
-     "texto": "Bonne chance !",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Buona fortuna!",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "80_it",
-     "texto": "Buona fortuna!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Viel Glück!",
-   "grande": 1,
-   "n": 5,
+   "frase": "Ich habe Hunger!",
+   "trad": "Estou com fome!",
    "falas": [
     {
-     "arq": "80_de",
-     "texto": "Viel Glück!",
+     "arq": "80_f1",
+     "texto": "Ich habe Hunger!",
      "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
+    },
     {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "80_t1",
+     "texto": "Estou com fome!",
+     "trad": 1,
+     "gap": 0.35
     }
    ],
    "fim": 0.9

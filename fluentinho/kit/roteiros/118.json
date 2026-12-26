@@ -1,0 +1,111 @@
+{
+ "nome": "118_conversa-cinema_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "Um convite<br>em francês",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "118_a",
+     "texto": "Um convite em francês!"
+    }
+   ],
+   "fim": 0.35
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "On va au cinéma ?",
+     "trad": "Vamos ao cinema?"
+    },
+    {
+     "lado": 1,
+     "texto": "Oui ! À quelle heure ?",
+     "trad": "Sim! A que horas?"
+    },
+    {
+     "lado": 0,
+     "texto": "À huit heures.",
+     "trad": "Às oito horas."
+    },
+    {
+     "lado": 1,
+     "texto": "D’accord, à ce soir !",
+     "trad": "Combinado, até a noite!"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "118_c1",
+     "texto": "On va au cinéma ?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "118_c2",
+     "texto": "Oui ! À quelle heure ?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "118_c3",
+     "texto": "À huit heures.",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "118_c4",
+     "texto": "D'accord, à ce soir !",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "fr",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "On va au cinéma ?",
+     "trad": "Vamos ao cinema?"
+    },
+    {
+     "lado": 1,
+     "texto": "Oui ! À quelle heure ?",
+     "trad": "Sim! A que horas?"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "118_c1",
+     "texto": "On va au cinéma ?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "118_c2",
+     "texto": "Oui ! À quelle heure ?",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

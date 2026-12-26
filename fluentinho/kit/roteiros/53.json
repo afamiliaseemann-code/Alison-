@@ -1,116 +1,85 @@
 {
- "nome": "53_feliz-aniversario-5-idiomas_MULTI_v01",
+ "nome": "53_falso-amigo-exquisito_ES_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Feliz aniversário”<br>em 5 idiomas",
+   "bg": "menta",
+   "pose": "pensa",
+   "pergunta": "Parece “esquisito”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "exquisito",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "53_a",
-     "texto": "Como se diz feliz aniversário em cinco idiomas?"
+     "texto": "Parece esquisito, mas não é!"
+    },
+    {
+     "arq": "53_f1",
+     "texto": "exquisito",
+     "card": 1,
+     "gap": 0.2
     }
    ],
    "fim": 0.4
   },
   {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Happy birthday!",
-   "grande": 1,
-   "n": 1,
-   "falas": [
-    {
-     "arq": "53_en",
-     "texto": "Happy birthday!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "coracao",
+   "bg": "roxo",
+   "pose": "susto",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "¡Feliz cumpleaños!",
+   "frase": "*exquisito*",
    "grande": 1,
-   "n": 2,
+   "trad": "delicioso",
    "falas": [
     {
-     "arq": "53_es",
-     "texto": "¡Feliz cumpleaños!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Joyeux anniversaire !",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "53_fr",
-     "texto": "Joyeux anniversaire !",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Buon compleanno!",
-   "grande": 1,
-   "n": 4,
-   "falas": [
-    {
-     "arq": "53_it",
-     "texto": "Buon compleanno!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Alles Gute!",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "53_de",
-     "texto": "Alles Gute!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "53_s",
+     "texto": "Em espanhol, isso significa: delicioso!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
     }
    ],
    "fim": 0.9
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“esquisito”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*raro*",
+   "grande": 1,
+   "trad": "esquisito",
+   "falas": [
+    {
+     "arq": "53_q2",
+     "texto": "E como se diz esquisito?"
+    },
+    {
+     "arq": "53_f2",
+     "texto": "raro",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "raro",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "53_f2",
+     "texto": "raro",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

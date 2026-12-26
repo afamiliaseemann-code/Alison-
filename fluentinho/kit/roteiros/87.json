@@ -1,78 +1,76 @@
 {
- "nome": "87_quiz-das-ist-mir-wurst_DE_v01",
+ "nome": "87_sinto-sua-falta_IT_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "susto",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em alemão",
-   "frase": "Das ist mir Wurst!",
+   "pose": "coracao",
+   "titulo": "Saudade em italiano?<br>Tem jeito!",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "87_f1",
-     "texto": "Das ist mir Wurst!",
-     "card": 1,
-     "gap": 0.3
+     "arq": "87_a",
+     "texto": "Saudade em italiano? Tem jeito!"
     }
    ],
-   "fim": 0.5,
-   "flag": "de"
+   "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Quero salsicha!",
-    "Estou com fome!",
-    "Tanto faz!"
-   ],
-   "resposta": 2,
-   "flag": null,
-   "falas": [
-    {
-     "arq": "87_op",
-     "texto": "Letra A: Quero salsicha. Letra B: Estou com fome. Ou letra C: Tanto faz?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_C",
-     "texto": "Resposta: letra C!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "roxo",
    "pose": "wave",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Das ist mir Wurst!",
-   "trad": "Pra mim, tanto faz!",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Mi manchi.",
+   "trad": "Sinto sua falta.",
    "falas": [
     {
      "arq": "87_f1",
-     "texto": "Das ist mir Wurst!",
+     "texto": "Mi manchi.",
      "card": 1
     },
     {
      "arq": "87_t1",
-     "texto": "Pra mim, tanto faz!",
+     "texto": "Sinto sua falta.",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Mi manchi.",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "87_f1",
+     "texto": "Mi manchi.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Un abbraccio!",
+   "trad": "Um abraço!",
+   "pergunta": "E pra mandar<br>um abraço?",
+   "falas": [
+    {
+     "arq": "87_q2",
+     "texto": "E pra mandar um abraço?"
+    },
+    {
+     "arq": "87_f2",
+     "texto": "Un abbraccio!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

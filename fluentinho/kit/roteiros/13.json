@@ -1,76 +1,112 @@
 {
- "nome": "13_a-conta-por-favor_ES_v01",
+ "nome": "13_conversa-cafe_EN_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "menu",
-   "titulo": "Como pedir a conta<br>em espanhol?",
+   "pose": "cafe",
+   "titulo": "Pedindo um<br>café em inglês",
    "nome": 1,
    "falas": [
     {
      "arq": "13_a",
-     "texto": "Como pedir a conta em espanhol?"
+     "texto": "Pedindo um café em inglês!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "La cuenta, por favor.",
-   "trad": "A conta, por favor.",
-   "falas": [
+   "pose": "cafe",
+   "chat": [
     {
-     "arq": "13_f1",
-     "texto": "La cuenta, por favor.",
-     "card": 1
+     "lado": 0,
+     "texto": "Hi! What can I get you?",
+     "trad": "Oi! O que vai querer?"
     },
     {
-     "arq": "13_t1",
-     "texto": "A conta, por favor.",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "A latte, please.",
+     "trad": "Um café com leite, por favor."
+    },
+    {
+     "lado": 0,
+     "texto": "Anything else?",
+     "trad": "Mais alguma coisa?"
+    },
+    {
+     "lado": 1,
+     "texto": "No, that’s all. Thanks!",
+     "trad": "Não, é só isso. Obrigado!"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "13_c1",
+     "texto": "Hi! What can I get you?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "13_c2",
+     "texto": "A latte, please.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "13_c3",
+     "texto": "Anything else?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "13_c4",
+     "texto": "No, that's all. Thanks!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "La cuenta, por favor.",
-   "flag": "es",
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "uk",
+   "chat": [
     {
-     "arq": "13_f1",
-     "texto": "La cuenta, por favor.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "menu",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Creo que hay un error.",
-   "trad": "Acho que tem um erro.",
-   "pergunta": "E se estiver<br>errada?",
-   "falas": [
-    {
-     "arq": "13_q2",
-     "texto": "E se estiver errada?"
+     "lado": 0,
+     "texto": "Hi! What can I get you?",
+     "trad": "Oi! O que vai querer?"
     },
     {
-     "arq": "13_f2",
-     "texto": "Creo que hay un error.",
-     "card": 1,
-     "gap": 0.6
+     "lado": 1,
+     "texto": "A latte, please.",
+     "trad": "Um café com leite, por favor."
     }
    ],
-   "fim": 1.4
+   "falas": [
+    {
+     "arq": "13_c1",
+     "texto": "Hi! What can I get you?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "13_c2",
+     "texto": "A latte, please.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
- ]
+ ],
+ "voz": "propria"
 }

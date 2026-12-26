@@ -1,76 +1,54 @@
 {
- "nome": "69_ate-logo_DE_v01",
+ "nome": "69_curiosidade-tsundoku_JA_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "titulo": "Como se despedir<br>em alemão?",
+   "pose": "pensa",
+   "titulo": "Você compra<br>livro e não lê?",
    "nome": 1,
    "falas": [
     {
      "arq": "69_a",
-     "texto": "Como se despedir em alemão?"
+     "texto": "Você compra livro e não lê?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "coracao",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Bis bald!",
-   "trad": "Até logo!",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "*Tsundoku*",
+   "trad": "comprar livros e não ler",
+   "grande": 1,
    "falas": [
     {
      "arq": "69_f1",
-     "texto": "Bis bald!",
+     "texto": "Tsundoku",
      "card": 1
     },
     {
-     "arq": "69_t1",
-     "texto": "Até logo!",
+     "arq": "69_k1",
+     "texto": "Em japonês, esse costume tem nome!",
      "trad": 1,
-     "gap": 0.35
+     "gap": 0.4
     }
    ],
-   "fim": 0.4
+   "fim": 0.6
   },
   {
    "bg": "roxo",
-   "pose": "fones",
-   "repita": "Bis bald!",
-   "flag": "de",
+   "pose": "pensa",
+   "titulo": "Marca o<br>culpado!",
+   "selo": "Você sabia?",
    "falas": [
     {
-     "arq": "69_f1",
-     "texto": "Bis bald!",
-     "mudo_legenda": 1
+     "arq": "69_k2",
+     "texto": "É deixar os livros empilhados em casa, sem ler!"
     }
    ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Bis morgen!",
-   "trad": "Até amanhã!",
-   "pergunta": "E só até<br>amanhã?",
-   "falas": [
-    {
-     "arq": "69_q2",
-     "texto": "E só até amanhã?"
-    },
-    {
-     "arq": "69_f2",
-     "texto": "Bis morgen!",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 1.0
   }
  ]
 }

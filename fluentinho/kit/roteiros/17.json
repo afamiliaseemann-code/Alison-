@@ -1,78 +1,55 @@
 {
- "nome": "17_quiz-que-padre_ES_v01",
+ "nome": "17_curiosidade-arigato_JA_v01",
  "cenas": [
   {
    "bg": "menta",
    "pose": "susto",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em espanhol",
-   "frase": "¡Qué padre!",
+   "titulo": "Arigatô veio<br>do português?",
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
-    },
-    {
-     "arq": "17_f1",
-     "texto": "¡Qué padre!",
-     "card": 1,
-     "gap": 0.3
+     "arq": "17_a",
+     "texto": "Arigatô veio do português?"
     }
    ],
-   "fim": 0.5,
-   "flag": "es"
+   "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Que pai!",
-    "Que padre!",
-    "Que legal!"
-   ],
-   "resposta": 2,
-   "flag": null,
-   "falas": [
-    {
-     "arq": "17_op",
-     "texto": "Letra A: Que pai. Letra B: Que padre. Ou letra C: Que legal?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_C",
-     "texto": "Resposta: letra C!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "amarelo",
    "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Qué padre!",
-   "trad": "Que legal! (no México)",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "*Arigatō!*",
+   "trad": "Obrigado!",
+   "grande": 1,
    "falas": [
     {
      "arq": "17_f1",
-     "texto": "¡Qué padre!",
+     "texto": "Arigatō!",
      "card": 1
     },
     {
-     "arq": "17_t1",
-     "texto": "Que legal!",
+     "arq": "17_k1",
+     "texto": "É mito! A palavra já existia antes dos portugueses chegarem!",
      "trad": 1,
-     "gap": 0.35
+     "gap": 0.4
     }
    ],
-   "fim": 0.9
+   "fim": 0.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "Mas tem uma<br>que veio!",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "17_k2",
+     "texto": "Em japonês, pão é pan, e essa veio do português mesmo!"
+    }
+   ],
+   "fim": 1.0
   }
- ]
+ ],
+ "voz": "propria"
 }

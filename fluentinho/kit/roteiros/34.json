@@ -1,35 +1,35 @@
 {
- "nome": "34_muito-obrigado_JA_v01",
+ "nome": "34_voce-pode-repetir_FR_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "wave",
-   "titulo": "Como agradecer<br>em japonês?",
+   "pose": "fones",
+   "titulo": "E se você não<br>entender o francês?",
    "nome": 1,
    "falas": [
     {
      "arq": "34_a",
-     "texto": "Como agradecer em japonês?"
+     "texto": "E se você não entender o francês?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "coracao",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Arigatō gozaimasu!",
-   "trad": "Muito obrigado!",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Vous pouvez répéter ?",
+   "trad": "Você pode repetir?",
    "falas": [
     {
      "arq": "34_f1",
-     "texto": "Arigatō gozaimasu!",
+     "texto": "Vous pouvez répéter ?",
      "card": 1
     },
     {
      "arq": "34_t1",
-     "texto": "Muito obrigado!",
+     "texto": "Você pode repetir?",
      "trad": 1,
      "gap": 0.35
     }
@@ -38,13 +38,13 @@
   },
   {
    "bg": "menta",
-   "pose": "fones",
-   "repita": "Arigatō gozaimasu!",
-   "flag": "jp",
+   "pose": "wave",
+   "repita": "Vous pouvez répéter ?",
+   "flag": "fr",
    "falas": [
     {
      "arq": "34_f1",
-     "texto": "Arigatō gozaimasu!",
+     "texto": "Vous pouvez répéter ?",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Arigatō!",
-   "trad": "Valeu!",
-   "pergunta": "E com os<br>amigos?",
+   "pose": "fones",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Plus lentement, s’il vous plaît.",
+   "trad": "Mais devagar, por favor.",
+   "pergunta": "E mais<br>devagar?",
    "falas": [
     {
      "arq": "34_q2",
-     "texto": "E com os amigos?"
+     "texto": "E mais devagar?"
     },
     {
      "arq": "34_f2",
-     "texto": "Arigatō!",
+     "texto": "Plus lentement, s'il vous plaît.",
      "card": 1,
      "gap": 0.6
     }

@@ -1,0 +1,111 @@
+{
+ "nome": "141_conversa-na-loja_EN_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O vendedor falou<br>com você em inglês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "141_a",
+     "texto": "O vendedor falou com você em inglês?"
+    }
+   ],
+   "fim": 0.35
+  },
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Can I help you?",
+     "trad": "Posso ajudar?"
+    },
+    {
+     "lado": 1,
+     "texto": "I’m just looking, thanks.",
+     "trad": "Só estou olhando, obrigado."
+    },
+    {
+     "lado": 0,
+     "texto": "Take your time!",
+     "trad": "Fique à vontade!"
+    },
+    {
+     "lado": 1,
+     "texto": "How much is this one?",
+     "trad": "Quanto custa este?"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "141_c1",
+     "texto": "Can I help you?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "141_c2",
+     "texto": "I'm just looking, thanks.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "141_c3",
+     "texto": "Take your time!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "141_c4",
+     "texto": "How much is this one?",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "uk",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Can I help you?",
+     "trad": "Posso ajudar?"
+    },
+    {
+     "lado": 1,
+     "texto": "I’m just looking, thanks.",
+     "trad": "Só estou olhando, obrigado."
+    }
+   ],
+   "falas": [
+    {
+     "arq": "141_c1",
+     "texto": "Can I help you?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "141_c2",
+     "texto": "I'm just looking, thanks.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

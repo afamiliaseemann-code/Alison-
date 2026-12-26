@@ -1,35 +1,35 @@
 {
- "nome": "50_a-gente-se-ve-as-oito_ES_v01",
+ "nome": "50_uma-passagem-pra-paris-por-favor_FR_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "wave",
-   "titulo": "Como combinar<br>um horário?",
+   "pose": "mala",
+   "titulo": "Como comprar<br>passagem em francês?",
    "nome": 1,
    "falas": [
     {
      "arq": "50_a",
-     "texto": "Como combinar um horário?"
+     "texto": "Como comprar passagem em francês?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Nos vemos a las ocho?",
-   "trad": "A gente se vê às oito?",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un billet pour Paris, s’il vous plaît.",
+   "trad": "Uma passagem pra Paris, por favor.",
    "falas": [
     {
      "arq": "50_f1",
-     "texto": "¿Nos vemos a las ocho?",
+     "texto": "Un billet pour Paris, s'il vous plaît.",
      "card": 1
     },
     {
      "arq": "50_t1",
-     "texto": "A gente se vê às oito?",
+     "texto": "Uma passagem pra Paris, por favor.",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "¿Nos vemos a las ocho?",
-   "flag": "es",
+   "repita": "Un billet pour Paris, s’il vous plaît.",
+   "flag": "fr",
    "falas": [
     {
      "arq": "50_f1",
-     "texto": "¿Nos vemos a las ocho?",
+     "texto": "Un billet pour Paris, s'il vous plaît.",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "roxo",
-   "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡De acuerdo!",
-   "trad": "Combinado!",
-   "pergunta": "E pra dizer<br>combinado?",
+   "pose": "mala",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un aller-retour, s’il vous plaît.",
+   "trad": "Ida e volta, por favor.",
+   "pergunta": "E ida e<br>volta?",
    "falas": [
     {
      "arq": "50_q2",
-     "texto": "E pra dizer combinado?"
+     "texto": "E ida e volta?"
     },
     {
      "arq": "50_f2",
-     "texto": "¡De acuerdo!",
+     "texto": "Un aller-retour, s'il vous plaît.",
      "card": 1,
      "gap": 0.6
     }

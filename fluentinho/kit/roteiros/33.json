@@ -1,113 +1,75 @@
 {
- "nome": "33_boa-noite-5-idiomas_MULTI_v01",
+ "nome": "33_quiz-in-bocca-al-lupo_IT_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Boa noite”<br>em 5 idiomas",
+   "bg": "amarelo",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em italiano",
+   "frase": "In bocca al lupo!",
    "nome": 1,
    "falas": [
     {
-     "arq": "33_a",
-     "texto": "Como se diz boa noite em cinco idiomas?"
-    }
-   ],
-   "fim": 0.4
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Good night!",
-   "grande": 1,
-   "n": 1,
-   "falas": [
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
     {
-     "arq": "33_en",
-     "texto": "Good night!",
-     "card": 1
+     "arq": "33_f1",
+     "texto": "In bocca al lupo!",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 1.15
+   "fim": 0.5,
+   "flag": "it"
   },
   {
    "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Buenas noches!",
-   "grande": 1,
-   "n": 2,
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Olha o lobo!",
+    "Fecha a boca!",
+    "Boa sorte!"
+   ],
+   "resposta": 2,
+   "flag": null,
    "falas": [
     {
-     "arq": "33_es",
-     "texto": "¡Buenas noches!",
-     "card": 1
+     "arq": "33_op",
+     "texto": "Letra A: Olha o lobo. Letra B: Fecha a boca. Ou letra C: Boa sorte?",
+     "opcoes": 1,
+     "mudo_legenda": 1
     }
    ],
-   "fim": 1.15
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
   },
   {
    "bg": "roxo",
-   "pose": "boina",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Bonne nuit !",
-   "grande": 1,
-   "n": 3,
-   "falas": [
-    {
-     "arq": "33_fr",
-     "texto": "Bonne nuit !",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
+   "pose": "wave",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Buonanotte!",
-   "grande": 1,
-   "n": 4,
+   "frase": "In bocca al lupo!",
+   "trad": "Boa sorte!",
    "falas": [
     {
-     "arq": "33_it",
-     "texto": "Buonanotte!",
+     "arq": "33_f1",
+     "texto": "In bocca al lupo!",
      "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Gute Nacht!",
-   "grande": 1,
-   "n": 5,
-   "falas": [
+    },
     {
-     "arq": "33_de",
-     "texto": "Gute Nacht!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "33_t1",
+     "texto": "Boa sorte!",
+     "trad": 1,
+     "gap": 0.35
     }
    ],
    "fim": 0.9

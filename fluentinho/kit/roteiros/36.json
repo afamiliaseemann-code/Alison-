@@ -1,85 +1,111 @@
 {
- "nome": "36_falso-amigo-rat_DE_v01",
+ "nome": "36_conversa-na-sorveteria_IT_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "pergunta": "Parece “rato”,<br>mas não é!",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Rat",
-   "grande": 1,
+   "pose": "wave",
+   "titulo": "Pedindo um<br>sorvete na Itália",
    "nome": 1,
    "falas": [
     {
      "arq": "36_a",
-     "texto": "Parece rato, mas não é!"
-    },
-    {
-     "arq": "36_f1",
-     "texto": "Rat",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Pedindo um sorvete na Itália!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "menta",
-   "pose": "susto",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "*Rat*",
-   "grande": 1,
-   "trad": "conselho",
-   "falas": [
+   "pose": "wave",
+   "chat": [
     {
-     "arq": "36_s",
-     "texto": "Em alemão, isso significa: conselho!",
-     "card": 1,
-     "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "lado": 0,
+     "texto": "Ciao! Cosa prendi?",
+     "trad": "Oi! O que vai querer?"
+    },
+    {
+     "lado": 1,
+     "texto": "Un cono, per favore.",
+     "trad": "Uma casquinha, por favor."
+    },
+    {
+     "lado": 0,
+     "texto": "Che gusti vuoi?",
+     "trad": "Quais sabores você quer?"
+    },
+    {
+     "lado": 1,
+     "texto": "Limone e fragola!",
+     "trad": "Limão e morango!"
     }
    ],
-   "fim": 0.9
+   "falas": [
+    {
+     "arq": "36_c1",
+     "texto": "Ciao! Cosa prendi?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "36_c2",
+     "texto": "Un cono, per favore.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "36_c3",
+     "texto": "Che gusti vuoi?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "36_c4",
+     "texto": "Limone e fragola!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "roxo",
-   "pose": "wave",
-   "pergunta": "E como se<br>diz “rato”?",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "*Ratte*",
-   "grande": 1,
-   "trad": "rato",
-   "falas": [
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "it",
+   "chat": [
     {
-     "arq": "36_q2",
-     "texto": "E como se diz rato?"
+     "lado": 0,
+     "texto": "Ciao! Cosa prendi?",
+     "trad": "Oi! O que vai querer?"
     },
     {
-     "arq": "36_f2",
-     "texto": "Ratte",
-     "card": 1,
-     "gap": 0.4
+     "lado": 1,
+     "texto": "Un cono, per favore.",
+     "trad": "Uma casquinha, por favor."
     }
    ],
-   "fim": 1.1
-  },
-  {
-   "bg": "amarelo",
-   "pose": "fones",
-   "repita": "Ratte",
-   "flag": "de",
    "falas": [
     {
-     "arq": "36_f2",
-     "texto": "Ratte",
-     "mudo_legenda": 1
+     "arq": "36_c1",
+     "texto": "Ciao! Cosa prendi?",
+     "mudo_legenda": 1,
+     "chat": 0
     }
    ],
-   "conta": 2.4
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "36_c2",
+     "texto": "Un cono, per favore.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

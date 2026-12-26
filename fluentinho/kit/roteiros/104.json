@@ -1,35 +1,35 @@
 {
- "nome": "104_eu-nao-entendi_IT_v01",
+ "nome": "104_que-horas-sao_IT_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "wave",
-   "titulo": "Como dizer que não<br>entendeu em italiano?",
+   "pose": "pensa",
+   "titulo": "Como perguntar as<br>horas em italiano?",
    "nome": 1,
    "falas": [
     {
      "arq": "104_a",
-     "texto": "Como dizer que não entendeu em italiano?"
+     "texto": "Como perguntar as horas em italiano?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "roxo",
-   "pose": "coracao",
+   "pose": "wave",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Non ho capito.",
-   "trad": "Eu não entendi.",
+   "frase": "Che ore sono?",
+   "trad": "Que horas são?",
    "falas": [
     {
      "arq": "104_f1",
-     "texto": "Non ho capito.",
+     "texto": "Che ore sono?",
      "card": 1
     },
     {
      "arq": "104_t1",
-     "texto": "Eu não entendi.",
+     "texto": "Que horas são?",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "Non ho capito.",
+   "repita": "Che ore sono?",
    "flag": "it",
    "falas": [
     {
      "arq": "104_f1",
-     "texto": "Non ho capito.",
+     "texto": "Che ore sono?",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "roxo",
-   "pose": "wave",
+   "pose": "pensa",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Può ripetere?",
-   "trad": "Você pode repetir?",
-   "pergunta": "E pra pedir<br>pra repetir?",
+   "frase": "A che ora apre?",
+   "trad": "A que horas abre?",
+   "pergunta": "E a que<br>horas abre?",
    "falas": [
     {
      "arq": "104_q2",
-     "texto": "E pra pedir pra repetir?"
+     "texto": "E a que horas abre?"
     },
     {
      "arq": "104_f2",
-     "texto": "Può ripetere?",
+     "texto": "A che ora apre?",
      "card": 1,
      "gap": 0.6
     }

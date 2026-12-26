@@ -1,0 +1,76 @@
+{
+ "nome": "124_a-conta-por-favor_DE_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "menu",
+   "titulo": "Como pedir a<br>conta em alemão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "124_a",
+     "texto": "Como pedir a conta em alemão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Die Rechnung, bitte.",
+   "trad": "A conta, por favor.",
+   "falas": [
+    {
+     "arq": "124_f1",
+     "texto": "Die Rechnung, bitte.",
+     "card": 1
+    },
+    {
+     "arq": "124_t1",
+     "texto": "A conta, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Die Rechnung, bitte.",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "124_f1",
+     "texto": "Die Rechnung, bitte.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "menu",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Zusammen, bitte.",
+   "trad": "Tudo junto, por favor.",
+   "pergunta": "E pra pagar<br>tudo junto?",
+   "falas": [
+    {
+     "arq": "124_q2",
+     "texto": "E pra pagar tudo junto?"
+    },
+    {
+     "arq": "124_f2",
+     "texto": "Zusammen, bitte.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

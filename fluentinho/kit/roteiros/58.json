@@ -1,76 +1,111 @@
 {
- "nome": "58_ate-amanha_JA_v01",
+ "nome": "58_conversa-pedindo-direcao_ES_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "wave",
-   "titulo": "Até amanhã<br>em japonês?",
+   "pose": "mala",
+   "titulo": "Alguém te pediu<br>direção em espanhol?",
    "nome": 1,
    "falas": [
     {
      "arq": "58_a",
-     "texto": "Até amanhã em japonês?"
+     "texto": "Alguém te pediu direção em espanhol?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "amarelo",
-   "pose": "coracao",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Mata ashita!",
-   "trad": "Até amanhã!",
-   "falas": [
+   "pose": "mala",
+   "chat": [
     {
-     "arq": "58_f1",
-     "texto": "Mata ashita!",
-     "card": 1
+     "lado": 0,
+     "texto": "Perdón, ¿dónde está el metro?",
+     "trad": "Com licença, onde fica o metrô?"
     },
     {
-     "arq": "58_t1",
-     "texto": "Até amanhã!",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Todo recto, está cerca.",
+     "trad": "Siga reto, é perto."
+    },
+    {
+     "lado": 0,
+     "texto": "¿Puedo ir a pie?",
+     "trad": "Dá pra ir a pé?"
+    },
+    {
+     "lado": 1,
+     "texto": "Sí, son cinco minutos.",
+     "trad": "Sim, são cinco minutos."
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "58_c1",
+     "texto": "Perdón, ¿dónde está el metro?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "58_c2",
+     "texto": "Todo recto, está cerca.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "58_c3",
+     "texto": "¿Puedo ir a pie?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "58_c4",
+     "texto": "Sí, son cinco minutos.",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Mata ashita!",
-   "flag": "jp",
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "es",
+   "chat": [
     {
-     "arq": "58_f1",
-     "texto": "Mata ashita!",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Jā, mata!",
-   "trad": "Até mais!",
-   "pergunta": "E só até<br>mais?",
-   "falas": [
-    {
-     "arq": "58_q2",
-     "texto": "E só até mais?"
+     "lado": 0,
+     "texto": "Perdón, ¿dónde está el metro?",
+     "trad": "Com licença, onde fica o metrô?"
     },
     {
-     "arq": "58_f2",
-     "texto": "Jā, mata!",
-     "card": 1,
-     "gap": 0.6
+     "lado": 1,
+     "texto": "Todo recto, está cerca.",
+     "trad": "Siga reto, é perto."
     }
    ],
-   "fim": 1.4
+   "falas": [
+    {
+     "arq": "58_c1",
+     "texto": "Perdón, ¿dónde está el metro?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "58_c2",
+     "texto": "Todo recto, está cerca.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

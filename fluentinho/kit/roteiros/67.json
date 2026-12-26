@@ -1,15 +1,15 @@
 {
- "nome": "67_sinto-sua-falta_IT_v01",
+ "nome": "67_sinto-sua-falta_FR_v01",
  "cenas": [
   {
    "bg": "roxo",
    "pose": "coracao",
-   "titulo": "Saudade em italiano?<br>Tem jeito!",
+   "titulo": "Como dizer que<br>está com saudade?",
    "nome": 1,
    "falas": [
     {
      "arq": "67_a",
-     "texto": "Saudade em italiano? Tem jeito!"
+     "texto": "Como dizer que está com saudade?"
     }
    ],
    "fim": 0.4
@@ -17,14 +17,14 @@
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Mi manchi.",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Tu me manques.",
    "trad": "Sinto sua falta.",
    "falas": [
     {
      "arq": "67_f1",
-     "texto": "Mi manchi.",
+     "texto": "Tu me manques.",
      "card": 1
     },
     {
@@ -39,12 +39,12 @@
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Mi manchi.",
-   "flag": "it",
+   "repita": "Tu me manques.",
+   "flag": "fr",
    "falas": [
     {
      "arq": "67_f1",
-     "texto": "Mi manchi.",
+     "texto": "Tu me manques.",
      "mudo_legenda": 1
     }
    ],
@@ -53,19 +53,19 @@
   {
    "bg": "amarelo",
    "pose": "coracao",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Un abbraccio!",
-   "trad": "Um abraço!",
-   "pergunta": "E pra mandar<br>um abraço?",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Bisous !",
+   "trad": "Beijos!",
+   "pergunta": "E pra mandar<br>beijos?",
    "falas": [
     {
      "arq": "67_q2",
-     "texto": "E pra mandar um abraço?"
+     "texto": "E pra mandar beijos?"
     },
     {
      "arq": "67_f2",
-     "texto": "Un abbraccio!",
+     "texto": "Bisous !",
      "card": 1,
      "gap": 0.6
     }

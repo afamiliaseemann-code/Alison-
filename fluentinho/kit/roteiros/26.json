@@ -1,113 +1,75 @@
 {
- "nome": "26_bom-dia-5-idiomas_MULTI_v01",
+ "nome": "26_quiz-c-est-pas-grave_FR_v01",
  "cenas": [
   {
-   "bg": "roxo",
-   "pose": "cafe",
-   "titulo": "“Bom dia” em<br>5 idiomas",
+   "bg": "menta",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em francês",
+   "frase": "C’est pas grave !",
    "nome": 1,
    "falas": [
     {
-     "arq": "26_a",
-     "texto": "Como se diz bom dia em cinco idiomas?"
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "26_f1",
+     "texto": "C'est pas grave !",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5,
+   "flag": "fr"
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Que grave!",
+    "Sem problema!",
+    "É proibido!"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "26_op",
+     "texto": "Letra A: Que grave. Letra B: Sem problema. Ou letra C: É proibido?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
   },
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "Good morning!",
-   "grande": 1,
-   "n": 1,
-   "falas": [
-    {
-     "arq": "26_en",
-     "texto": "Good morning!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Buenos días!",
-   "grande": 1,
-   "n": 2,
-   "falas": [
-    {
-     "arq": "26_es",
-     "texto": "¡Buenos días!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "roxo",
-   "pose": "boina",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "Bonjour !",
-   "grande": 1,
-   "n": 3,
+   "frase": "C’est pas grave !",
+   "trad": "Não tem problema!",
    "falas": [
     {
-     "arq": "26_fr",
-     "texto": "Bonjour !",
+     "arq": "26_f1",
+     "texto": "C'est pas grave !",
      "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "pizza",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Buongiorno!",
-   "grande": 1,
-   "n": 4,
-   "falas": [
+    },
     {
-     "arq": "26_it",
-     "texto": "Buongiorno!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Guten Morgen!",
-   "grande": 1,
-   "n": 5,
-   "falas": [
-    {
-     "arq": "26_de",
-     "texto": "Guten Morgen!",
-     "card": 1
-    }
-   ],
-   "fim": 1.15
-  },
-  {
-   "bg": "amarelo",
-   "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
-   "falas": [
-    {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "26_t1",
+     "texto": "Não tem problema!",
+     "trad": 1,
+     "gap": 0.35
     }
    ],
    "fim": 0.9

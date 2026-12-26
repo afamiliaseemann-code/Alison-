@@ -1,77 +1,111 @@
 {
- "nome": "51_quiz-kore-wa-nan-desu-ka_JA_v01",
+ "nome": "51_conversa-se-conhecendo_EN_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "fones",
-   "pergunta": "Que língua<br>é essa?",
-   "idioma": "Escuta só...",
-   "frase": "Kore wa nan desu ka?",
+   "pose": "wave",
+   "titulo": "Como puxar conversa<br>em inglês?",
    "nome": 1,
    "falas": [
     {
-     "arq": "07_a",
-     "texto": "Que língua é essa?"
-    },
-    {
-     "arq": "51_f1",
-     "texto": "Kore wa nan desu ka?",
-     "card": 1,
-     "gap": 0.3
+     "arq": "51_a",
+     "texto": "Como puxar conversa em inglês?"
     }
    ],
-   "fim": 0.5
+   "fim": 0.35
   },
   {
    "bg": "menta",
-   "pose": "pensa",
-   "titulo": "Que língua é essa?",
-   "opcoes": [
-    "Coreano",
-    "Chinês",
-    "Japonês"
+   "pose": "wave",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Hi! What’s your name?",
+     "trad": "Oi! Qual é o seu nome?"
+    },
+    {
+     "lado": 1,
+     "texto": "I’m Lingo. And you?",
+     "trad": "Eu sou o Lingo. E você?"
+    },
+    {
+     "lado": 0,
+     "texto": "I’m Bella. Nice to meet you!",
+     "trad": "Sou a Bella. Prazer!"
+    },
+    {
+     "lado": 1,
+     "texto": "Nice to meet you too!",
+     "trad": "O prazer é meu!"
+    }
    ],
-   "resposta": 2,
-   "flag": "jp",
    "falas": [
     {
-     "arq": "51_op",
-     "texto": "Letra A: Coreano. Letra B: Chinês. Ou letra C: Japonês?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
+     "arq": "51_c1",
+     "texto": "Hi! What's your name?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
     {
-     "arq": "resp_C",
-     "texto": "Resposta: letra C!",
-     "revela": 1
+     "arq": "51_c2",
+     "texto": "I'm Lingo. And you?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "51_c3",
+     "texto": "I'm Bella. Nice to meet you!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "51_c4",
+     "texto": "Nice to meet you too!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
     }
    ],
-   "fim": 0.5
+   "fim": 1.3
   },
   {
    "bg": "roxo",
-   "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Kore wa nan desu ka?",
-   "trad": "O que é isto?",
-   "falas": [
+   "pose": "fones",
+   "titulo": "Agora é você!",
+   "flag": "uk",
+   "chat": [
     {
-     "arq": "51_f1",
-     "texto": "Kore wa nan desu ka?",
-     "card": 1
+     "lado": 0,
+     "texto": "Hi! What’s your name?",
+     "trad": "Oi! Qual é o seu nome?"
     },
     {
-     "arq": "51_t1",
-     "texto": "O que é isto?",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "I’m Lingo. And you?",
+     "trad": "Eu sou o Lingo. E você?"
     }
    ],
-   "fim": 0.9
+   "falas": [
+    {
+     "arq": "51_c1",
+     "texto": "Hi! What's your name?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "51_c2",
+     "texto": "I'm Lingo. And you?",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }

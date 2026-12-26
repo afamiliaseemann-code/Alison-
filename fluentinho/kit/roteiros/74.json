@@ -1,76 +1,77 @@
 {
- "nome": "74_pra-viagem-por-favor_EN_v01",
+ "nome": "74_quiz-como-te-llamas_ES_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "cafe",
-   "titulo": "Como pedir pra<br>viagem em inglês?",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "¿Cómo te llamas?",
    "nome": 1,
    "falas": [
     {
-     "arq": "74_a",
-     "texto": "Como pedir pra viagem em inglês?"
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "74_f1",
+     "texto": "¿Cómo te llamas?",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5
   },
   {
    "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Italiano",
+    "Espanhol",
+    "Francês"
+   ],
+   "resposta": 1,
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "74_op",
+     "texto": "Letra A: Italiano. Letra B: Espanhol. Ou letra C: Francês?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
    "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "To go, please.",
-   "trad": "Pra viagem, por favor.",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Cómo te llamas?",
+   "trad": "Como você se chama?",
    "falas": [
     {
      "arq": "74_f1",
-     "texto": "To go, please.",
+     "texto": "¿Cómo te llamas?",
      "card": 1
     },
     {
      "arq": "74_t1",
-     "texto": "Pra viagem, por favor.",
+     "texto": "Como você se chama?",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.4
-  },
-  {
-   "bg": "amarelo",
-   "pose": "fones",
-   "repita": "To go, please.",
-   "flag": "uk",
-   "falas": [
-    {
-     "arq": "74_f1",
-     "texto": "To go, please.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "roxo",
-   "pose": "cafe",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "For here, please.",
-   "trad": "Pra comer aqui, por favor.",
-   "pergunta": "E pra comer<br>ali mesmo?",
-   "falas": [
-    {
-     "arq": "74_q2",
-     "texto": "E pra comer ali mesmo?"
-    },
-    {
-     "arq": "74_f2",
-     "texto": "For here, please.",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

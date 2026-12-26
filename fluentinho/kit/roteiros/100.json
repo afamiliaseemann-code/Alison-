@@ -1,76 +1,78 @@
 {
- "nome": "100_eu-me-chamo-lingo_ES_v01",
+ "nome": "100_quiz-ca-marche_FR_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "wave",
-   "titulo": "Como se apresentar<br>em espanhol?",
+   "pose": "boina",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em francês",
+   "frase": "Ça marche !",
    "nome": 1,
    "falas": [
     {
-     "arq": "100_a",
-     "texto": "Como se apresentar em espanhol?"
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "100_f1",
+     "texto": "Ça marche !",
+     "card": 1,
+     "gap": 0.3
     }
    ],
-   "fim": 0.4
+   "fim": 0.5,
+   "flag": "fr"
   },
   {
    "bg": "amarelo",
-   "pose": "coracao",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "Me llamo Lingo.",
-   "trad": "Eu me chamo Lingo.",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Vamos andar!",
+    "Combinado!",
+    "Já é março!"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "100_op",
+     "texto": "Letra A: Vamos andar. Letra B: Combinado. Ou letra C: Já é março?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Ça marche !",
+   "trad": "Combinado!",
    "falas": [
     {
      "arq": "100_f1",
-     "texto": "Me llamo Lingo.",
+     "texto": "Ça marche !",
      "card": 1
     },
     {
      "arq": "100_t1",
-     "texto": "Eu me chamo Lingo.",
+     "texto": "Combinado!",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.4
-  },
-  {
-   "bg": "menta",
-   "pose": "fones",
-   "repita": "Me llamo Lingo.",
-   "flag": "es",
-   "falas": [
-    {
-     "arq": "100_f1",
-     "texto": "Me llamo Lingo.",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¡Mucho gusto!",
-   "trad": "Muito prazer!",
-   "pergunta": "E pra dizer<br>prazer?",
-   "falas": [
-    {
-     "arq": "100_q2",
-     "texto": "E pra dizer prazer?"
-    },
-    {
-     "arq": "100_f2",
-     "texto": "¡Mucho gusto!",
-     "card": 1,
-     "gap": 0.6
-    }
-   ],
-   "fim": 1.4
+   "fim": 0.9
   }
  ]
 }

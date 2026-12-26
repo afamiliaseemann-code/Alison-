@@ -1,78 +1,85 @@
 {
- "nome": "37_quiz-ringo_JA_v01",
+ "nome": "37_falso-amigo-entendre_FR_v01",
  "cenas": [
   {
    "bg": "roxo",
    "pose": "pensa",
-   "pergunta": "O que isso<br>quer dizer?",
-   "idioma": "em japonês",
-   "frase": "Ringo",
+   "pergunta": "Parece “entender”,<br>mas não é!",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "entendre",
+   "grande": 1,
    "nome": 1,
    "falas": [
     {
-     "arq": "ab_significa",
-     "texto": "O que isso quer dizer?"
+     "arq": "37_a",
+     "texto": "Parece entender, mas não é!"
     },
     {
      "arq": "37_f1",
-     "texto": "Ringo",
+     "texto": "entendre",
      "card": 1,
-     "gap": 0.3
+     "gap": 0.2
     }
    ],
-   "fim": 0.5,
-   "flag": "jp"
+   "fim": 0.4
   },
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "titulo": "O que quer dizer?",
-   "opcoes": [
-    "Cérebro",
-    "Maçã",
-    "Óculos"
-   ],
-   "resposta": 1,
-   "flag": null,
+   "pose": "susto",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "*entendre*",
+   "grande": 1,
+   "trad": "ouvir",
    "falas": [
     {
-     "arq": "37_op",
-     "texto": "Letra A: Cérebro. Letra B: Maçã. Ou letra C: Óculos?",
-     "opcoes": 1,
-     "mudo_legenda": 1
+     "arq": "37_s",
+     "texto": "Em francês, isso significa: ouvir!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
     }
    ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_B",
-     "texto": "Resposta: letra B!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
+   "fim": 0.9
   },
   {
    "bg": "menta",
    "pose": "wave",
-   "flag": "jp",
-   "idioma": "em japonês",
-   "frase": "Ringo",
-   "trad": "Maçã",
+   "pergunta": "E como se diz<br>“entender”?",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "*comprendre*",
+   "grande": 1,
+   "trad": "entender",
    "falas": [
     {
-     "arq": "37_f1",
-     "texto": "Ringo",
-     "card": 1
+     "arq": "37_q2",
+     "texto": "E como se diz entender?"
     },
     {
-     "arq": "37_t1",
-     "texto": "Maçã",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "37_f2",
+     "texto": "comprendre",
+     "card": 1,
+     "gap": 0.4
     }
    ],
-   "fim": 0.9
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "comprendre",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "37_f2",
+     "texto": "comprendre",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
   }
  ]
 }

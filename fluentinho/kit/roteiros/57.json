@@ -1,77 +1,76 @@
 {
- "nome": "57_quiz-como-te-llamas_ES_v01",
+ "nome": "57_com-licenca_JA_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "fones",
-   "pergunta": "Que língua<br>é essa?",
-   "idioma": "Escuta só...",
-   "frase": "¿Cómo te llamas?",
+   "pose": "susto",
+   "titulo": "Como pedir licença<br>em japonês?",
    "nome": 1,
    "falas": [
     {
-     "arq": "07_a",
-     "texto": "Que língua é essa?"
-    },
-    {
-     "arq": "57_f1",
-     "texto": "¿Cómo te llamas?",
-     "card": 1,
-     "gap": 0.3
+     "arq": "57_a",
+     "texto": "Como pedir licença em japonês?"
     }
    ],
-   "fim": 0.5
+   "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "pensa",
-   "titulo": "Que língua é essa?",
-   "opcoes": [
-    "Italiano",
-    "Espanhol",
-    "Francês"
-   ],
-   "resposta": 1,
-   "flag": "es",
-   "falas": [
-    {
-     "arq": "57_op",
-     "texto": "Letra A: Italiano. Letra B: Espanhol. Ou letra C: Francês?",
-     "opcoes": 1,
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 3,
-   "depois": [
-    {
-     "arq": "resp_B",
-     "texto": "Resposta: letra B!",
-     "revela": 1
-    }
-   ],
-   "fim": 0.5
-  },
-  {
-   "bg": "roxo",
    "pose": "wave",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Cómo te llamas?",
-   "trad": "Como você se chama?",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Sumimasen!",
+   "trad": "Com licença!",
    "falas": [
     {
      "arq": "57_f1",
-     "texto": "¿Cómo te llamas?",
+     "texto": "Sumimasen!",
      "card": 1
     },
     {
      "arq": "57_t1",
-     "texto": "Como você se chama?",
+     "texto": "Com licença!",
      "trad": 1,
      "gap": 0.35
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Sumimasen!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "57_f1",
+     "texto": "Sumimasen!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Gomen nasai!",
+   "trad": "Me desculpa!",
+   "pergunta": "E pra pedir<br>desculpa?",
+   "falas": [
+    {
+     "arq": "57_q2",
+     "texto": "E pra pedir desculpa?"
+    },
+    {
+     "arq": "57_f2",
+     "texto": "Gomen nasai!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
   }
  ]
 }

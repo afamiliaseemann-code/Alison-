@@ -1,23 +1,23 @@
 {
- "nome": "101_falso-amigo-largo_ES_v01",
+ "nome": "101_falso-amigo-library_EN_v01",
  "cenas": [
   {
    "bg": "menta",
    "pose": "pensa",
-   "pergunta": "Parece “largo”,<br>mas não é!",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "largo",
+   "pergunta": "Parece “livraria”,<br>mas não é!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "library",
    "grande": 1,
    "nome": 1,
    "falas": [
     {
      "arq": "101_a",
-     "texto": "Parece largo, mas não é!"
+     "texto": "Parece livraria, mas não é!"
     },
     {
      "arq": "101_f1",
-     "texto": "largo",
+     "texto": "library",
      "card": 1,
      "gap": 0.2
     }
@@ -27,15 +27,15 @@
   {
    "bg": "roxo",
    "pose": "susto",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*largo*",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*library*",
    "grande": 1,
-   "trad": "comprido",
+   "trad": "biblioteca",
    "falas": [
     {
      "arq": "101_s",
-     "texto": "Em espanhol, isso significa: comprido!",
+     "texto": "Em inglês, isso significa: biblioteca!",
      "card": 1,
      "legenda": 1,
      "trad": 1,
@@ -47,20 +47,20 @@
   {
    "bg": "amarelo",
    "pose": "wave",
-   "pergunta": "E como se<br>diz “largo”?",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "*ancho*",
+   "pergunta": "E como se diz<br>“livraria”?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*bookstore*",
    "grande": 1,
-   "trad": "largo",
+   "trad": "livraria",
    "falas": [
     {
      "arq": "101_q2",
-     "texto": "E como se diz largo?"
+     "texto": "E como se diz livraria?"
     },
     {
      "arq": "101_f2",
-     "texto": "ancho",
+     "texto": "bookstore",
      "card": 1,
      "gap": 0.4
     }
@@ -70,12 +70,12 @@
   {
    "bg": "roxo",
    "pose": "fones",
-   "repita": "ancho",
-   "flag": "es",
+   "repita": "bookstore",
+   "flag": "uk",
    "falas": [
     {
      "arq": "101_f2",
-     "texto": "ancho",
+     "texto": "bookstore",
      "mudo_legenda": 1
     }
    ],

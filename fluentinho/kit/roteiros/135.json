@@ -1,0 +1,78 @@
+{
+ "nome": "135_quiz-me-da-igual_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em espanhol",
+   "frase": "Me da igual.",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "135_f1",
+     "texto": "Me da igual.",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "es"
+  },
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Tanto faz",
+    "Quero igual",
+    "Me dá um"
+   ],
+   "resposta": 0,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "135_op",
+     "texto": "Letra A: Tanto faz. Letra B: Quero igual. Ou letra C: Me dá um?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Me da igual.",
+   "trad": "Pra mim, tanto faz.",
+   "falas": [
+    {
+     "arq": "135_f1",
+     "texto": "Me da igual.",
+     "card": 1
+    },
+    {
+     "arq": "135_t1",
+     "texto": "Pra mim, tanto faz.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

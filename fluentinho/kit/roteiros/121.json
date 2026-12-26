@@ -1,0 +1,78 @@
+{
+ "nome": "121_quiz-daijobu_JA_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em japonês",
+   "frase": "Daijōbu?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "121_f1",
+     "texto": "Daijōbu?",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "jp"
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Tudo bem?",
+    "Que horas são?",
+    "Quem é?"
+   ],
+   "resposta": 0,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "121_op",
+     "texto": "Letra A: Tudo bem. Letra B: Que horas são. Ou letra C: Quem é?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Daijōbu?",
+   "trad": "Está tudo bem?",
+   "falas": [
+    {
+     "arq": "121_f1",
+     "texto": "Daijōbu?",
+     "card": 1
+    },
+    {
+     "arq": "121_t1",
+     "texto": "Está tudo bem?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

@@ -1,35 +1,35 @@
 {
- "nome": "90_perdao_FR_v01",
+ "nome": "90_ate-logo_DE_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "susto",
-   "titulo": "Esbarrou em<br>alguém em Paris?",
+   "pose": "wave",
+   "titulo": "Como se despedir<br>em alemão?",
    "nome": 1,
    "falas": [
     {
      "arq": "90_a",
-     "texto": "Esbarrou em alguém em Paris?"
+     "texto": "Como se despedir em alemão?"
     }
    ],
    "fim": 0.4
   },
   {
    "bg": "menta",
-   "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Pardon !",
-   "trad": "Perdão!",
+   "pose": "coracao",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Bis bald!",
+   "trad": "Até logo!",
    "falas": [
     {
      "arq": "90_f1",
-     "texto": "Pardon !",
+     "texto": "Bis bald!",
      "card": 1
     },
     {
      "arq": "90_t1",
-     "texto": "Perdão!",
+     "texto": "Até logo!",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "roxo",
    "pose": "fones",
-   "repita": "Pardon !",
-   "flag": "fr",
+   "repita": "Bis bald!",
+   "flag": "de",
    "falas": [
     {
      "arq": "90_f1",
-     "texto": "Pardon !",
+     "texto": "Bis bald!",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "amarelo",
-   "pose": "susto",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Excusez-moi !",
-   "trad": "Com licença!",
-   "pergunta": "E pra pedir<br>passagem?",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Bis morgen!",
+   "trad": "Até amanhã!",
+   "pergunta": "E só até<br>amanhã?",
    "falas": [
     {
      "arq": "90_q2",
-     "texto": "E pra pedir passagem?"
+     "texto": "E só até amanhã?"
     },
     {
      "arq": "90_f2",
-     "texto": "Excusez-moi !",
+     "texto": "Bis morgen!",
      "card": 1,
      "gap": 0.6
     }

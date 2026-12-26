@@ -1,15 +1,15 @@
 {
- "nome": "98_estou-morrendo-de-fome_EN_v01",
+ "nome": "98_quanto-custa_ES_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "pizza",
-   "titulo": "Como dizer que<br>está com fome?",
+   "pose": "menu",
+   "titulo": "Como perguntar o<br>preço em espanhol?",
    "nome": 1,
    "falas": [
     {
      "arq": "98_a",
-     "texto": "Como dizer que está com fome?"
+     "texto": "Como perguntar o preço em espanhol?"
     }
    ],
    "fim": 0.4
@@ -17,19 +17,19 @@
   {
    "bg": "roxo",
    "pose": "wave",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "I’m starving!",
-   "trad": "Estou morrendo de fome!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Cuánto cuesta?",
+   "trad": "Quanto custa?",
    "falas": [
     {
      "arq": "98_f1",
-     "texto": "I'm starving!",
+     "texto": "¿Cuánto cuesta?",
      "card": 1
     },
     {
      "arq": "98_t1",
-     "texto": "Estou morrendo de fome!",
+     "texto": "Quanto custa?",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "I’m starving!",
-   "flag": "uk",
+   "repita": "¿Cuánto cuesta?",
+   "flag": "es",
    "falas": [
     {
      "arq": "98_f1",
-     "texto": "I'm starving!",
+     "texto": "¿Cuánto cuesta?",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "roxo",
-   "pose": "pizza",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "I’m so thirsty!",
-   "trad": "Estou com muita sede!",
-   "pergunta": "E se for<br>sede?",
+   "pose": "menu",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Es muy caro.",
+   "trad": "É muito caro.",
+   "pergunta": "E se achar<br>caro?",
    "falas": [
     {
      "arq": "98_q2",
-     "texto": "E se for sede?"
+     "texto": "E se achar caro?"
     },
     {
      "arq": "98_f2",
-     "texto": "I'm so thirsty!",
+     "texto": "Es muy caro.",
      "card": 1,
      "gap": 0.6
     }

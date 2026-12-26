@@ -1,0 +1,54 @@
+{
+ "nome": "144_curiosidade-kanji_JA_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "Quantas escritas<br>tem o japonês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "144_a",
+     "texto": "Quantas escritas tem o japonês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "*Kanji*",
+   "trad": "os caracteres que vieram da China",
+   "grande": 1,
+   "falas": [
+    {
+     "arq": "144_f1",
+     "texto": "Kanji",
+     "card": 1
+    },
+    {
+     "arq": "144_k1",
+     "texto": "São três: hiragana, katakana e kanji!",
+     "trad": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 0.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "titulo": "E tem mais!",
+   "selo": "Você sabia?",
+   "falas": [
+    {
+     "arq": "144_k2",
+     "texto": "As três podem aparecer juntas na mesma frase!"
+    }
+   ],
+   "fim": 1.0
+  }
+ ]
+}

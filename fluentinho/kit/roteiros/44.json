@@ -1,15 +1,15 @@
 {
- "nome": "44_um-cafe-por-favor_DE_v01",
+ "nome": "44_um-lugar-na-janela-por-favor_EN_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "cafe",
-   "titulo": "Como pedir um<br>café em alemão?",
+   "pose": "mala",
+   "titulo": "Janela ou corredor<br>no avião?",
    "nome": 1,
    "falas": [
     {
      "arq": "44_a",
-     "texto": "Como pedir um café em alemão?"
+     "texto": "Janela ou corredor no avião?"
     }
    ],
    "fim": 0.4
@@ -17,19 +17,19 @@
   {
    "bg": "roxo",
    "pose": "wave",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Einen Kaffee, bitte.",
-   "trad": "Um café, por favor.",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "A window seat, please.",
+   "trad": "Um lugar na janela, por favor.",
    "falas": [
     {
      "arq": "44_f1",
-     "texto": "Einen Kaffee, bitte.",
+     "texto": "A window seat, please.",
      "card": 1
     },
     {
      "arq": "44_t1",
-     "texto": "Um café, por favor.",
+     "texto": "Um lugar na janela, por favor.",
      "trad": 1,
      "gap": 0.35
     }
@@ -39,12 +39,12 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "Einen Kaffee, bitte.",
-   "flag": "de",
+   "repita": "A window seat, please.",
+   "flag": "uk",
    "falas": [
     {
      "arq": "44_f1",
-     "texto": "Einen Kaffee, bitte.",
+     "texto": "A window seat, please.",
      "mudo_legenda": 1
     }
    ],
@@ -52,20 +52,20 @@
   },
   {
    "bg": "roxo",
-   "pose": "cafe",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Mit Milch, bitte.",
-   "trad": "Com leite, por favor.",
-   "pergunta": "E com leite?",
+   "pose": "mala",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "An aisle seat, please.",
+   "trad": "Um lugar no corredor, por favor.",
+   "pergunta": "E se quiser<br>corredor?",
    "falas": [
     {
      "arq": "44_q2",
-     "texto": "E com leite?"
+     "texto": "E se quiser corredor?"
     },
     {
      "arq": "44_f2",
-     "texto": "Mit Milch, bitte.",
+     "texto": "An aisle seat, please.",
      "card": 1,
      "gap": 0.6
     }

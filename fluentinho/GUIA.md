@@ -36,7 +36,7 @@ A pessoa não baixa nem reenvia áudios. Gerar as falas no ElevenLabs (uma por v
 O envio ao Drive aceita até 7 MB por arquivo: mandar a versão leve do MP4 (`leve.sh`) e entregar a de qualidade máxima no chat. Enviar JPG e MP4 com `disableConversionToGoogleType`, senão a capa vira documento. Se o download do ElevenLabs falhar, usar os áudios que a pessoa puser em `Fluentinho/Áudios`.
 
 ## Rotina diária (agendada, de madrugada)
-Três vídeos novos por dia, com capa, salvos no Drive. Sempre terminar os três e avisar. Sem repetir tema: a ordem está em `kit/plano.json` (100 temas, do 10 ao 109).
+Três vídeos novos por dia, com capa, salvos no Drive. Sempre terminar os três e avisar. Sem repetir tema: a ordem está em `kit/plano.json` (números 08 a 145, com os formatos já misturados).
 **Trava:** parar quando o uso do Claude chegar em 75%, na janela de 5 horas ou na semanal. Ver com `list_events` da própria sessão, kinds `rate_limit_event`, campo `unifiedWindows`. Conferir antes de cada vídeo; entregar o que estiver pronto e avisar.
 1. `python3 dia.py proximos 3` escreve os roteiros e legendas e lista as falas que faltam (arquivo, voz, texto).
 2. Prioridade é a voz do ElevenLabs. `account_get_usage` e `python3 dia.py checar USADO LIMITE`: ao chegar em 75% não gastar mais créditos até renovar. A conta também é usada fora deste projeto. Gravar uma fala por vez, `generations_count` 1, flow `tk0jZXzlMCSU0NqTyYET`, e baixar com `baixa.py`.
@@ -46,6 +46,9 @@ Três vídeos novos por dia, com capa, salvos no Drive. Sempre terminar os três
 
 Pastas do Drive: Vídeos `1mHNa1zXCyrTodqSR3ThpvGSVoaVWUUD0`, Áudios `1WVT9zICPfdTghPGDL5dcsnUzm0UNKRrB`.
 Voz própria (aprovada): Kokoro (português `pm_alex`) e Piper (alemão). São vozes livres parecidas em tom, não cópias das vozes do ElevenLabs.
+
+## Formatos
+Frase de viagem, quiz, falso amigo, em 5 idiomas, **conversa** (diálogo em balões com duas vozes; depois a pessoa responde no lugar do Lingo) e **curiosidade** (origem de palavras, expressões sem tradução). Curiosidade só entra se o fato for confirmado; se a origem é incerta, dizer isso no vídeo. Segunda voz de cada idioma: `en2`, `es2`... em `dia.py` (ElevenLabs) e `voz.py` (própria).
 
 ## Roteiros
 Feitos: 04 Pizza, 05 Eu te amo, 06 Baguete (v01, cerca de 26 s cada), 07 Que língua é essa (v01, 28,4 s).

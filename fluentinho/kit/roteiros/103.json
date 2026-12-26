@@ -1,76 +1,111 @@
 {
- "nome": "103_voce-pode-me-ajudar_FR_v01",
+ "nome": "103_conversa-na-padaria_DE_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "mala",
-   "titulo": "Como pedir ajuda<br>em francês?",
+   "pose": "wave",
+   "titulo": "Conversa na<br>padaria, em alemão",
    "nome": 1,
    "falas": [
     {
      "arq": "103_a",
-     "texto": "Como pedir ajuda em francês?"
+     "texto": "Conversa na padaria, em alemão!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.35
   },
   {
    "bg": "amarelo",
    "pose": "wave",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Vous pouvez m’aider ?",
-   "trad": "Você pode me ajudar?",
-   "falas": [
+   "chat": [
     {
-     "arq": "103_f1",
-     "texto": "Vous pouvez m'aider ?",
-     "card": 1
+     "lado": 0,
+     "texto": "Guten Tag! Was möchten Sie?",
+     "trad": "Boa tarde! O que deseja?"
     },
     {
-     "arq": "103_t1",
-     "texto": "Você pode me ajudar?",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Zwei Brötchen, bitte.",
+     "trad": "Dois pãezinhos, por favor."
+    },
+    {
+     "lado": 0,
+     "texto": "Sonst noch etwas?",
+     "trad": "Mais alguma coisa?"
+    },
+    {
+     "lado": 1,
+     "texto": "Nein, danke!",
+     "trad": "Não, obrigado!"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "103_c1",
+     "texto": "Guten Tag! Was möchten Sie?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.1
+    },
+    {
+     "arq": "103_c2",
+     "texto": "Zwei Brötchen, bitte.",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.3
+    },
+    {
+     "arq": "103_c3",
+     "texto": "Sonst noch etwas?",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.3
+    },
+    {
+     "arq": "103_c4",
+     "texto": "Nein, danke!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.3
+    }
+   ],
+   "fim": 1.3
   },
   {
    "bg": "menta",
    "pose": "fones",
-   "repita": "Vous pouvez m’aider ?",
-   "flag": "fr",
-   "falas": [
+   "titulo": "Agora é você!",
+   "flag": "de",
+   "chat": [
     {
-     "arq": "103_f1",
-     "texto": "Vous pouvez m'aider ?",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.6
-  },
-  {
-   "bg": "amarelo",
-   "pose": "mala",
-   "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Je suis perdu(e).",
-   "trad": "Estou perdido(a).",
-   "pergunta": "E se estiver<br>perdido?",
-   "falas": [
-    {
-     "arq": "103_q2",
-     "texto": "E se estiver perdido?"
+     "lado": 0,
+     "texto": "Guten Tag! Was möchten Sie?",
+     "trad": "Boa tarde! O que deseja?"
     },
     {
-     "arq": "103_f2",
-     "texto": "Je suis perdu(e).",
-     "card": 1,
-     "gap": 0.6
+     "lado": 1,
+     "texto": "Zwei Brötchen, bitte.",
+     "trad": "Dois pãezinhos, por favor."
     }
    ],
-   "fim": 1.4
+   "falas": [
+    {
+     "arq": "103_c1",
+     "texto": "Guten Tag! Was möchten Sie?",
+     "mudo_legenda": 1,
+     "chat": 0
+    }
+   ],
+   "conta": 2.6,
+   "depois": [
+    {
+     "arq": "103_c2",
+     "texto": "Zwei Brötchen, bitte.",
+     "mudo_legenda": 1,
+     "chat": 1
+    }
+   ],
+   "fim": 1.0
   }
  ]
 }
