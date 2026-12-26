@@ -1,0 +1,55 @@
+"""python3 monta.py 04  -> out/04.json (tempos) e out/04.wav (som)"""
+import sys,json,os,subprocess,wave,numpy as np
+import sons as Z
+from sons import S,add,pluck,mid,kick,snap,hat,whoosh,pop,bell,tt,CH
+K=sys.argv[1];R=json.load(open(f"roteiros/{K}.json"));os.makedirs("out",exist_ok=True)
+def audio(a,vel=1):
+    f=f"vo/{a}.mp3"
+    if not os.path.exists(f):return None
+    x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af",f"atempo={vel}","-ac","1","-ar",str(S),"-f","f32le","-"],capture_output=True).stdout,np.float32)
+    k=np.where(abs(x)>.012)[0];return x[:min(len(x),k[-1]+int(.12*S))]  # tira o silencio do fim
+F=[];falta=[];t=0;C=R["cenas"]+[dict(tipo="logo",bg="roxo",falas=[dict(arq="6",texto="")],atraso=.15,dur=3.0),dict(tipo="bio",bg="amarelo",falas=[dict(arq="7",texto="",mudo_legenda=1)],atraso=.15,dur=3.2)]
+for i,c in enumerate(C):
+    c["ini"]=t;q=t+c.get("atraso",.35)
+    for f in c["falas"]:
+        q+=f.get("gap",0);v=f.get("vel",1);x=audio(f["arq"],v)
+        if x is None:falta.append(f["arq"]);n=.5+len(f["texto"])*.062;ws=f["texto"].split();W=[[w,n*j/len(ws)] for j,w in enumerate(ws)]
+        else:n=len(x)/S;p=f"vo/{f['arq']}.json";W=[[w,s/v] for w,s in json.load(open(p))] if os.path.exists(p) else []
+        if f.get("card"):c["card"]=q
+        if f.get("trad"):c["tradt"]=q
+        # legenda so nas falas em portugues; a frase estrangeira ja esta no cartao
+        F.append(dict(t=q,dur=n,x=x,palavras=W,legenda=not(f.get("card") or f.get("mudo_legenda"))));q+=n
+    if "conta" in c:c["containi"]=q+.1;q+=.1+c["conta"]
+    t=c["ini"]+c["dur"] if "dur" in c else q+c.get("fim",.1)
+    c["fimabs"]=t
+for a,b in zip(F,F[1:]+[None]):
+    cena=next(c for c in C if c["ini"]<=a["t"]<c["fimabs"]);a["ate"]=min(cena["fimabs"],b["t"] if b else 1e9)
+D=round(t*30)/30;N=int(D*S);mus,fx,vo=(np.zeros(N) for _ in range(3))
+tr={"04":-2,"05":-5,"06":3}.get(K,0);B=.45;n=0;m=0
+while m<D-.75:
+    ch=CH[(n//8)%4];s=n%8
+    if s in(0,3,6):add(mus,m,pluck(mid(ch[0]-12+tr),.5),.5)
+    for j in([0,1,2],[3],[1,2],[2,3],[0,1,3],[2],[1,2,3],[3])[s]:add(mus,m+j*.008,pluck(mid(ch[j]+12+tr)),.17)
+    if s%4==0:add(mus,m,kick(),.55)
+    if s%4==2:add(mus,m,snap(),.22)
+    add(mus,m,hat(),.09 if s%2 else .05);n+=1;m=n*B/2
+for i,k in enumerate([72,76,79,84]):add(mus,D-.7+i*.05,pluck(mid(k+tr),.9),.25)
+for c in C:
+    if c["ini"]:add(fx,c["ini"]-.2,whoosh(),.5)
+    if "card" in c:add(fx,c["card"]-.05,pop(),.35)
+    if "tradt" in c:add(fx,c["tradt"],pop(),.3)
+    if "containi" in c:
+        for j in range(3):add(fx,c["containi"]+j*c["conta"]/3,bell(84,.25),.16)
+        add(fx,c["containi"]+c["conta"]-.05,bell(91,.8),.16)
+        i0,i1=int(c["containi"]*S),int((c["containi"]+c["conta"])*S);mus[i0:i1]*=.45
+    if c.get("tipo")=="logo":
+        add(fx,c["ini"]+.75,bell(91,1.6),.16);add(fx,c["ini"]+.85,bell(96,1.6),.12);add(fx,c["ini"]+1.5,pop(),.3)
+    if c.get("tipo")=="bio":add(fx,c["ini"]+.45,pop(),.4);add(fx,c["ini"]+1.8,bell(88,1.2),.12)
+for f in F:
+    x=f.pop("x")
+    if x is not None:add(vo,f["t"],x*.16/np.sqrt((x[abs(x)>.02]**2).mean()))
+e=np.convolve(abs(vo),np.ones(9600)/9600,"same");dk=np.clip(e/.04,0,1)
+y=np.tanh((vo+mus*.32*(1-.55*dk)+fx*.4*(1-.3*dk))*1.2);y[-int(.25*S):]*=np.linspace(1,0,int(.25*S))
+w=wave.open(f"out/{K}.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(S);w.writeframes((y/abs(y).max()*.95*32767).astype("<i2").tobytes())
+json.dump(dict(nome=R["nome"],coracoes=R.get("coracoes"),D=D,cenas=C,falas=F),open(f"out/{K}.json","w"),ensure_ascii=False)
+print(K,R["nome"],f"{D:.1f}s","FALTAM FALAS:" if falta else "ok",*sorted(set(falta)))

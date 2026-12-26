@@ -1,0 +1,76 @@
+{
+ "nome": "04_pizza_IT_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "menu",
+   "titulo": "Como pedir pizza<br>sem apontar?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "04_a",
+     "texto": "Como pedir uma pizza sem apontar?"
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*Vorrei* una pizza, per favore",
+   "trad": "Eu gostaria de uma pizza, por favor",
+   "falas": [
+    {
+     "arq": "04_it1",
+     "texto": "Vorrei una pizza, per favore.",
+     "card": 1
+    },
+    {
+     "arq": "04_pt",
+     "texto": "Eu gostaria de uma pizza, por favor!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Vorrei una pizza, per favore",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "04_it1",
+     "texto": "Vorrei una pizza, per favore.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.7
+  },
+  {
+   "bg": "amarelo",
+   "pose": "cafe",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*Vorrei* un caffè, per favore",
+   "trad": "Eu gostaria de um café, por favor",
+   "pergunta": "E pra pedir<br>um café?",
+   "falas": [
+    {
+     "arq": "04_q",
+     "texto": "E pra pedir um café?"
+    },
+    {
+     "arq": "04_it2",
+     "texto": "Vorrei un caffè, per favore.",
+     "card": 1,
+     "gap": 0.9
+    }
+   ],
+   "fim": 1.2
+  }
+ ]
+}

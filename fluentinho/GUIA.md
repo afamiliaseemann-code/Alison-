@@ -24,11 +24,16 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 - Fala pronta: `kit/vo/7.mp3` ("Conheça nossas páginas: link na bio!"). Cena pronta: bloco S7 de `kit/web/02_gift.html`.
 
 ## Kit (`kit/`)
-- `gerar.sh` refaz o Reel 02 em `kit/out/`. `web/02_gift.html` é a animação: `render(t)` desenha o instante t. Para um novo Reel, copiar o HTML e o script de som e trocar cenas, falas e tempos.
+- **Novo Reel:** criar `kit/roteiros/NN.json` (cenas, poses, frases, falas), pôr as falas em `kit/vo/NN_*.mp3` com os tempos das palavras em `.json` ao lado, e rodar `./video.sh NN`. Saem o MP4 e a capa em `kit/out/`. Os tempos seguem a duração das falas; assinatura e tela da bio entram sozinhas. `monta.py` avisa se faltar fala. Prévia: `node motor.js NN fotos 1 5 9`.
+- `gerar.sh` refaz só o Reel 02, que tem animação própria (`web/02_gift.html`).
 - `web/`: poses com fundo transparente: `wave` (acena), `avatar` (rosto), `thinknf` (pensando), `shock` (susto), `giftnf` (nervoso com caixa), mais `flag` (Alemanha) e `logo` (só sobre roxo #8824fc).
-- As outras poses (mala, café, pizza, boina, fones, coração, conta) estão na página 5 do PDF. Pedir o PDF de novo para recortá-las: ampliar com realesr-general-x4v3 e recortar com isnet-general-use.
+- Também: `menu` (susto com cardápio), `pizza`, `cafe`, `fones`, `coracao`, `boina` (com baguete). Falta recortar a mala (página 5 do PDF: ampliar com realesr-general-x4v3, recortar com isnet-general-use).
+
+## Fluxo combinado
+A pessoa não baixa nem reenvia áudios. Gerar as falas no ElevenLabs (uma por vez: muitas juntas são recusadas no plano gratuito), salvar no Google Drive em `Fluentinho/Áudios`, montar o vídeo direto e salvar MP4 e capa em `Fluentinho/Vídeos`.
 
 ## Roteiros
+Feitos: 04 Pizza, 05 Eu te amo, 06 Baguete (v01, cerca de 26 s cada).
 Feito: 02 Gift (v02, 22,8 s, com encerramento do link da bio). Estilo ainda sem aprovação explícita.
 
 - **01 Inglês na viagem, 16 s.** 0-4 Lingo corre com a mala: "Como pergunto onde fica o portão 12?" 4-11 placa e "Where's gate twelve?", pausa para repetir, tradução "Onde fica o portão 12?". 11-16 número 8: "E agora?" "Where's gate eight?"

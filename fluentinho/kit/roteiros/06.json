@@ -1,0 +1,78 @@
+{
+ "nome": "06_baguete_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "titulo": "Como pedir uma<br>baguete em francês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "06_a",
+     "texto": "Como pedir uma baguete em francês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "*Bonjour !* Une baguette, s’il vous plaît",
+   "trad": "Bom dia! Uma baguete, por favor",
+   "falas": [
+    {
+     "arq": "06_fr",
+     "texto": "Bonjour ! Une baguette, s'il vous plaît.",
+     "card": 1,
+     "vel": 0.8
+    },
+    {
+     "arq": "06_pt",
+     "texto": "Bom dia! Uma baguete, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Bonjour ! Une baguette, s’il vous plaît",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "06_fr",
+     "texto": "Bonjour ! Une baguette, s'il vous plaît.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.7
+  },
+  {
+   "bg": "amarelo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Merci !",
+   "grande": 1,
+   "trad": "Obrigado! / Obrigada!",
+   "pergunta": "E como<br>agradecer?",
+   "falas": [
+    {
+     "arq": "06_q",
+     "texto": "E como agradecer?"
+    },
+    {
+     "arq": "06_merci",
+     "texto": "Merci !",
+     "card": 1,
+     "gap": 0.9
+    }
+   ],
+   "fim": 1.3
+  }
+ ]
+}
