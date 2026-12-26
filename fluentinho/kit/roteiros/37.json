@@ -1,0 +1,78 @@
+{
+ "nome": "37_quiz-ringo_JA_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em japonês",
+   "frase": "Ringo",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "37_f1",
+     "texto": "Ringo",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "jp"
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Cérebro",
+    "Maçã",
+    "Óculos"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "37_op",
+     "texto": "Letra A: Cérebro. Letra B: Maçã. Ou letra C: Óculos?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Ringo",
+   "trad": "Maçã",
+   "falas": [
+    {
+     "arq": "37_f1",
+     "texto": "Ringo",
+     "card": 1
+    },
+    {
+     "arq": "37_t1",
+     "texto": "Maçã",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "nome": "75_quanto-custa_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "menu",
+   "titulo": "Como perguntar o<br>preço em espanhol?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "75_a",
+     "texto": "Como perguntar o preço em espanhol?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Cuánto cuesta?",
+   "trad": "Quanto custa?",
+   "falas": [
+    {
+     "arq": "75_f1",
+     "texto": "¿Cuánto cuesta?",
+     "card": 1
+    },
+    {
+     "arq": "75_t1",
+     "texto": "Quanto custa?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "¿Cuánto cuesta?",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "75_f1",
+     "texto": "¿Cuánto cuesta?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "menu",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Es muy caro.",
+   "trad": "É muito caro.",
+   "pergunta": "E se achar<br>caro?",
+   "falas": [
+    {
+     "arq": "75_q2",
+     "texto": "E se achar caro?"
+    },
+    {
+     "arq": "75_f2",
+     "texto": "Es muy caro.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "nome": "78_ate-logo_FR_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "boina",
+   "titulo": "Como se despedir<br>em francês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "78_a",
+     "texto": "Como se despedir em francês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "À bientôt !",
+   "trad": "Até logo!",
+   "falas": [
+    {
+     "arq": "78_f1",
+     "texto": "À bientôt !",
+     "card": 1
+    },
+    {
+     "arq": "78_t1",
+     "texto": "Até logo!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "À bientôt !",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "78_f1",
+     "texto": "À bientôt !",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "À demain !",
+   "trad": "Até amanhã!",
+   "pergunta": "E só até<br>amanhã?",
+   "falas": [
+    {
+     "arq": "78_q2",
+     "texto": "E só até amanhã?"
+    },
+    {
+     "arq": "78_f2",
+     "texto": "À demain !",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "nome": "51_quiz-kore-wa-nan-desu-ka_JA_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Kore wa nan desu ka?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "51_f1",
+     "texto": "Kore wa nan desu ka?",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Coreano",
+    "Chinês",
+    "Japonês"
+   ],
+   "resposta": 2,
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "51_op",
+     "texto": "Letra A: Coreano. Letra B: Chinês. Ou letra C: Japonês?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Kore wa nan desu ka?",
+   "trad": "O que é isto?",
+   "falas": [
+    {
+     "arq": "51_f1",
+     "texto": "Kore wa nan desu ka?",
+     "card": 1
+    },
+    {
+     "arq": "51_t1",
+     "texto": "O que é isto?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

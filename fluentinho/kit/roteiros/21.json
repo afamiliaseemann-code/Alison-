@@ -1,0 +1,76 @@
+{
+ "nome": "21_bom-dia_JA_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "cafe",
+   "titulo": "Bom dia em<br>japonês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "21_a",
+     "texto": "Bom dia em japonês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Ohayō!",
+   "trad": "Bom dia!",
+   "falas": [
+    {
+     "arq": "21_f1",
+     "texto": "Ohayō!",
+     "card": 1
+    },
+    {
+     "arq": "21_t1",
+     "texto": "Bom dia!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Ohayō!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "21_f1",
+     "texto": "Ohayō!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "cafe",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Ohayō gozaimasu!",
+   "trad": "Bom dia! (mais educado)",
+   "pergunta": "E se for seu<br>professor?",
+   "falas": [
+    {
+     "arq": "21_q2",
+     "texto": "E se for seu professor?"
+    },
+    {
+     "arq": "21_f2",
+     "texto": "Ohayō gozaimasu!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "nome": "79_que-horas-sao_IT_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Como perguntar as<br>horas em italiano?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "79_a",
+     "texto": "Como perguntar as horas em italiano?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Che ore sono?",
+   "trad": "Que horas são?",
+   "falas": [
+    {
+     "arq": "79_f1",
+     "texto": "Che ore sono?",
+     "card": 1
+    },
+    {
+     "arq": "79_t1",
+     "texto": "Que horas são?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Che ore sono?",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "79_f1",
+     "texto": "Che ore sono?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "A che ora apre?",
+   "trad": "A que horas abre?",
+   "pergunta": "E a que<br>horas abre?",
+   "falas": [
+    {
+     "arq": "79_q2",
+     "texto": "E a que horas abre?"
+    },
+    {
+     "arq": "79_f2",
+     "texto": "A che ora apre?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

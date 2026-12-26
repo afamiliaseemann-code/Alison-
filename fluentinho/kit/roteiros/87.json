@@ -1,0 +1,78 @@
+{
+ "nome": "87_quiz-das-ist-mir-wurst_DE_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em alemão",
+   "frase": "Das ist mir Wurst!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "87_f1",
+     "texto": "Das ist mir Wurst!",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "de"
+  },
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Quero salsicha!",
+    "Estou com fome!",
+    "Tanto faz!"
+   ],
+   "resposta": 2,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "87_op",
+     "texto": "Letra A: Quero salsicha. Letra B: Estou com fome. Ou letra C: Tanto faz?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Das ist mir Wurst!",
+   "trad": "Pra mim, tanto faz!",
+   "falas": [
+    {
+     "arq": "87_f1",
+     "texto": "Das ist mir Wurst!",
+     "card": 1
+    },
+    {
+     "arq": "87_t1",
+     "texto": "Pra mim, tanto faz!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

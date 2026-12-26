@@ -1,0 +1,76 @@
+{
+ "nome": "34_muito-obrigado_JA_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "titulo": "Como agradecer<br>em japonês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "34_a",
+     "texto": "Como agradecer em japonês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Arigatō gozaimasu!",
+   "trad": "Muito obrigado!",
+   "falas": [
+    {
+     "arq": "34_f1",
+     "texto": "Arigatō gozaimasu!",
+     "card": 1
+    },
+    {
+     "arq": "34_t1",
+     "texto": "Muito obrigado!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Arigatō gozaimasu!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "34_f1",
+     "texto": "Arigatō gozaimasu!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Arigatō!",
+   "trad": "Valeu!",
+   "pergunta": "E com os<br>amigos?",
+   "falas": [
+    {
+     "arq": "34_q2",
+     "texto": "E com os amigos?"
+    },
+    {
+     "arq": "34_f2",
+     "texto": "Arigatō!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

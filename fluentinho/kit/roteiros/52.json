@@ -1,0 +1,76 @@
+{
+ "nome": "52_sinto-sua-falta_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "Como dizer que<br>está com saudade?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "52_a",
+     "texto": "Como dizer que está com saudade?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Tu me manques.",
+   "trad": "Sinto sua falta.",
+   "falas": [
+    {
+     "arq": "52_f1",
+     "texto": "Tu me manques.",
+     "card": 1
+    },
+    {
+     "arq": "52_t1",
+     "texto": "Sinto sua falta.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Tu me manques.",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "52_f1",
+     "texto": "Tu me manques.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Bisous !",
+   "trad": "Beijos!",
+   "pergunta": "E pra mandar<br>beijos?",
+   "falas": [
+    {
+     "arq": "52_q2",
+     "texto": "E pra mandar beijos?"
+    },
+    {
+     "arq": "52_f2",
+     "texto": "Bisous !",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

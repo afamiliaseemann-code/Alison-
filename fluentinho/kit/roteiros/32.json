@@ -1,0 +1,78 @@
+{
+ "nome": "32_quiz-ich-drucke-dir-die-daumen_DE_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em alemão",
+   "frase": "Ich drücke dir die Daumen!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "32_f1",
+     "texto": "Ich drücke dir die Daumen!",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "de"
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Estou torcendo!",
+    "Me dá a mão!",
+    "Meu dedo dói!"
+   ],
+   "resposta": 0,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "32_op",
+     "texto": "Letra A: Estou torcendo. Letra B: Me dá a mão. Ou letra C: Meu dedo dói?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Ich drücke dir die Daumen!",
+   "trad": "Estou torcendo por você!",
+   "falas": [
+    {
+     "arq": "32_f1",
+     "texto": "Ich drücke dir die Daumen!",
+     "card": 1
+    },
+    {
+     "arq": "32_t1",
+     "texto": "Estou torcendo por você!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

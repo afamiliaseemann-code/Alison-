@@ -1,0 +1,76 @@
+{
+ "nome": "29_uma-mesa-pra-dois-por-favor_IT_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "menu",
+   "titulo": "Como pedir uma<br>mesa em italiano?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "29_a",
+     "texto": "Como pedir uma mesa em italiano?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Un tavolo per due, per favore.",
+   "trad": "Uma mesa pra dois, por favor.",
+   "falas": [
+    {
+     "arq": "29_f1",
+     "texto": "Un tavolo per due, per favore.",
+     "card": 1
+    },
+    {
+     "arq": "29_t1",
+     "texto": "Uma mesa pra dois, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Un tavolo per due, per favore.",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "29_f1",
+     "texto": "Un tavolo per due, per favore.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "menu",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Il menù, per favore.",
+   "trad": "O cardápio, por favor.",
+   "pergunta": "E pra ver o<br>cardápio?",
+   "falas": [
+    {
+     "arq": "29_q2",
+     "texto": "E pra ver o cardápio?"
+    },
+    {
+     "arq": "29_f2",
+     "texto": "Il menù, per favore.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

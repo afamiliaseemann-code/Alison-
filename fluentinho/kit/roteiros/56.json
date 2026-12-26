@@ -1,0 +1,76 @@
+{
+ "nome": "56_bom-apetite_DE_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pizza",
+   "titulo": "Como desejar bom<br>apetite em alemão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "56_a",
+     "texto": "Como desejar bom apetite em alemão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Guten Appetit!",
+   "trad": "Bom apetite!",
+   "falas": [
+    {
+     "arq": "56_f1",
+     "texto": "Guten Appetit!",
+     "card": 1
+    },
+    {
+     "arq": "56_t1",
+     "texto": "Bom apetite!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Guten Appetit!",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "56_f1",
+     "texto": "Guten Appetit!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "pizza",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Danke, gleichfalls!",
+   "trad": "Obrigado, igualmente!",
+   "pergunta": "E pra<br>responder?",
+   "falas": [
+    {
+     "arq": "56_q2",
+     "texto": "E pra responder?"
+    },
+    {
+     "arq": "56_f2",
+     "texto": "Danke, gleichfalls!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

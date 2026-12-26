@@ -1,0 +1,76 @@
+{
+ "nome": "104_eu-nao-entendi_IT_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "titulo": "Como dizer que não<br>entendeu em italiano?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "104_a",
+     "texto": "Como dizer que não entendeu em italiano?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Non ho capito.",
+   "trad": "Eu não entendi.",
+   "falas": [
+    {
+     "arq": "104_f1",
+     "texto": "Non ho capito.",
+     "card": 1
+    },
+    {
+     "arq": "104_t1",
+     "texto": "Eu não entendi.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Non ho capito.",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "104_f1",
+     "texto": "Non ho capito.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Può ripetere?",
+   "trad": "Você pode repetir?",
+   "pergunta": "E pra pedir<br>pra repetir?",
+   "falas": [
+    {
+     "arq": "104_q2",
+     "texto": "E pra pedir pra repetir?"
+    },
+    {
+     "arq": "104_f2",
+     "texto": "Può ripetere?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

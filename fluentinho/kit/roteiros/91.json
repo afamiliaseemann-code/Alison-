@@ -1,0 +1,76 @@
+{
+ "nome": "91_um-sorvete-de-chocolate-por-favor_IT_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "pizza",
+   "titulo": "Como pedir sorvete<br>em italiano?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "91_a",
+     "texto": "Como pedir sorvete em italiano?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Un gelato al cioccolato, per favore.",
+   "trad": "Um sorvete de chocolate, por favor.",
+   "falas": [
+    {
+     "arq": "91_f1",
+     "texto": "Un gelato al cioccolato, per favore.",
+     "card": 1
+    },
+    {
+     "arq": "91_t1",
+     "texto": "Um sorvete de chocolate, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Un gelato al cioccolato, per favore.",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "91_f1",
+     "texto": "Un gelato al cioccolato, per favore.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "È buonissimo!",
+   "trad": "Está uma delícia!",
+   "pergunta": "E pra<br>elogiar?",
+   "falas": [
+    {
+     "arq": "91_q2",
+     "texto": "E pra elogiar?"
+    },
+    {
+     "arq": "91_f2",
+     "texto": "È buonissimo!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "nome": "41_vamos-tomar-um-cafe_IT_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "cafe",
+   "titulo": "Como chamar alguém<br>pra um café?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "41_a",
+     "texto": "Como chamar alguém pra um café?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Andiamo a prendere un caffè?",
+   "trad": "Vamos tomar um café?",
+   "falas": [
+    {
+     "arq": "41_f1",
+     "texto": "Andiamo a prendere un caffè?",
+     "card": 1
+    },
+    {
+     "arq": "41_t1",
+     "texto": "Vamos tomar um café?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Andiamo a prendere un caffè?",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "41_f1",
+     "texto": "Andiamo a prendere un caffè?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "cafe",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Volentieri!",
+   "trad": "Com prazer!",
+   "pergunta": "E pra aceitar<br>o convite?",
+   "falas": [
+    {
+     "arq": "41_q2",
+     "texto": "E pra aceitar o convite?"
+    },
+    {
+     "arq": "41_f2",
+     "texto": "Volentieri!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

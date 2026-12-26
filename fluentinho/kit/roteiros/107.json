@@ -1,0 +1,85 @@
+{
+ "nome": "107_falso-amigo-cena_ES_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "pergunta": "Parece “cena”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "cena",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "107_a",
+     "texto": "Parece cena, mas não é!"
+    },
+    {
+     "arq": "107_f1",
+     "texto": "cena",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*cena*",
+   "grande": 1,
+   "trad": "jantar",
+   "falas": [
+    {
+     "arq": "107_s",
+     "texto": "Em espanhol, isso significa: jantar!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "pergunta": "E como se<br>diz “cena”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*escena*",
+   "grande": 1,
+   "trad": "cena",
+   "falas": [
+    {
+     "arq": "107_q2",
+     "texto": "E como se diz cena?"
+    },
+    {
+     "arq": "107_f2",
+     "texto": "escena",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "escena",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "107_f2",
+     "texto": "escena",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

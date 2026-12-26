@@ -1,0 +1,76 @@
+{
+ "nome": "64_uma-sobremesa-por-favor_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "titulo": "Como pedir sobremesa<br>em francês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "64_a",
+     "texto": "Como pedir sobremesa em francês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un dessert, s’il vous plaît.",
+   "trad": "Uma sobremesa, por favor.",
+   "falas": [
+    {
+     "arq": "64_f1",
+     "texto": "Un dessert, s'il vous plaît.",
+     "card": 1
+    },
+    {
+     "arq": "64_t1",
+     "texto": "Uma sobremesa, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Un dessert, s’il vous plaît.",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "64_f1",
+     "texto": "Un dessert, s'il vous plaît.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "C’est délicieux !",
+   "trad": "Está delicioso!",
+   "pergunta": "E pra<br>elogiar?",
+   "falas": [
+    {
+     "arq": "64_q2",
+     "texto": "E pra elogiar?"
+    },
+    {
+     "arq": "64_f2",
+     "texto": "C'est délicieux !",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

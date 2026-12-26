@@ -1,0 +1,76 @@
+{
+ "nome": "15_um-cafe-sem-acucar-por-favor_FR_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "cafe",
+   "titulo": "Café sem açúcar<br>em francês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "15_a",
+     "texto": "Café sem açúcar em francês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un café sans sucre, s’il vous plaît.",
+   "trad": "Um café sem açúcar, por favor.",
+   "falas": [
+    {
+     "arq": "15_f1",
+     "texto": "Un café sans sucre, s'il vous plaît.",
+     "card": 1
+    },
+    {
+     "arq": "15_t1",
+     "texto": "Um café sem açúcar, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Un café sans sucre, s’il vous plaît.",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "15_f1",
+     "texto": "Un café sans sucre, s'il vous plaît.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "cafe",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un café au lait, s’il vous plaît.",
+   "trad": "Um café com leite, por favor.",
+   "pergunta": "E com leite?",
+   "falas": [
+    {
+     "arq": "15_q2",
+     "texto": "E com leite?"
+    },
+    {
+     "arq": "15_f2",
+     "texto": "Un café au lait, s'il vous plaît.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

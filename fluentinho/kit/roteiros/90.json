@@ -1,0 +1,76 @@
+{
+ "nome": "90_perdao_FR_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "Esbarrou em<br>alguém em Paris?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "90_a",
+     "texto": "Esbarrou em alguém em Paris?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Pardon !",
+   "trad": "Perdão!",
+   "falas": [
+    {
+     "arq": "90_f1",
+     "texto": "Pardon !",
+     "card": 1
+    },
+    {
+     "arq": "90_t1",
+     "texto": "Perdão!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Pardon !",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "90_f1",
+     "texto": "Pardon !",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Excusez-moi !",
+   "trad": "Com licença!",
+   "pergunta": "E pra pedir<br>passagem?",
+   "falas": [
+    {
+     "arq": "90_q2",
+     "texto": "E pra pedir passagem?"
+    },
+    {
+     "arq": "90_f2",
+     "texto": "Excusez-moi !",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "nome": "70_prazer-em-conhecer_JA_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "titulo": "Conheceu alguém<br>no Japão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "70_a",
+     "texto": "Conheceu alguém no Japão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Hajimemashite!",
+   "trad": "Prazer em conhecer!",
+   "falas": [
+    {
+     "arq": "70_f1",
+     "texto": "Hajimemashite!",
+     "card": 1
+    },
+    {
+     "arq": "70_t1",
+     "texto": "Prazer em conhecer!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Hajimemashite!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "70_f1",
+     "texto": "Hajimemashite!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Yoroshiku onegai shimasu.",
+   "trad": "Conto com você!",
+   "pergunta": "E pra<br>completar?",
+   "falas": [
+    {
+     "arq": "70_q2",
+     "texto": "E pra completar?"
+    },
+    {
+     "arq": "70_f2",
+     "texto": "Yoroshiku onegai shimasu.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

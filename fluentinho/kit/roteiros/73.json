@@ -1,0 +1,116 @@
+{
+ "nome": "73_familia-5-idiomas_MULTI_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "“Família” em<br>5 idiomas",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "73_a",
+     "texto": "Como se diz família em cinco idiomas?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Family",
+   "grande": 1,
+   "n": 1,
+   "falas": [
+    {
+     "arq": "73_en",
+     "texto": "Family",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Familia",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "73_es",
+     "texto": "Familia",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Famille",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "73_fr",
+     "texto": "Famille",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Famiglia",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "73_it",
+     "texto": "Famiglia",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Familie",
+   "grande": 1,
+   "n": 5,
+   "falas": [
+    {
+     "arq": "73_de",
+     "texto": "Familie",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

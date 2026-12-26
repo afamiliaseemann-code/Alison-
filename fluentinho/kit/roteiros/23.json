@@ -1,0 +1,76 @@
+{
+ "nome": "23_podemos-dividir-a-conta_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "menu",
+   "titulo": "Como dividir a<br>conta em inglês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "23_a",
+     "texto": "Como dividir a conta em inglês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Can we split the bill?",
+   "trad": "Podemos dividir a conta?",
+   "falas": [
+    {
+     "arq": "23_f1",
+     "texto": "Can we split the bill?",
+     "card": 1
+    },
+    {
+     "arq": "23_t1",
+     "texto": "Podemos dividir a conta?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Can we split the bill?",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "23_f1",
+     "texto": "Can we split the bill?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "menu",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "The check, please.",
+   "trad": "A conta, por favor.",
+   "pergunta": "E pra pedir<br>a conta?",
+   "falas": [
+    {
+     "arq": "23_q2",
+     "texto": "E pra pedir a conta?"
+    },
+    {
+     "arq": "23_f2",
+     "texto": "The check, please.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

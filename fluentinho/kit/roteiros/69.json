@@ -1,0 +1,76 @@
+{
+ "nome": "69_ate-logo_DE_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "titulo": "Como se despedir<br>em alemão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "69_a",
+     "texto": "Como se despedir em alemão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Bis bald!",
+   "trad": "Até logo!",
+   "falas": [
+    {
+     "arq": "69_f1",
+     "texto": "Bis bald!",
+     "card": 1
+    },
+    {
+     "arq": "69_t1",
+     "texto": "Até logo!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Bis bald!",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "69_f1",
+     "texto": "Bis bald!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Bis morgen!",
+   "trad": "Até amanhã!",
+   "pergunta": "E só até<br>amanhã?",
+   "falas": [
+    {
+     "arq": "69_q2",
+     "texto": "E só até amanhã?"
+    },
+    {
+     "arq": "69_f2",
+     "texto": "Bis morgen!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

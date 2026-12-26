@@ -1,0 +1,76 @@
+{
+ "nome": "49_eu-tenho-uma-reserva_EN_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "mala",
+   "titulo": "Como chegar no hotel<br>falando inglês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "49_a",
+     "texto": "Como chegar no hotel falando inglês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "I have a reservation.",
+   "trad": "Eu tenho uma reserva.",
+   "falas": [
+    {
+     "arq": "49_f1",
+     "texto": "I have a reservation.",
+     "card": 1
+    },
+    {
+     "arq": "49_t1",
+     "texto": "Eu tenho uma reserva.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "I have a reservation.",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "49_f1",
+     "texto": "I have a reservation.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "mala",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "My room key, please.",
+   "trad": "A chave do quarto, por favor.",
+   "pergunta": "E pra pedir<br>a chave?",
+   "falas": [
+    {
+     "arq": "49_q2",
+     "texto": "E pra pedir a chave?"
+    },
+    {
+     "arq": "49_f2",
+     "texto": "My room key, please.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

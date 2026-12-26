@@ -1,0 +1,78 @@
+{
+ "nome": "68_quiz-it-s-raining-cats-and-dogs_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em inglês",
+   "frase": "It’s raining cats and dogs!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "68_f1",
+     "texto": "It's raining cats and dogs!",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "uk"
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Chove muito!",
+    "Olha os bichos!",
+    "Que bagunça!"
+   ],
+   "resposta": 0,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "68_op",
+     "texto": "Letra A: Chove muito. Letra B: Olha os bichos. Ou letra C: Que bagunça?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "It’s raining cats and dogs!",
+   "trad": "Está chovendo muito!",
+   "falas": [
+    {
+     "arq": "68_f1",
+     "texto": "It's raining cats and dogs!",
+     "card": 1
+    },
+    {
+     "arq": "68_t1",
+     "texto": "Está chovendo muito!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

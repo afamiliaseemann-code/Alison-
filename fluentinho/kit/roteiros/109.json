@@ -1,0 +1,76 @@
+{
+ "nome": "109_qual-e-a-senha-do-wi-fi_EN_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "titulo": "Como pedir a<br>senha do wi-fi?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "109_a",
+     "texto": "Como pedir a senha do wi-fi?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "What’s the wi-fi password?",
+   "trad": "Qual é a senha do wi-fi?",
+   "falas": [
+    {
+     "arq": "109_f1",
+     "texto": "What's the wi-fi password?",
+     "card": 1
+    },
+    {
+     "arq": "109_t1",
+     "texto": "Qual é a senha do wi-fi?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "repita": "What’s the wi-fi password?",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "109_f1",
+     "texto": "What's the wi-fi password?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Can I charge my phone?",
+   "trad": "Posso carregar meu celular?",
+   "pergunta": "E pra carregar<br>o celular?",
+   "falas": [
+    {
+     "arq": "109_q2",
+     "texto": "E pra carregar o celular?"
+    },
+    {
+     "arq": "109_f2",
+     "texto": "Can I charge my phone?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "nome": "55_quanto-custa_IT_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Como perguntar o<br>preço em italiano?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "55_a",
+     "texto": "Como perguntar o preço em italiano?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Quanto costa?",
+   "trad": "Quanto custa?",
+   "falas": [
+    {
+     "arq": "55_f1",
+     "texto": "Quanto costa?",
+     "card": 1
+    },
+    {
+     "arq": "55_t1",
+     "texto": "Quanto custa?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Quanto costa?",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "55_f1",
+     "texto": "Quanto costa?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Posso pagare con la carta?",
+   "trad": "Posso pagar com cartão?",
+   "pergunta": "E pra pagar<br>no cartão?",
+   "falas": [
+    {
+     "arq": "55_q2",
+     "texto": "E pra pagar no cartão?"
+    },
+    {
+     "arq": "55_f2",
+     "texto": "Posso pagare con la carta?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

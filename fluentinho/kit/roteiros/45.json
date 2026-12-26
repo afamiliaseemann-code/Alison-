@@ -1,0 +1,76 @@
+{
+ "nome": "45_com-licenca_JA_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "Como pedir licença<br>em japonês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "45_a",
+     "texto": "Como pedir licença em japonês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Sumimasen!",
+   "trad": "Com licença!",
+   "falas": [
+    {
+     "arq": "45_f1",
+     "texto": "Sumimasen!",
+     "card": 1
+    },
+    {
+     "arq": "45_t1",
+     "texto": "Com licença!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Sumimasen!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "45_f1",
+     "texto": "Sumimasen!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Gomen nasai!",
+   "trad": "Me desculpa!",
+   "pergunta": "E pra pedir<br>desculpa?",
+   "falas": [
+    {
+     "arq": "45_q2",
+     "texto": "E pra pedir desculpa?"
+    },
+    {
+     "arq": "45_f2",
+     "texto": "Gomen nasai!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "nome": "72_quiz-tengo-ganas-de-cafe_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "cafe",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em espanhol",
+   "frase": "Tengo ganas de café.",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "72_f1",
+     "texto": "Tengo ganas de café.",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "es"
+  },
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Ganhei um café",
+    "Quero um café",
+    "Acabou o café"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "72_op",
+     "texto": "Letra A: Ganhei um café. Letra B: Quero um café. Ou letra C: Acabou o café?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Tengo ganas de café.",
+   "trad": "Estou com vontade de café.",
+   "falas": [
+    {
+     "arq": "72_f1",
+     "texto": "Tengo ganas de café.",
+     "card": 1
+    },
+    {
+     "arq": "72_t1",
+     "texto": "Estou com vontade de café.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

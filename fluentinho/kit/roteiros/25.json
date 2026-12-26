@@ -1,0 +1,76 @@
+{
+ "nome": "25_onde-fica-a-saida_ES_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "mala",
+   "titulo": "Como achar a saída<br>em espanhol?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "25_a",
+     "texto": "Como achar a saída em espanhol?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Dónde está la salida?",
+   "trad": "Onde fica a saída?",
+   "falas": [
+    {
+     "arq": "25_f1",
+     "texto": "¿Dónde está la salida?",
+     "card": 1
+    },
+    {
+     "arq": "25_t1",
+     "texto": "Onde fica a saída?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "¿Dónde está la salida?",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "25_f1",
+     "texto": "¿Dónde está la salida?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "mala",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¿Dónde está la entrada?",
+   "trad": "Onde fica a entrada?",
+   "pergunta": "E a entrada?",
+   "falas": [
+    {
+     "arq": "25_q2",
+     "texto": "E a entrada?"
+    },
+    {
+     "arq": "25_f2",
+     "texto": "¿Dónde está la entrada?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

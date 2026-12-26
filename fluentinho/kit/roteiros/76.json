@@ -1,0 +1,78 @@
+{
+ "nome": "76_quiz-ca-marche_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em francês",
+   "frase": "Ça marche !",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "76_f1",
+     "texto": "Ça marche !",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "fr"
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Vamos andar!",
+    "Combinado!",
+    "Já é março!"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "76_op",
+     "texto": "Letra A: Vamos andar. Letra B: Combinado. Ou letra C: Já é março?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Ça marche !",
+   "trad": "Combinado!",
+   "falas": [
+    {
+     "arq": "76_f1",
+     "texto": "Ça marche !",
+     "card": 1
+    },
+    {
+     "arq": "76_t1",
+     "texto": "Combinado!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "nome": "65_falso-amigo-parents_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "pergunta": "Parece “parentes”,<br>mas não é!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "parents",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "65_a",
+     "texto": "Parece parentes, mas não é!"
+    },
+    {
+     "arq": "65_f1",
+     "texto": "parents",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*parents*",
+   "grande": 1,
+   "trad": "pais",
+   "falas": [
+    {
+     "arq": "65_s",
+     "texto": "Em inglês, isso significa: pais!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“parentes”?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*relatives*",
+   "grande": 1,
+   "trad": "parentes",
+   "falas": [
+    {
+     "arq": "65_q2",
+     "texto": "E como se diz parentes?"
+    },
+    {
+     "arq": "65_f2",
+     "texto": "relatives",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "relatives",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "65_f2",
+     "texto": "relatives",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

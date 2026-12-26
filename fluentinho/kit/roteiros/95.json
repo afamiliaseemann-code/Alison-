@@ -1,0 +1,85 @@
+{
+ "nome": "95_falso-amigo-borracha_ES_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "pergunta": "Parece “borracha”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "borracha",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "95_a",
+     "texto": "Parece borracha, mas não é!"
+    },
+    {
+     "arq": "95_f1",
+     "texto": "borracha",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*borracha*",
+   "grande": 1,
+   "trad": "bêbada",
+   "falas": [
+    {
+     "arq": "95_s",
+     "texto": "Em espanhol, isso significa: bêbada!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“borracha”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*goma de borrar*",
+   "grande": 1,
+   "trad": "borracha",
+   "falas": [
+    {
+     "arq": "95_q2",
+     "texto": "E como se diz borracha?"
+    },
+    {
+     "arq": "95_f2",
+     "texto": "goma de borrar",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "goma de borrar",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "95_f2",
+     "texto": "goma de borrar",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

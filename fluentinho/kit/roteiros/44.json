@@ -1,0 +1,76 @@
+{
+ "nome": "44_um-cafe-por-favor_DE_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "cafe",
+   "titulo": "Como pedir um<br>café em alemão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "44_a",
+     "texto": "Como pedir um café em alemão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Einen Kaffee, bitte.",
+   "trad": "Um café, por favor.",
+   "falas": [
+    {
+     "arq": "44_f1",
+     "texto": "Einen Kaffee, bitte.",
+     "card": 1
+    },
+    {
+     "arq": "44_t1",
+     "texto": "Um café, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "Einen Kaffee, bitte.",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "44_f1",
+     "texto": "Einen Kaffee, bitte.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "cafe",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Mit Milch, bitte.",
+   "trad": "Com leite, por favor.",
+   "pergunta": "E com leite?",
+   "falas": [
+    {
+     "arq": "44_q2",
+     "texto": "E com leite?"
+    },
+    {
+     "arq": "44_f2",
+     "texto": "Mit Milch, bitte.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -29,15 +29,26 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 - Quiz: `opcoes`, `resposta`, `conta` e `depois` (ver `roteiros/07.json`). Poses extras: `pensa` e `susto` (recortes justos de `thinknf` e `shock`).
 - `gerar.sh` refaz só o Reel 02, que tem animação própria (`web/02_gift.html`).
 - `web/`: poses com fundo transparente: `wave` (acena), `avatar` (rosto), `thinknf` (pensando), `shock` (susto), `giftnf` (nervoso com caixa), mais `flag` (Alemanha) e `logo` (só sobre roxo #8824fc).
-- Também: `menu` (susto com cardápio), `pizza`, `cafe`, `fones`, `coracao`, `boina` (com baguete). Falta recortar a mala (página 5 do PDF: ampliar com realesr-general-x4v3, recortar com isnet-general-use).
+- Também: `menu` (susto com cardápio), `pizza`, `cafe`, `fones`, `coracao`, `boina` (com baguete). Também `mala`.
 
 ## Fluxo combinado
 A pessoa não baixa nem reenvia áudios. Gerar as falas no ElevenLabs (uma por vez: muitas juntas são recusadas no plano gratuito), salvar no Google Drive em `Fluentinho/Áudios`, montar o vídeo direto e salvar MP4 e capa em `Fluentinho/Vídeos`.
 O envio ao Drive aceita até 7 MB por arquivo: mandar a versão leve do MP4 (`leve.sh`) e entregar a de qualidade máxima no chat. Enviar JPG e MP4 com `disableConversionToGoogleType`, senão a capa vira documento. Se o download do ElevenLabs falhar, usar os áudios que a pessoa puser em `Fluentinho/Áudios`.
 
+## Rotina diária (agendada, de madrugada)
+Três vídeos novos por dia, com capa, salvos no Drive. Sempre terminar os três e avisar. Sem repetir tema: a ordem está em `kit/plano.json` (100 temas, do 10 ao 109).
+1. `python3 dia.py proximos 3` escreve os roteiros e legendas e lista as falas que faltam (arquivo, voz, texto).
+2. Prioridade é a voz do ElevenLabs. `account_get_usage` e `python3 dia.py checar USADO LIMITE`: ao chegar em 75% não gastar mais créditos até renovar. A conta também é usada fora deste projeto. Gravar uma fala por vez, `generations_count` 1, flow `tk0jZXzlMCSU0NqTyYET`, e baixar com `baixa.py`.
+3. Se não der (75%, fila ocupada, erro), não insistir: `python3 voz.py NN NN NN` gera voz própria sem créditos (`./instala_voz.sh` uma vez por máquina). Um vídeo nunca mistura as duas vozes. Palavra solta em espanhol (falso amigo) pode sair ruim: conferir e, se preciso, falar com artigo ("el jarrón").
+4. `./video.sh NN 3`, `./confere.sh NN NN NN` (olhar `out/folha.png` e as transcrições), `./entrega.sh NN` e enviar ao Drive.
+5. `python3 dia.py feito NN`, commit e push na branch de trabalho.
+
+Pastas do Drive: Vídeos `1mHNa1zXCyrTodqSR3ThpvGSVoaVWUUD0`, Áudios `1WVT9zICPfdTghPGDL5dcsnUzm0UNKRrB`.
+Voz própria: Kokoro (português `pm_alex`) e Piper (alemão). São vozes livres parecidas em tom, não cópias das vozes do ElevenLabs.
+
 ## Roteiros
 Feitos: 04 Pizza, 05 Eu te amo, 06 Baguete (v01, cerca de 26 s cada), 07 Que língua é essa (v01, 28,4 s).
-Montados em `kit/roteiros/`, esperando vozes: 08 (faltam `08_es1`, `08_sig`, `08_use`, `08_es2`) e 09 (todas). Textos das falas no próprio roteiro. No 09 quem paga é "a amiga", com a voz da Bella.
+Feitos com voz própria: 08 Embarazada, 09 Quem paga, 10 Portão.
 Feito: 02 Gift (v02, 22,8 s, com encerramento do link da bio). Estilo ainda sem aprovação explícita.
 
 - **01 Inglês na viagem, 16 s.** 0-4 Lingo corre com a mala: "Como pergunto onde fica o portão 12?" 4-11 placa e "Where's gate twelve?", pausa para repetir, tradução "Onde fica o portão 12?". 11-16 número 8: "E agora?" "Where's gate eight?"

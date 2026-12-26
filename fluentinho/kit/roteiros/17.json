@@ -1,0 +1,78 @@
+{
+ "nome": "17_quiz-que-padre_ES_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em espanhol",
+   "frase": "¡Qué padre!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "17_f1",
+     "texto": "¡Qué padre!",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "es"
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Que pai!",
+    "Que padre!",
+    "Que legal!"
+   ],
+   "resposta": 2,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "17_op",
+     "texto": "Letra A: Que pai. Letra B: Que padre. Ou letra C: Que legal?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Qué padre!",
+   "trad": "Que legal! (no México)",
+   "falas": [
+    {
+     "arq": "17_f1",
+     "texto": "¡Qué padre!",
+     "card": 1
+    },
+    {
+     "arq": "17_t1",
+     "texto": "Que legal!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

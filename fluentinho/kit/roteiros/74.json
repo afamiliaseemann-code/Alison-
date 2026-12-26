@@ -1,0 +1,76 @@
+{
+ "nome": "74_pra-viagem-por-favor_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "cafe",
+   "titulo": "Como pedir pra<br>viagem em inglês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "74_a",
+     "texto": "Como pedir pra viagem em inglês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "To go, please.",
+   "trad": "Pra viagem, por favor.",
+   "falas": [
+    {
+     "arq": "74_f1",
+     "texto": "To go, please.",
+     "card": 1
+    },
+    {
+     "arq": "74_t1",
+     "texto": "Pra viagem, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "To go, please.",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "74_f1",
+     "texto": "To go, please.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "cafe",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "For here, please.",
+   "trad": "Pra comer aqui, por favor.",
+   "pergunta": "E pra comer<br>ali mesmo?",
+   "falas": [
+    {
+     "arq": "74_q2",
+     "texto": "E pra comer ali mesmo?"
+    },
+    {
+     "arq": "74_f2",
+     "texto": "For here, please.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

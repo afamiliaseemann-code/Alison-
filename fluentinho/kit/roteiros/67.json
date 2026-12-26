@@ -1,0 +1,76 @@
+{
+ "nome": "67_sinto-sua-falta_IT_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "Saudade em italiano?<br>Tem jeito!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "67_a",
+     "texto": "Saudade em italiano? Tem jeito!"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Mi manchi.",
+   "trad": "Sinto sua falta.",
+   "falas": [
+    {
+     "arq": "67_f1",
+     "texto": "Mi manchi.",
+     "card": 1
+    },
+    {
+     "arq": "67_t1",
+     "texto": "Sinto sua falta.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Mi manchi.",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "67_f1",
+     "texto": "Mi manchi.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Un abbraccio!",
+   "trad": "Um abraço!",
+   "pergunta": "E pra mandar<br>um abraço?",
+   "falas": [
+    {
+     "arq": "67_q2",
+     "texto": "E pra mandar um abraço?"
+    },
+    {
+     "arq": "67_f2",
+     "texto": "Un abbraccio!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

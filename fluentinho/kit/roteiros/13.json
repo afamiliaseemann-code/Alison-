@@ -1,0 +1,76 @@
+{
+ "nome": "13_a-conta-por-favor_ES_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "menu",
+   "titulo": "Como pedir a conta<br>em espanhol?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "13_a",
+     "texto": "Como pedir a conta em espanhol?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "La cuenta, por favor.",
+   "trad": "A conta, por favor.",
+   "falas": [
+    {
+     "arq": "13_f1",
+     "texto": "La cuenta, por favor.",
+     "card": 1
+    },
+    {
+     "arq": "13_t1",
+     "texto": "A conta, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "La cuenta, por favor.",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "13_f1",
+     "texto": "La cuenta, por favor.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "menu",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Creo que hay un error.",
+   "trad": "Acho que tem um erro.",
+   "pergunta": "E se estiver<br>errada?",
+   "falas": [
+    {
+     "arq": "13_q2",
+     "texto": "E se estiver errada?"
+    },
+    {
+     "arq": "13_f2",
+     "texto": "Creo que hay un error.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

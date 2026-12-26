@@ -1,0 +1,78 @@
+{
+ "nome": "82_quiz-non-vedo-l-ora_IT_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em italiano",
+   "frase": "Non vedo l’ora!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "82_f1",
+     "texto": "Non vedo l'ora!",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "it"
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Que horas são?",
+    "Mal posso esperar!",
+    "Não vejo nada!"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "82_op",
+     "texto": "Letra A: Que horas são. Letra B: Mal posso esperar. Ou letra C: Não vejo nada?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Non vedo l’ora!",
+   "trad": "Mal posso esperar!",
+   "falas": [
+    {
+     "arq": "82_f1",
+     "texto": "Non vedo l'ora!",
+     "card": 1
+    },
+    {
+     "arq": "82_t1",
+     "texto": "Mal posso esperar!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

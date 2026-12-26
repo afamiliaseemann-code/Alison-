@@ -1,0 +1,116 @@
+{
+ "nome": "20_agua-5-idiomas_MULTI_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "cafe",
+   "titulo": "“Água” em<br>5 idiomas",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "20_a",
+     "texto": "Como se diz água em cinco idiomas?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Water",
+   "grande": 1,
+   "n": 1,
+   "falas": [
+    {
+     "arq": "20_en",
+     "texto": "Water",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Agua",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "20_es",
+     "texto": "Agua",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Eau",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "20_fr",
+     "texto": "Eau",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Acqua",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "20_it",
+     "texto": "Acqua",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Wasser",
+   "grande": 1,
+   "n": 5,
+   "falas": [
+    {
+     "arq": "20_de",
+     "texto": "Wasser",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

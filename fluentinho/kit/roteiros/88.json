@@ -1,0 +1,76 @@
+{
+ "nome": "88_uma-garrafa-de-agua-por-favor_ES_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "cafe",
+   "titulo": "Como pedir água<br>em espanhol?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "88_a",
+     "texto": "Como pedir água em espanhol?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Una botella de agua, por favor.",
+   "trad": "Uma garrafa de água, por favor.",
+   "falas": [
+    {
+     "arq": "88_f1",
+     "texto": "Una botella de agua, por favor.",
+     "card": 1
+    },
+    {
+     "arq": "88_t1",
+     "texto": "Uma garrafa de água, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Una botella de agua, por favor.",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "88_f1",
+     "texto": "Una botella de agua, por favor.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "cafe",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Sin gas, por favor.",
+   "trad": "Sem gás, por favor.",
+   "pergunta": "E sem gás?",
+   "falas": [
+    {
+     "arq": "88_q2",
+     "texto": "E sem gás?"
+    },
+    {
+     "arq": "88_f2",
+     "texto": "Sin gas, por favor.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

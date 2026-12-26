@@ -1,0 +1,76 @@
+{
+ "nome": "35_um-lugar-na-janela-por-favor_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "mala",
+   "titulo": "Janela ou corredor<br>no avião?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "35_a",
+     "texto": "Janela ou corredor no avião?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "A window seat, please.",
+   "trad": "Um lugar na janela, por favor.",
+   "falas": [
+    {
+     "arq": "35_f1",
+     "texto": "A window seat, please.",
+     "card": 1
+    },
+    {
+     "arq": "35_t1",
+     "texto": "Um lugar na janela, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "A window seat, please.",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "35_f1",
+     "texto": "A window seat, please.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "mala",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "An aisle seat, please.",
+   "trad": "Um lugar no corredor, por favor.",
+   "pergunta": "E se quiser<br>corredor?",
+   "falas": [
+    {
+     "arq": "35_q2",
+     "texto": "E se quiser corredor?"
+    },
+    {
+     "arq": "35_f2",
+     "texto": "An aisle seat, please.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

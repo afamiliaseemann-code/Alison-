@@ -1,0 +1,85 @@
+{
+ "nome": "42_falso-amigo-exquisito_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "Parece “esquisito”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "exquisito",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "42_a",
+     "texto": "Parece esquisito, mas não é!"
+    },
+    {
+     "arq": "42_f1",
+     "texto": "exquisito",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*exquisito*",
+   "grande": 1,
+   "trad": "delicioso",
+   "falas": [
+    {
+     "arq": "42_s",
+     "texto": "Em espanhol, isso significa: delicioso!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“esquisito”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*raro*",
+   "grande": 1,
+   "trad": "esquisito",
+   "falas": [
+    {
+     "arq": "42_q2",
+     "texto": "E como se diz esquisito?"
+    },
+    {
+     "arq": "42_f2",
+     "texto": "raro",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "raro",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "42_f2",
+     "texto": "raro",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

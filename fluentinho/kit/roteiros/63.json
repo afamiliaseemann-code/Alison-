@@ -1,0 +1,76 @@
+{
+ "nome": "63_um-momento-por-favor_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "titulo": "Como pedir um<br>momento em espanhol?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "63_a",
+     "texto": "Como pedir um momento em espanhol?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Un momento, por favor.",
+   "trad": "Um momento, por favor.",
+   "falas": [
+    {
+     "arq": "63_f1",
+     "texto": "Un momento, por favor.",
+     "card": 1
+    },
+    {
+     "arq": "63_t1",
+     "texto": "Um momento, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Un momento, por favor.",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "63_f1",
+     "texto": "Un momento, por favor.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Ya voy!",
+   "trad": "Já vou!",
+   "pergunta": "E pra dizer<br>já vou?",
+   "falas": [
+    {
+     "arq": "63_q2",
+     "texto": "E pra dizer já vou?"
+    },
+    {
+     "arq": "63_f2",
+     "texto": "¡Ya voy!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "nome": "84_obrigado-por-esta-comida_JA_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "titulo": "O que o japonês diz<br>antes de comer?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "84_a",
+     "texto": "O que o japonês diz antes de comer?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Itadakimasu!",
+   "trad": "Obrigado por esta comida!",
+   "falas": [
+    {
+     "arq": "84_f1",
+     "texto": "Itadakimasu!",
+     "card": 1
+    },
+    {
+     "arq": "84_t1",
+     "texto": "Obrigado por esta comida!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "Itadakimasu!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "84_f1",
+     "texto": "Itadakimasu!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Gochisōsama deshita!",
+   "trad": "Obrigado, estava ótimo!",
+   "pergunta": "E depois<br>de comer?",
+   "falas": [
+    {
+     "arq": "84_q2",
+     "texto": "E depois de comer?"
+    },
+    {
+     "arq": "84_f2",
+     "texto": "Gochisōsama deshita!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

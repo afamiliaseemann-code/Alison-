@@ -82,10 +82,11 @@
    "falas": [
     {
      "arq": "09_fim",
-     "texto": "Oba! Então eu quero sobremesa!"
+     "texto": "Oba, então eu quero sobremesa!"
     }
    ],
    "fim": 0.5
   }
- ]
+ ],
+ "voz": "propria"
 }

@@ -1,0 +1,78 @@
+{
+ "nome": "22_quiz-c-est-pas-grave_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em francês",
+   "frase": "C’est pas grave !",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "22_f1",
+     "texto": "C'est pas grave !",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "fr"
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Que grave!",
+    "Sem problema!",
+    "É proibido!"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "22_op",
+     "texto": "Letra A: Que grave. Letra B: Sem problema. Ou letra C: É proibido?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "C’est pas grave !",
+   "trad": "Não tem problema!",
+   "falas": [
+    {
+     "arq": "22_f1",
+     "texto": "C'est pas grave !",
+     "card": 1
+    },
+    {
+     "arq": "22_t1",
+     "texto": "Não tem problema!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

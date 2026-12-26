@@ -1,0 +1,77 @@
+{
+ "nome": "10_onde-fica-o-portao-12_EN_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "mala",
+   "titulo": "Como perguntar<br>onde é o portão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "10_a",
+     "texto": "Como perguntar onde é o portão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Where’s gate twelve?",
+   "trad": "Onde fica o portão 12?",
+   "falas": [
+    {
+     "arq": "10_f1",
+     "texto": "Where's gate twelve?",
+     "card": 1
+    },
+    {
+     "arq": "10_t1",
+     "texto": "Onde fica o portão 12?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Where’s gate twelve?",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "10_f1",
+     "texto": "Where's gate twelve?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "mala",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Where’s the restroom?",
+   "trad": "Onde fica o banheiro?",
+   "pergunta": "E o<br>banheiro?",
+   "falas": [
+    {
+     "arq": "10_q2",
+     "texto": "E o banheiro?"
+    },
+    {
+     "arq": "10_f2",
+     "texto": "Where's the restroom?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ],
+ "voz": "propria"
+}

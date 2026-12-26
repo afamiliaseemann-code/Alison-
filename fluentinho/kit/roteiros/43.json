@@ -1,0 +1,77 @@
+{
+ "nome": "43_quiz-buongiorno-come-stai_IT_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Buongiorno! Come stai?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "43_f1",
+     "texto": "Buongiorno! Come stai?",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Espanhol",
+    "Italiano",
+    "Francês"
+   ],
+   "resposta": 1,
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "43_op",
+     "texto": "Letra A: Espanhol. Letra B: Italiano. Ou letra C: Francês?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Buongiorno! Come stai?",
+   "trad": "Bom dia! Como você está?",
+   "falas": [
+    {
+     "arq": "43_f1",
+     "texto": "Buongiorno! Come stai?",
+     "card": 1
+    },
+    {
+     "arq": "43_t1",
+     "texto": "Bom dia! Como você está?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

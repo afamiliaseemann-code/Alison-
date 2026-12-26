@@ -1,0 +1,76 @@
+{
+ "nome": "16_um-copo-de-agua-por-favor_IT_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "pizza",
+   "titulo": "Como pedir água<br>em italiano?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "16_a",
+     "texto": "Como pedir água em italiano?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Un bicchiere d’acqua, per favore.",
+   "trad": "Um copo de água, por favor.",
+   "falas": [
+    {
+     "arq": "16_f1",
+     "texto": "Un bicchiere d'acqua, per favore.",
+     "card": 1
+    },
+    {
+     "arq": "16_t1",
+     "texto": "Um copo de água, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Un bicchiere d’acqua, per favore.",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "16_f1",
+     "texto": "Un bicchiere d'acqua, per favore.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Acqua frizzante, per favore.",
+   "trad": "Água com gás, por favor.",
+   "pergunta": "E com gás?",
+   "falas": [
+    {
+     "arq": "16_q2",
+     "texto": "E com gás?"
+    },
+    {
+     "arq": "16_f2",
+     "texto": "Acqua frizzante, per favore.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

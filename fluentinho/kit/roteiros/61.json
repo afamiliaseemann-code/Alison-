@@ -1,0 +1,76 @@
+{
+ "nome": "61_desculpa-nao-vou-conseguir-ir_EN_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "titulo": "Como recusar um<br>convite em inglês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "61_a",
+     "texto": "Como recusar um convite em inglês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Sorry, I can’t make it.",
+   "trad": "Desculpa, não vou conseguir ir.",
+   "falas": [
+    {
+     "arq": "61_f1",
+     "texto": "Sorry, I can't make it.",
+     "card": 1
+    },
+    {
+     "arq": "61_t1",
+     "texto": "Desculpa, não vou conseguir ir.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Sorry, I can’t make it.",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "61_f1",
+     "texto": "Sorry, I can't make it.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Maybe next time!",
+   "trad": "Quem sabe na próxima!",
+   "pergunta": "E pra deixar<br>pra depois?",
+   "falas": [
+    {
+     "arq": "61_q2",
+     "texto": "E pra deixar pra depois?"
+    },
+    {
+     "arq": "61_f2",
+     "texto": "Maybe next time!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

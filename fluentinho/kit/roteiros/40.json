@@ -1,0 +1,76 @@
+{
+ "nome": "40_uma-passagem-pra-paris-por-favor_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "mala",
+   "titulo": "Como comprar<br>passagem em francês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "40_a",
+     "texto": "Como comprar passagem em francês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un billet pour Paris, s’il vous plaît.",
+   "trad": "Uma passagem pra Paris, por favor.",
+   "falas": [
+    {
+     "arq": "40_f1",
+     "texto": "Un billet pour Paris, s'il vous plaît.",
+     "card": 1
+    },
+    {
+     "arq": "40_t1",
+     "texto": "Uma passagem pra Paris, por favor.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Un billet pour Paris, s’il vous plaît.",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "40_f1",
+     "texto": "Un billet pour Paris, s'il vous plaît.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "mala",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Un aller-retour, s’il vous plaît.",
+   "trad": "Ida e volta, por favor.",
+   "pergunta": "E ida e<br>volta?",
+   "falas": [
+    {
+     "arq": "40_q2",
+     "texto": "E ida e volta?"
+    },
+    {
+     "arq": "40_f2",
+     "texto": "Un aller-retour, s'il vous plaît.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "nome": "108_quiz-i-m-under-the-weather_EN_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em inglês",
+   "frase": "I’m under the weather.",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "108_f1",
+     "texto": "I'm under the weather.",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "uk"
+  },
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Estou doente",
+    "Está chovendo",
+    "Estou com frio"
+   ],
+   "resposta": 0,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "108_op",
+     "texto": "Letra A: Estou doente. Letra B: Está chovendo. Ou letra C: Estou com frio?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "I’m under the weather.",
+   "trad": "Não estou me sentindo bem.",
+   "falas": [
+    {
+     "arq": "108_f1",
+     "texto": "I'm under the weather.",
+     "card": 1
+    },
+    {
+     "arq": "108_t1",
+     "texto": "Não estou me sentindo bem.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "nome": "11_quiz-break-a-leg_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "pergunta": "O que isso<br>quer dizer?",
+   "idioma": "em inglês",
+   "frase": "Break a leg!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "ab_significa",
+     "texto": "O que isso quer dizer?"
+    },
+    {
+     "arq": "11_f1",
+     "texto": "Break a leg!",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5,
+   "flag": "uk"
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "O que quer dizer?",
+   "opcoes": [
+    "Quebre a perna!",
+    "Boa sorte!",
+    "Corre!"
+   ],
+   "resposta": 1,
+   "flag": null,
+   "falas": [
+    {
+     "arq": "11_op",
+     "texto": "Letra A: Quebre a perna. Letra B: Boa sorte. Ou letra C: Corre?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_B",
+     "texto": "Resposta: letra B!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Break a leg!",
+   "trad": "Boa sorte!",
+   "falas": [
+    {
+     "arq": "11_f1",
+     "texto": "Break a leg!",
+     "card": 1
+    },
+    {
+     "arq": "11_t1",
+     "texto": "Boa sorte!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

@@ -1,0 +1,1653 @@
+[
+{
+"n": "08",
+"tema": "embarazada",
+"idioma": "ES",
+"feito": "2026-12-26"
+},
+{
+"n": "09",
+"tema": "quem-paga",
+"idioma": "EN",
+"feito": "2026-12-26"
+},
+{
+"n": "10",
+"tema": "onde-fica-o-portao-12",
+"idioma": "EN",
+"feito": "2026-12-26",
+"dados": [
+"F",
+"en",
+"mala",
+"Como perguntar onde é o portão?",
+"Where's gate twelve?",
+"Onde fica o portão 12?",
+"E o banheiro?",
+"Where's the restroom?",
+"Onde fica o banheiro?"
+]
+},
+{
+"n": "11",
+"tema": "quiz-break-a-leg",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"Q",
+"en",
+"susto",
+"S",
+"Break a leg!",
+"Boa sorte!",
+"Quebre a perna!",
+"Boa sorte!",
+"Corre!",
+"B"
+]
+},
+{
+"n": "12",
+"tema": "falso-amigo-vaso",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"vaso",
+"vaso",
+"copo",
+"jarrón"
+]
+},
+{
+"n": "13",
+"tema": "a-conta-por-favor",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"menu",
+"Como pedir a conta em espanhol?",
+"La cuenta, por favor.",
+"A conta, por favor.",
+"E se estiver errada?",
+"Creo que hay un error.",
+"Acho que tem um erro."
+]
+},
+{
+"n": "14",
+"tema": "obrigado-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"obrigado",
+"Thank you!",
+"¡Gracias!",
+"Merci !",
+"Grazie!",
+"Danke!"
+]
+},
+{
+"n": "15",
+"tema": "um-cafe-sem-acucar-por-favor",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"cafe",
+"Café sem açúcar em francês?",
+"Un café sans sucre, s'il vous plaît.",
+"Um café sem açúcar, por favor.",
+"E com leite?",
+"Un café au lait, s'il vous plaît.",
+"Um café com leite, por favor."
+]
+},
+{
+"n": "16",
+"tema": "um-copo-de-agua-por-favor",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"pizza",
+"Como pedir água em italiano?",
+"Un bicchiere d'acqua, per favore.",
+"Um copo de água, por favor.",
+"E com gás?",
+"Acqua frizzante, per favore.",
+"Água com gás, por favor."
+]
+},
+{
+"n": "17",
+"tema": "quiz-que-padre",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"Q",
+"es",
+"susto",
+"S",
+"¡Qué padre!",
+"Que legal! (no México)",
+"Que pai!",
+"Que padre!",
+"Que legal!",
+"C"
+]
+},
+{
+"n": "18",
+"tema": "falso-amigo-pretend",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"V",
+"en",
+"pretend",
+"pretender",
+"fingir",
+"intend"
+]
+},
+{
+"n": "19",
+"tema": "voce-pode-me-ajudar",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"mala",
+"Como pedir ajuda em alemão?",
+"Können Sie mir helfen?",
+"Você pode me ajudar?",
+"E pra agradecer muito?",
+"Vielen Dank!",
+"Muito obrigado(a)!"
+]
+},
+{
+"n": "20",
+"tema": "agua-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"água",
+"Water",
+"Agua",
+"Eau",
+"Acqua",
+"Wasser"
+]
+},
+{
+"n": "21",
+"tema": "bom-dia",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"F",
+"ja",
+"cafe",
+"Bom dia em japonês?",
+"Ohayō!~おはよう！",
+"Bom dia!",
+"E se for seu professor?",
+"Ohayō gozaimasu!~おはようございます！",
+"Bom dia! (mais educado)"
+]
+},
+{
+"n": "22",
+"tema": "quiz-c-est-pas-grave",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"Q",
+"fr",
+"susto",
+"S",
+"C'est pas grave !",
+"Não tem problema!",
+"Que grave!",
+"Sem problema!",
+"É proibido!",
+"B"
+]
+},
+{
+"n": "23",
+"tema": "podemos-dividir-a-conta",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"menu",
+"Como dividir a conta em inglês?",
+"Can we split the bill?",
+"Podemos dividir a conta?",
+"E pra pedir a conta?",
+"The check, please.",
+"A conta, por favor."
+]
+},
+{
+"n": "24",
+"tema": "falso-amigo-burro",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"V",
+"it",
+"burro",
+"burro",
+"manteiga",
+"asino"
+]
+},
+{
+"n": "25",
+"tema": "onde-fica-a-saida",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"mala",
+"Como achar a saída em espanhol?",
+"¿Dónde está la salida?",
+"Onde fica a saída?",
+"E a entrada?",
+"¿Dónde está la entrada?",
+"Onde fica a entrada?"
+]
+},
+{
+"n": "26",
+"tema": "bom-dia-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"bom dia",
+"Good morning!",
+"¡Buenos días!",
+"Bonjour !",
+"Buongiorno!",
+"Guten Morgen!"
+]
+},
+{
+"n": "27",
+"tema": "quiz-in-bocca-al-lupo",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"Q",
+"it",
+"susto",
+"S",
+"In bocca al lupo!",
+"Boa sorte!",
+"Olha o lobo!",
+"Fecha a boca!",
+"Boa sorte!",
+"C"
+]
+},
+{
+"n": "28",
+"tema": "voce-pode-repetir",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"fones",
+"E se você não entender o francês?",
+"Vous pouvez répéter ?",
+"Você pode repetir?",
+"E mais devagar?",
+"Plus lentement, s'il vous plaît.",
+"Mais devagar, por favor."
+]
+},
+{
+"n": "29",
+"tema": "uma-mesa-pra-dois-por-favor",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"menu",
+"Como pedir uma mesa em italiano?",
+"Un tavolo per due, per favore.",
+"Uma mesa pra dois, por favor.",
+"E pra ver o cardápio?",
+"Il menù, per favore.",
+"O cardápio, por favor."
+]
+},
+{
+"n": "30",
+"tema": "falso-amigo-entendre",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"V",
+"fr",
+"entendre",
+"entender",
+"ouvir",
+"comprendre"
+]
+},
+{
+"n": "31",
+"tema": "onde-fica-a-estacao",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"mala",
+"Como achar a estação em alemão?",
+"Wo ist der Bahnhof?",
+"Onde fica a estação?",
+"E o aeroporto?",
+"Wo ist der Flughafen?",
+"Onde fica o aeroporto?"
+]
+},
+{
+"n": "32",
+"tema": "quiz-ich-drucke-dir-die-daumen",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"Q",
+"de",
+"pensa",
+"S",
+"Ich drücke dir die Daumen!",
+"Estou torcendo por você!",
+"Estou torcendo!",
+"Me dá a mão!",
+"Meu dedo dói!",
+"A"
+]
+},
+{
+"n": "33",
+"tema": "boa-noite-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"boa noite",
+"Good night!",
+"¡Buenas noches!",
+"Bonne nuit !",
+"Buonanotte!",
+"Gute Nacht!"
+]
+},
+{
+"n": "34",
+"tema": "muito-obrigado",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"F",
+"ja",
+"wave",
+"Como agradecer em japonês?",
+"Arigatō gozaimasu!~ありがとうございます！",
+"Muito obrigado!",
+"E com os amigos?",
+"Arigatō!~ありがとう！",
+"Valeu!"
+]
+},
+{
+"n": "35",
+"tema": "um-lugar-na-janela-por-favor",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"mala",
+"Janela ou corredor no avião?",
+"A window seat, please.",
+"Um lugar na janela, por favor.",
+"E se quiser corredor?",
+"An aisle seat, please.",
+"Um lugar no corredor, por favor."
+]
+},
+{
+"n": "36",
+"tema": "falso-amigo-rat",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"V",
+"de",
+"Rat",
+"rato",
+"conselho",
+"Ratte"
+]
+},
+{
+"n": "37",
+"tema": "quiz-ringo",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"Q",
+"ja",
+"pensa",
+"S",
+"Ringo~りんご",
+"Maçã",
+"Cérebro",
+"Maçã",
+"Óculos",
+"B"
+]
+},
+{
+"n": "38",
+"tema": "voce-tem-um-tamanho-maior",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"pensa",
+"Como pedir um tamanho maior?",
+"¿Tiene una talla más grande?",
+"Você tem um tamanho maior?",
+"E um menor?",
+"¿Tiene una talla más pequeña?",
+"Você tem um tamanho menor?"
+]
+},
+{
+"n": "39",
+"tema": "por-favor-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"por favor",
+"Please",
+"Por favor",
+"S'il vous plaît",
+"Per favore",
+"Bitte"
+]
+},
+{
+"n": "40",
+"tema": "uma-passagem-pra-paris-por-favor",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"mala",
+"Como comprar passagem em francês?",
+"Un billet pour Paris, s'il vous plaît.",
+"Uma passagem pra Paris, por favor.",
+"E ida e volta?",
+"Un aller-retour, s'il vous plaît.",
+"Ida e volta, por favor."
+]
+},
+{
+"n": "41",
+"tema": "vamos-tomar-um-cafe",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"cafe",
+"Como chamar alguém pra um café?",
+"Andiamo a prendere un caffè?",
+"Vamos tomar um café?",
+"E pra aceitar o convite?",
+"Volentieri!",
+"Com prazer!"
+]
+},
+{
+"n": "42",
+"tema": "falso-amigo-exquisito",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"exquisito",
+"esquisito",
+"delicioso",
+"raro"
+]
+},
+{
+"n": "43",
+"tema": "quiz-buongiorno-come-stai",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"Q",
+"it",
+"fones",
+"L",
+"Buongiorno! Come stai?",
+"Bom dia! Como você está?",
+"Espanhol",
+"Italiano",
+"Francês",
+"B"
+]
+},
+{
+"n": "44",
+"tema": "um-cafe-por-favor",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"cafe",
+"Como pedir um café em alemão?",
+"Einen Kaffee, bitte.",
+"Um café, por favor.",
+"E com leite?",
+"Mit Milch, bitte.",
+"Com leite, por favor."
+]
+},
+{
+"n": "45",
+"tema": "com-licenca",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"F",
+"ja",
+"susto",
+"Como pedir licença em japonês?",
+"Sumimasen!~すみません！",
+"Com licença!",
+"E pra pedir desculpa?",
+"Gomen nasai!~ごめんなさい！",
+"Me desculpa!"
+]
+},
+{
+"n": "46",
+"tema": "desculpa-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"desculpa",
+"Sorry!",
+"¡Perdón!",
+"Pardon !",
+"Scusa!",
+"Entschuldigung!"
+]
+},
+{
+"n": "47",
+"tema": "quiz-bonne-nuit-a-demain",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"Q",
+"fr",
+"fones",
+"L",
+"Bonne nuit, à demain !",
+"Boa noite, até amanhã!",
+"Francês",
+"Italiano",
+"Alemão",
+"A"
+]
+},
+{
+"n": "48",
+"tema": "falso-amigo-push",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"V",
+"en",
+"push",
+"puxe",
+"empurre",
+"pull"
+]
+},
+{
+"n": "49",
+"tema": "eu-tenho-uma-reserva",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"mala",
+"Como chegar no hotel falando inglês?",
+"I have a reservation.",
+"Eu tenho uma reserva.",
+"E pra pedir a chave?",
+"My room key, please.",
+"A chave do quarto, por favor."
+]
+},
+{
+"n": "50",
+"tema": "a-gente-se-ve-as-oito",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"wave",
+"Como combinar um horário?",
+"¿Nos vemos a las ocho?",
+"A gente se vê às oito?",
+"E pra dizer combinado?",
+"¡De acuerdo!",
+"Combinado!"
+]
+},
+{
+"n": "51",
+"tema": "quiz-kore-wa-nan-desu-ka",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"Q",
+"ja",
+"fones",
+"L",
+"Kore wa nan desu ka?~これは何ですか？",
+"O que é isto?",
+"Coreano",
+"Chinês",
+"Japonês",
+"C"
+]
+},
+{
+"n": "52",
+"tema": "sinto-sua-falta",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"coracao",
+"Como dizer que está com saudade?",
+"Tu me manques.",
+"Sinto sua falta.",
+"E pra mandar beijos?",
+"Bisous !",
+"Beijos!"
+]
+},
+{
+"n": "53",
+"tema": "feliz-aniversario-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"feliz aniversário",
+"Happy birthday!",
+"¡Feliz cumpleaños!",
+"Joyeux anniversaire !",
+"Buon compleanno!",
+"Alles Gute!"
+]
+},
+{
+"n": "54",
+"tema": "falso-amigo-salire",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"V",
+"it",
+"salire",
+"sair",
+"subir",
+"uscire"
+]
+},
+{
+"n": "55",
+"tema": "quanto-custa",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"pensa",
+"Como perguntar o preço em italiano?",
+"Quanto costa?",
+"Quanto custa?",
+"E pra pagar no cartão?",
+"Posso pagare con la carta?",
+"Posso pagar com cartão?"
+]
+},
+{
+"n": "56",
+"tema": "bom-apetite",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"pizza",
+"Como desejar bom apetite em alemão?",
+"Guten Appetit!",
+"Bom apetite!",
+"E pra responder?",
+"Danke, gleichfalls!",
+"Obrigado, igualmente!"
+]
+},
+{
+"n": "57",
+"tema": "quiz-como-te-llamas",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"Q",
+"es",
+"fones",
+"L",
+"¿Cómo te llamas?",
+"Como você se chama?",
+"Italiano",
+"Espanhol",
+"Francês",
+"B"
+]
+},
+{
+"n": "58",
+"tema": "ate-amanha",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"F",
+"ja",
+"wave",
+"Até amanhã em japonês?",
+"Mata ashita!~また明日！",
+"Até amanhã!",
+"E só até mais?",
+"Jā, mata!~じゃあ、また！",
+"Até mais!"
+]
+},
+{
+"n": "59",
+"tema": "falso-amigo-apellido",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"apellido",
+"apelido",
+"sobrenome",
+"apodo"
+]
+},
+{
+"n": "60",
+"tema": "saude-no-brinde-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"saúde no brinde",
+"Cheers!",
+"¡Salud!",
+"Santé !",
+"Salute!",
+"Prost!"
+]
+},
+{
+"n": "61",
+"tema": "desculpa-nao-vou-conseguir-ir",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"susto",
+"Como recusar um convite em inglês?",
+"Sorry, I can't make it.",
+"Desculpa, não vou conseguir ir.",
+"E pra deixar pra depois?",
+"Maybe next time!",
+"Quem sabe na próxima!"
+]
+},
+{
+"n": "62",
+"tema": "quiz-ich-habe-hunger",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"Q",
+"de",
+"fones",
+"L",
+"Ich habe Hunger!",
+"Estou com fome!",
+"Holandês",
+"Sueco",
+"Alemão",
+"C"
+]
+},
+{
+"n": "63",
+"tema": "um-momento-por-favor",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"wave",
+"Como pedir um momento em espanhol?",
+"Un momento, por favor.",
+"Um momento, por favor.",
+"E pra dizer já vou?",
+"¡Ya voy!",
+"Já vou!"
+]
+},
+{
+"n": "64",
+"tema": "uma-sobremesa-por-favor",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"boina",
+"Como pedir sobremesa em francês?",
+"Un dessert, s'il vous plaît.",
+"Uma sobremesa, por favor.",
+"E pra elogiar?",
+"C'est délicieux !",
+"Está delicioso!"
+]
+},
+{
+"n": "65",
+"tema": "falso-amigo-parents",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"V",
+"en",
+"parents",
+"parentes",
+"pais",
+"relatives"
+]
+},
+{
+"n": "66",
+"tema": "amigo-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"amigo",
+"Friend",
+"Amigo",
+"Ami",
+"Amico",
+"Freund"
+]
+},
+{
+"n": "67",
+"tema": "sinto-sua-falta",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"coracao",
+"Saudade em italiano? Tem jeito!",
+"Mi manchi.",
+"Sinto sua falta.",
+"E pra mandar um abraço?",
+"Un abbraccio!",
+"Um abraço!"
+]
+},
+{
+"n": "68",
+"tema": "quiz-it-s-raining-cats-and-dogs",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"Q",
+"en",
+"susto",
+"S",
+"It's raining cats and dogs!",
+"Está chovendo muito!",
+"Chove muito!",
+"Olha os bichos!",
+"Que bagunça!",
+"A"
+]
+},
+{
+"n": "69",
+"tema": "ate-logo",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"wave",
+"Como se despedir em alemão?",
+"Bis bald!",
+"Até logo!",
+"E só até amanhã?",
+"Bis morgen!",
+"Até amanhã!"
+]
+},
+{
+"n": "70",
+"tema": "prazer-em-conhecer",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"F",
+"ja",
+"wave",
+"Conheceu alguém no Japão?",
+"Hajimemashite!~はじめまして！",
+"Prazer em conhecer!",
+"E pra completar?",
+"Yoroshiku onegai shimasu.~よろしくお願いします。",
+"Conto com você!"
+]
+},
+{
+"n": "71",
+"tema": "falso-amigo-rato",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"rato",
+"rato",
+"um tempinho",
+"ratón"
+]
+},
+{
+"n": "72",
+"tema": "quiz-tengo-ganas-de-cafe",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"Q",
+"es",
+"cafe",
+"S",
+"Tengo ganas de café.",
+"Estou com vontade de café.",
+"Ganhei um café",
+"Quero um café",
+"Acabou o café",
+"B"
+]
+},
+{
+"n": "73",
+"tema": "familia-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"família",
+"Family",
+"Familia",
+"Famille",
+"Famiglia",
+"Familie"
+]
+},
+{
+"n": "74",
+"tema": "pra-viagem-por-favor",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"cafe",
+"Como pedir pra viagem em inglês?",
+"To go, please.",
+"Pra viagem, por favor.",
+"E pra comer ali mesmo?",
+"For here, please.",
+"Pra comer aqui, por favor."
+]
+},
+{
+"n": "75",
+"tema": "quanto-custa",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"menu",
+"Como perguntar o preço em espanhol?",
+"¿Cuánto cuesta?",
+"Quanto custa?",
+"E se achar caro?",
+"Es muy caro.",
+"É muito caro."
+]
+},
+{
+"n": "76",
+"tema": "quiz-ca-marche",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"Q",
+"fr",
+"boina",
+"S",
+"Ça marche !",
+"Combinado!",
+"Vamos andar!",
+"Combinado!",
+"Já é março!",
+"B"
+]
+},
+{
+"n": "77",
+"tema": "falso-amigo-library",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"V",
+"en",
+"library",
+"livraria",
+"biblioteca",
+"bookstore"
+]
+},
+{
+"n": "78",
+"tema": "ate-logo",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"boina",
+"Como se despedir em francês?",
+"À bientôt !",
+"Até logo!",
+"E só até amanhã?",
+"À demain !",
+"Até amanhã!"
+]
+},
+{
+"n": "79",
+"tema": "que-horas-sao",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"pensa",
+"Como perguntar as horas em italiano?",
+"Che ore sono?",
+"Que horas são?",
+"E a que horas abre?",
+"A che ora apre?",
+"A que horas abre?"
+]
+},
+{
+"n": "80",
+"tema": "boa-sorte-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"boa sorte",
+"Good luck!",
+"¡Buena suerte!",
+"Bonne chance !",
+"Buona fortuna!",
+"Viel Glück!"
+]
+},
+{
+"n": "81",
+"tema": "eu-nao-entendo",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"fones",
+"E se você não entender o alemão?",
+"Ich verstehe nicht.",
+"Eu não entendo.",
+"E mais devagar?",
+"Langsamer, bitte.",
+"Mais devagar, por favor."
+]
+},
+{
+"n": "82",
+"tema": "quiz-non-vedo-l-ora",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"Q",
+"it",
+"pensa",
+"S",
+"Non vedo l'ora!",
+"Mal posso esperar!",
+"Que horas são?",
+"Mal posso esperar!",
+"Não vejo nada!",
+"B"
+]
+},
+{
+"n": "83",
+"tema": "falso-amigo-oficina",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"oficina",
+"oficina",
+"escritório",
+"taller"
+]
+},
+{
+"n": "84",
+"tema": "obrigado-por-esta-comida",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"F",
+"ja",
+"pizza",
+"O que o japonês diz antes de comer?",
+"Itadakimasu!~いただきます！",
+"Obrigado por esta comida!",
+"E depois de comer?",
+"Gochisōsama deshita!~ごちそうさまでした！",
+"Obrigado, estava ótimo!"
+]
+},
+{
+"n": "85",
+"tema": "eu-perdi-meu-voo",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"susto",
+"E se você perder o voo?",
+"I missed my flight.",
+"Eu perdi meu voo.",
+"E pra pedir ajuda?",
+"Can you help me?",
+"Você pode me ajudar?"
+]
+},
+{
+"n": "86",
+"tema": "parabens-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"parabéns",
+"Congratulations!",
+"¡Felicidades!",
+"Félicitations !",
+"Congratulazioni!",
+"Glückwunsch!"
+]
+},
+{
+"n": "87",
+"tema": "quiz-das-ist-mir-wurst",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"Q",
+"de",
+"susto",
+"S",
+"Das ist mir Wurst!",
+"Pra mim, tanto faz!",
+"Quero salsicha!",
+"Estou com fome!",
+"Tanto faz!",
+"C"
+]
+},
+{
+"n": "88",
+"tema": "uma-garrafa-de-agua-por-favor",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"cafe",
+"Como pedir água em espanhol?",
+"Una botella de agua, por favor.",
+"Uma garrafa de água, por favor.",
+"E sem gás?",
+"Sin gas, por favor.",
+"Sem gás, por favor."
+]
+},
+{
+"n": "89",
+"tema": "falso-amigo-actually",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"V",
+"en",
+"actually",
+"atualmente",
+"na verdade",
+"currently"
+]
+},
+{
+"n": "90",
+"tema": "perdao",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"susto",
+"Esbarrou em alguém em Paris?",
+"Pardon !",
+"Perdão!",
+"E pra pedir passagem?",
+"Excusez-moi !",
+"Com licença!"
+]
+},
+{
+"n": "91",
+"tema": "um-sorvete-de-chocolate-por-favor",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"pizza",
+"Como pedir sorvete em italiano?",
+"Un gelato al cioccolato, per favore.",
+"Um sorvete de chocolate, por favor.",
+"E pra elogiar?",
+"È buonissimo!",
+"Está uma delícia!"
+]
+},
+{
+"n": "92",
+"tema": "quiz-daijobu",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"Q",
+"ja",
+"wave",
+"S",
+"Daijōbu?~大丈夫？",
+"Está tudo bem?",
+"Tudo bem?",
+"Que horas são?",
+"Quem é?",
+"A"
+]
+},
+{
+"n": "93",
+"tema": "cafe-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"café",
+"Coffee",
+"Café",
+"Café",
+"Caffè",
+"Kaffee"
+]
+},
+{
+"n": "94",
+"tema": "a-conta-por-favor",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"menu",
+"Como pedir a conta em alemão?",
+"Die Rechnung, bitte.",
+"A conta, por favor.",
+"E pra pagar tudo junto?",
+"Zusammen, bitte.",
+"Tudo junto, por favor."
+]
+},
+{
+"n": "95",
+"tema": "falso-amigo-borracha",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"borracha",
+"borracha",
+"bêbada",
+"goma de borrar"
+]
+},
+{
+"n": "96",
+"tema": "boa-noite-ao-dormir",
+"idioma": "JA",
+"feito": null,
+"dados": [
+"F",
+"ja",
+"coracao",
+"Boa noite em japonês?",
+"Oyasumi!~おやすみ！",
+"Boa noite! (ao dormir)",
+"E mais educado?",
+"Oyasuminasai.~おやすみなさい。",
+"Boa noite! (mais educado)"
+]
+},
+{
+"n": "97",
+"tema": "quiz-piece-of-cake",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"Q",
+"en",
+"wave",
+"S",
+"Piece of cake!",
+"Moleza!",
+"Quero bolo!",
+"Estou cheio!",
+"Moleza!",
+"C"
+]
+},
+{
+"n": "98",
+"tema": "estou-morrendo-de-fome",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"pizza",
+"Como dizer que está com fome?",
+"I'm starving!",
+"Estou morrendo de fome!",
+"E se for sede?",
+"I'm so thirsty!",
+"Estou com muita sede!"
+]
+},
+{
+"n": "99",
+"tema": "tchau-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"tchau",
+"Bye!",
+"¡Adiós!",
+"Salut !",
+"Ciao!",
+"Tschüss!"
+]
+},
+{
+"n": "100",
+"tema": "eu-me-chamo-lingo",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"wave",
+"Como se apresentar em espanhol?",
+"Me llamo Lingo.",
+"Eu me chamo Lingo.",
+"E pra dizer prazer?",
+"¡Mucho gusto!",
+"Muito prazer!"
+]
+},
+{
+"n": "101",
+"tema": "falso-amigo-largo",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"largo",
+"largo",
+"comprido",
+"ancho"
+]
+},
+{
+"n": "102",
+"tema": "quiz-me-da-igual",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"Q",
+"es",
+"pensa",
+"S",
+"Me da igual.",
+"Pra mim, tanto faz.",
+"Tanto faz",
+"Quero igual",
+"Me dá um",
+"A"
+]
+},
+{
+"n": "103",
+"tema": "voce-pode-me-ajudar",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"mala",
+"Como pedir ajuda em francês?",
+"Vous pouvez m'aider ?",
+"Você pode me ajudar?",
+"E se estiver perdido?",
+"Je suis perdu(e).~Je suis perdue.",
+"Estou perdido(a)."
+]
+},
+{
+"n": "104",
+"tema": "eu-nao-entendi",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"wave",
+"Como dizer que não entendeu em italiano?",
+"Non ho capito.",
+"Eu não entendi.",
+"E pra pedir pra repetir?",
+"Può ripetere?",
+"Você pode repetir?"
+]
+},
+{
+"n": "105",
+"tema": "bem-vindo-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"bem-vindo",
+"Welcome!",
+"¡Bienvenido!",
+"Bienvenue !",
+"Benvenuto!",
+"Willkommen!"
+]
+},
+{
+"n": "106",
+"tema": "so-um-segundo",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"wave",
+"Como pedir só um segundo?",
+"Just a second!",
+"Só um segundo!",
+"E pra dizer já volto?",
+"I'll be right back!",
+"Já volto!"
+]
+},
+{
+"n": "107",
+"tema": "falso-amigo-cena",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"V",
+"es",
+"cena",
+"cena",
+"jantar",
+"escena"
+]
+},
+{
+"n": "108",
+"tema": "quiz-i-m-under-the-weather",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"Q",
+"en",
+"pensa",
+"S",
+"I'm under the weather.",
+"Não estou me sentindo bem.",
+"Estou doente",
+"Está chovendo",
+"Estou com frio",
+"A"
+]
+},
+{
+"n": "109",
+"tema": "qual-e-a-senha-do-wi-fi",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"fones",
+"Como pedir a senha do wi-fi?",
+"What's the wi-fi password?",
+"Qual é a senha do wi-fi?",
+"E pra carregar o celular?",
+"Can I charge my phone?",
+"Posso carregar meu celular?"
+]
+}
+]

@@ -1,0 +1,73 @@
+"""Rotina diaria do Fluentinho.
+ python3 dia.py proximos [3]   escreve os roteiros dos proximos videos nao feitos e lista as falas a gravar (JSON em out/falas.json)
+ python3 dia.py checar USADO LIMITE   diz se pode gravar (para em 75%)
+ python3 dia.py feito NN       marca como feito"""
+import json,sys,os,datetime,re
+VOZ=dict(pt="o1OFbwdvCgUIEgO4HfqF",en="hpp4J3VqNfWAUOO0d1Us",es="yCLssSosdMTxyB24Ts1n",fr="CaxQ8vNEQtKr78mnCEH6",it="7itfebRFmfmZSBSR31JR",de="rIJLAEbZtTuf9dMdQv5G",ja="RF4oMoZmVy1Skhsh3ueo")
+NO=dict(en="em inglês",es="em espanhol",fr="em francês",it="em italiano",de="em alemão",ja="em japonês")
+FL=dict(en="uk",ja="jp");T=str.split
+pl=json.load(open("plano.json"))
+def br(s):  # quebra o titulo em duas linhas equilibradas
+    if len(s)<13:return s
+    c=[i for i,x in enumerate(s) if x==" "]
+    if not c:return s
+    i=min(c,key=lambda i:abs(i-len(s)/2));return s[:i]+"<br>"+s[i+1:]
+ap=lambda s:s.replace("'","’")
+def monta(p):
+    n=p["n"];x=p["dados"];t=x[0];falas=[];BG=[["amarelo","menta","roxo","amarelo"],["roxo","amarelo","menta","amarelo"],["menta","roxo","amarelo","roxo"]][int(n)%3]
+    def f(k,lang,texto,tom="",**o):
+        a=k if k.startswith(("resp_","ab_","05_","07_")) else f"{n}_{k}"
+        vis,_,dito=texto.partition("~");falas.append(dict(arq=a,voz=VOZ[lang],lang=lang,prompt=(f"[{tom}] " if tom else "")+(dito or vis)));return dict(arq=a,texto=vis,**o)
+    if t=="F":
+        _,l,pose,ab,f1,t1,q2,f2,t2=x;g=FL.get(l,l);v1,v2=[ap(s.split("~")[0]) for s in(f1,f2)]
+        c=[dict(bg=BG[0],pose=pose,titulo=br(ab),nome=1,falas=[f("a","pt",ab,"curious")],fim=.4),
+           dict(bg=BG[1],pose="wave" if pose!="wave" else "avatar_",flag=g,idioma=NO[l],frase=v1,trad=t1,falas=[f("f1",l,f1,card=1),f("t1","pt",re.sub(r"\(.*?\)","",t1).strip(),trad=1,gap=.35)],fim=.4),
+           dict(bg=BG[2],pose="fones" if pose!="fones" else "wave",repita=v1,flag=g,falas=[f("f1",l,f1,mudo_legenda=1)],conta=2.6),
+           dict(bg=BG[3],pose=pose,flag=g,idioma=NO[l],frase=v2,trad=t2,pergunta=br(q2),falas=[f("q2","pt",q2,"curious"),f("f2",l,f2,card=1,gap=.6)],fim=1.4)]
+        if c[1]["pose"]=="avatar_":c[1]["pose"]="pizza" if "comer" in ab else "coracao"
+        leg=f"{ab} {{}}\n“{v1}” = {t1}\nSalva pra treinar depois!"
+    elif t=="Q":
+        _,l,pose,tipo,fr,tr,A,B,C,ok=x;g=FL.get(l,l);v=ap(fr.split("~")[0]);per="Que língua é essa?" if tipo=="L" else "O que isso quer dizer?";i="ABC".index(ok)
+        ab=f("07_a" if tipo=="L" else "ab_significa","pt",per,"curious")
+        c=[dict(bg=BG[0],pose=pose,pergunta=br(per),idioma="Escuta só..." if tipo=="L" else NO[l],frase=v,nome=1,falas=[ab,f("f1",l,fr,card=1,gap=.3)],fim=.5,**({} if tipo=="L" else dict(flag=g))),
+           dict(bg=BG[1],pose="pensa",titulo=per if tipo=="L" else "O que quer dizer?",opcoes=[A,B,C],resposta=i,flag=g if tipo=="L" else None,falas=[f("op","pt",f"Letra A: {A.rstrip('!?')}. Letra B: {B.rstrip('!?')}. Ou letra C: {C.rstrip('!?')}?","playful",opcoes=1,mudo_legenda=1)],conta=3,depois=[f("resp_"+ok,"pt",f"Resposta: letra {ok}!","excited",revela=1)],fim=.5),
+           dict(bg=BG[2],pose="wave",flag=g,idioma=NO[l],frase=v,trad=tr,falas=[f("f1",l,fr,card=1),f("t1","pt",re.sub(r"\(.*?\)","",tr).strip(),"cheerful",trad=1,gap=.35)],fim=.9)]
+        if tipo=="L" and BG[1]=="amarelo":c[1]["bg"]="roxo"
+        leg=f"{per} {{}} A, B ou C?\nResponde antes de ver o final!\nMarca quem jura que sabe tudo de idiomas."
+    elif t=="V":
+        _,l,w,par,sig,cer=x;g=FL.get(l,l);nm=NO[l]
+        c=[dict(bg=BG[0],pose="pensa",pergunta=br(f"Parece “{par}”, mas não é!"),flag=g,idioma=nm,frase=w,grande=1,nome=1,falas=[f("a","pt",f"Parece {par}, mas não é!","playful"),f("f1",l,w,card=1,gap=.2)],fim=.4),
+           dict(bg=BG[1],pose="susto",flag=g,idioma=nm,frase=f"*{w}*",grande=1,trad=sig,falas=[f("s","pt",f"{nm.capitalize()}, isso significa: {sig}!","laughs",card=1,legenda=1,trad=1,trad_em=4)],fim=.9),
+           dict(bg=BG[2],pose="wave",pergunta=br(f"E como se diz “{par}”?"),flag=g,idioma=nm,frase=f"*{cer}*",grande=1,trad=par,falas=[f("q2","pt",f"E como se diz {par}?","curious"),f("f2",l,cer,card=1,gap=.4)],fim=1.1),
+           dict(bg=BG[3],pose="fones",repita=cer,flag=g,falas=[f("f2",l,cer,mudo_legenda=1)],conta=2.4)]
+        leg=f"Cuidado com esse falso amigo {{}}\n{nm.capitalize()}, “{w}” é {sig}. Pra dizer {par}, use “{cer}”.\nJá caiu nessa? Conta aqui!"
+    else:
+        tm=x[1];B5=["amarelo","menta","roxo","amarelo","menta"];PS=["wave","coracao","boina","pizza","fones"]
+        c=[dict(bg="roxo",pose="cafe" if tm in("café","água","bom dia") else "coracao",titulo=br(f"“{tm.capitalize()}” em 5 idiomas"),nome=1,falas=[f("a","pt",f"Como se diz {tm} em cinco idiomas?","curious")],fim=.4)]
+        c+=[dict(bg=B5[i],pose=PS[i],flag=FL.get(l,l),idioma=NO[l],frase=ap(w),grande=1,n=i+1,falas=[f(l,l,w,card=1)],fim=1.15) for i,(l,w) in enumerate(zip(T("en es fr it de"),x[2:]))]
+        c+=[dict(bg="amarelo",pose="coracao",titulo="Qual você<br>conseguiu repetir?",selo="Comenta aqui!",falas=[f("05_fim","pt","Qual você conseguiu repetir?")],fim=.9)]
+        leg=f"“{tm.capitalize()}” em 5 idiomas {{}}\nQual você conseguiu repetir? Comenta aqui!\nMarca quem vai treinar com você."
+    nome=f"{n}_{p['tema']}_{p['idioma']}_v01";q=f"roteiros/{n}.json";v=json.load(open(q)).get("voz") if os.path.exists(q) else None
+    json.dump(dict(nome=nome,cenas=c,**({"voz":v} if v else {})),open(q,"w"),ensure_ascii=False,indent=1)
+    h=dict(EN="#ingles #aprenderingles",ES="#espanhol #aprenderespanhol",FR="#frances #aprenderfrances",IT="#italiano #aprenderitaliano",DE="#alemao #aprenderalemao",JA="#japones #aprenderjapones",MULTI="#poliglota #aprenderidiomas")[p["idioma"]]
+    em=dict(EN="🇬🇧",ES="🇪🇸",FR="🇫🇷",IT="🇮🇹",DE="🇩🇪",JA="🇯🇵",MULTI="🌍")[p["idioma"]]
+    if t=="Q" and x[3]=="L":em="🎧";h="#quiz #poliglota"  # nao entrega a resposta
+    open(f"roteiros/{n}_legenda.txt","w").write(leg.format(em)+f"\n#idiomas {h} #fluentinho\n");return falas
+ANT={"08":[("08_a","pt","[curious] Você quis dizer que está com vergonha, e falou:"),("08_es1","es","Estoy embarazada."),("08_sig","pt","[laughs] Em espanhol, isso significa: estou grávida!"),("08_use","pt","[curious] Pra dizer que vergonha, fala assim:"),("08_es2","es","¡Qué vergüenza!")],
+"09":[("09_a","pt","[curious] Na pizzaria, sua amiga fala:"),("09_en","en","[cheerful] It's on me!"),("09_op","pt","[playful] Quem paga? Letra A, a amiga. Letra B, o Lingo. Ou letra C, cada um paga o seu?"),("09_resp","pt","[excited] Letra A, a amiga!"),("09_pt","pt","[cheerful] É por minha conta!"),("09_fim","pt","[excited] Oba, então eu quero sobremesa!")]}
+def todas(p):
+    L=monta(p) if "dados" in p else [dict(arq=a,voz=VOZ[l],lang=l,prompt=t) for a,l,t in ANT[p["n"]]]
+    return list({x["arq"]:x for x in L}.values())
+falas=lambda p:[x for x in todas(p) if not os.path.exists(f"vo/{x['arq']}.mp3")]
+if __name__=="__main__":
+    c=sys.argv[1]
+    if c=="checar":
+        u,l=map(int,sys.argv[2:4]);print(f"{u/l:.0%} usado.",f"PODE gravar ate {int(l*.75)-u} creditos" if u<l*.75 else "PARAR: passou de 75%, esperar renovar")
+    elif c=="feito":
+        next(p for p in pl if p["n"]==sys.argv[2])["feito"]=str(datetime.date.today());json.dump(pl,open("plano.json","w"),ensure_ascii=False,indent=0);print("faltam",sum(not p["feito"] for p in pl))
+    elif c=="proximos":
+        k=int(sys.argv[2]) if len(sys.argv)>2 else 3;S=[p for p in pl if not p["feito"]][:k];os.makedirs("out",exist_ok=True);tudo=[]
+        for p in S:
+            L=[x for x in falas(p) if x["arq"] not in{y["arq"] for y in tudo}];tudo+=L;print(f"\n== {p['n']} {p['tema']} ({p['idioma']}): {len(L)} falas, ~{sum(len(x['prompt']) for x in L)} creditos")
+            for x in L:print(x["arq"],x["voz"],x["prompt"],sep=" | ")
+        json.dump(tudo,open("out/falas.json","w"),ensure_ascii=False,indent=1)

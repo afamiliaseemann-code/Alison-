@@ -1,0 +1,85 @@
+{
+ "nome": "24_falso-amigo-burro_IT_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "Parece “burro”,<br>mas não é!",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "burro",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "24_a",
+     "texto": "Parece burro, mas não é!"
+    },
+    {
+     "arq": "24_f1",
+     "texto": "burro",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*burro*",
+   "grande": 1,
+   "trad": "manteiga",
+   "falas": [
+    {
+     "arq": "24_s",
+     "texto": "Em italiano, isso significa: manteiga!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E como se<br>diz “burro”?",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*asino*",
+   "grande": 1,
+   "trad": "burro",
+   "falas": [
+    {
+     "arq": "24_q2",
+     "texto": "E como se diz burro?"
+    },
+    {
+     "arq": "24_f2",
+     "texto": "asino",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "asino",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "24_f2",
+     "texto": "asino",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

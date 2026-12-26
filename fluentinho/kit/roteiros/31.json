@@ -1,0 +1,76 @@
+{
+ "nome": "31_onde-fica-a-estacao_DE_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "mala",
+   "titulo": "Como achar a<br>estação em alemão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "31_a",
+     "texto": "Como achar a estação em alemão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Wo ist der Bahnhof?",
+   "trad": "Onde fica a estação?",
+   "falas": [
+    {
+     "arq": "31_f1",
+     "texto": "Wo ist der Bahnhof?",
+     "card": 1
+    },
+    {
+     "arq": "31_t1",
+     "texto": "Onde fica a estação?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Wo ist der Bahnhof?",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "31_f1",
+     "texto": "Wo ist der Bahnhof?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "mala",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Wo ist der Flughafen?",
+   "trad": "Onde fica o aeroporto?",
+   "pergunta": "E o<br>aeroporto?",
+   "falas": [
+    {
+     "arq": "31_q2",
+     "texto": "E o aeroporto?"
+    },
+    {
+     "arq": "31_f2",
+     "texto": "Wo ist der Flughafen?",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

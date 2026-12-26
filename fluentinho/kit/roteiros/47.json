@@ -1,0 +1,77 @@
+{
+ "nome": "47_quiz-bonne-nuit-a-demain_FR_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Bonne nuit, à demain !",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "47_f1",
+     "texto": "Bonne nuit, à demain !",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Francês",
+    "Italiano",
+    "Alemão"
+   ],
+   "resposta": 0,
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "47_op",
+     "texto": "Letra A: Francês. Letra B: Italiano. Ou letra C: Alemão?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_A",
+     "texto": "Resposta: letra A!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Bonne nuit, à demain !",
+   "trad": "Boa noite, até amanhã!",
+   "falas": [
+    {
+     "arq": "47_f1",
+     "texto": "Bonne nuit, à demain !",
+     "card": 1
+    },
+    {
+     "arq": "47_t1",
+     "texto": "Boa noite, até amanhã!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

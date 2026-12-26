@@ -1,0 +1,76 @@
+{
+ "nome": "81_eu-nao-entendo_DE_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "titulo": "E se você não<br>entender o alemão?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "81_a",
+     "texto": "E se você não entender o alemão?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Ich verstehe nicht.",
+   "trad": "Eu não entendo.",
+   "falas": [
+    {
+     "arq": "81_f1",
+     "texto": "Ich verstehe nicht.",
+     "card": 1
+    },
+    {
+     "arq": "81_t1",
+     "texto": "Eu não entendo.",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "repita": "Ich verstehe nicht.",
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "81_f1",
+     "texto": "Ich verstehe nicht.",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Langsamer, bitte.",
+   "trad": "Mais devagar, por favor.",
+   "pergunta": "E mais<br>devagar?",
+   "falas": [
+    {
+     "arq": "81_q2",
+     "texto": "E mais devagar?"
+    },
+    {
+     "arq": "81_f2",
+     "texto": "Langsamer, bitte.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

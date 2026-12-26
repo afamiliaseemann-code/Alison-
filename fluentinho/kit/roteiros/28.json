@@ -1,0 +1,76 @@
+{
+ "nome": "28_voce-pode-repetir_FR_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "titulo": "E se você não<br>entender o francês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "28_a",
+     "texto": "E se você não entender o francês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Vous pouvez répéter ?",
+   "trad": "Você pode repetir?",
+   "falas": [
+    {
+     "arq": "28_f1",
+     "texto": "Vous pouvez répéter ?",
+     "card": 1
+    },
+    {
+     "arq": "28_t1",
+     "texto": "Você pode repetir?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "repita": "Vous pouvez répéter ?",
+   "flag": "fr",
+   "falas": [
+    {
+     "arq": "28_f1",
+     "texto": "Vous pouvez répéter ?",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Plus lentement, s’il vous plaît.",
+   "trad": "Mais devagar, por favor.",
+   "pergunta": "E mais<br>devagar?",
+   "falas": [
+    {
+     "arq": "28_q2",
+     "texto": "E mais devagar?"
+    },
+    {
+     "arq": "28_f2",
+     "texto": "Plus lentement, s'il vous plaît.",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

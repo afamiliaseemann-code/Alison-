@@ -1,0 +1,77 @@
+{
+ "nome": "62_quiz-ich-habe-hunger_DE_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Ich habe Hunger!",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "62_f1",
+     "texto": "Ich habe Hunger!",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Holandês",
+    "Sueco",
+    "Alemão"
+   ],
+   "resposta": 2,
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "62_op",
+     "texto": "Letra A: Holandês. Letra B: Sueco. Ou letra C: Alemão?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "resp_C",
+     "texto": "Resposta: letra C!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Ich habe Hunger!",
+   "trad": "Estou com fome!",
+   "falas": [
+    {
+     "arq": "62_f1",
+     "texto": "Ich habe Hunger!",
+     "card": 1
+    },
+    {
+     "arq": "62_t1",
+     "texto": "Estou com fome!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

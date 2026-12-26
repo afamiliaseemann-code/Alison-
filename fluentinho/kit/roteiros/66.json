@@ -1,0 +1,116 @@
+{
+ "nome": "66_amigo-5-idiomas_MULTI_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "coracao",
+   "titulo": "“Amigo” em<br>5 idiomas",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "66_a",
+     "texto": "Como se diz amigo em cinco idiomas?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "Friend",
+   "grande": 1,
+   "n": 1,
+   "falas": [
+    {
+     "arq": "66_en",
+     "texto": "Friend",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "coracao",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Amigo",
+   "grande": 1,
+   "n": 2,
+   "falas": [
+    {
+     "arq": "66_es",
+     "texto": "Amigo",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "roxo",
+   "pose": "boina",
+   "flag": "fr",
+   "idioma": "em francês",
+   "frase": "Ami",
+   "grande": 1,
+   "n": 3,
+   "falas": [
+    {
+     "arq": "66_fr",
+     "texto": "Ami",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "pizza",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "Amico",
+   "grande": 1,
+   "n": 4,
+   "falas": [
+    {
+     "arq": "66_it",
+     "texto": "Amico",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "Freund",
+   "grande": 1,
+   "n": 5,
+   "falas": [
+    {
+     "arq": "66_de",
+     "texto": "Freund",
+     "card": 1
+    }
+   ],
+   "fim": 1.15
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "titulo": "Qual você<br>conseguiu repetir?",
+   "selo": "Comenta aqui!",
+   "falas": [
+    {
+     "arq": "05_fim",
+     "texto": "Qual você conseguiu repetir?"
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "nome": "12_falso-amigo-vaso_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "Parece “vaso”,<br>mas não é!",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "vaso",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "12_a",
+     "texto": "Parece vaso, mas não é!"
+    },
+    {
+     "arq": "12_f1",
+     "texto": "vaso",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*vaso*",
+   "grande": 1,
+   "trad": "copo",
+   "falas": [
+    {
+     "arq": "12_s",
+     "texto": "Em espanhol, isso significa: copo!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E como se<br>diz “vaso”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "*jarrón*",
+   "grande": 1,
+   "trad": "vaso",
+   "falas": [
+    {
+     "arq": "12_q2",
+     "texto": "E como se diz vaso?"
+    },
+    {
+     "arq": "12_f2",
+     "texto": "jarrón",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "jarrón",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "12_f2",
+     "texto": "jarrón",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

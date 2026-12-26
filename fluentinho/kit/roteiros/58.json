@@ -1,0 +1,76 @@
+{
+ "nome": "58_ate-amanha_JA_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "titulo": "Até amanhã<br>em japonês?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "58_a",
+     "texto": "Até amanhã em japonês?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "coracao",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Mata ashita!",
+   "trad": "Até amanhã!",
+   "falas": [
+    {
+     "arq": "58_f1",
+     "texto": "Mata ashita!",
+     "card": 1
+    },
+    {
+     "arq": "58_t1",
+     "texto": "Até amanhã!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "repita": "Mata ashita!",
+   "flag": "jp",
+   "falas": [
+    {
+     "arq": "58_f1",
+     "texto": "Mata ashita!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "jp",
+   "idioma": "em japonês",
+   "frase": "Jā, mata!",
+   "trad": "Até mais!",
+   "pergunta": "E só até<br>mais?",
+   "falas": [
+    {
+     "arq": "58_q2",
+     "texto": "E só até mais?"
+    },
+    {
+     "arq": "58_f2",
+     "texto": "Jā, mata!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}

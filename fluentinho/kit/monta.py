@@ -2,9 +2,9 @@
 import sys,json,os,subprocess,wave,numpy as np
 import sons as Z
 from sons import S,add,pluck,mid,kick,snap,hat,whoosh,pop,bell,tt,CH
-K=sys.argv[1];R=json.load(open(f"roteiros/{K}.json"));os.makedirs("out",exist_ok=True)
+K=sys.argv[1];R=json.load(open(f"roteiros/{K}.json"));os.makedirs("out",exist_ok=True);VO="vo_p" if R.get("voz")=="propria" else "vo"
 def audio(a,vel=1):
-    f=f"vo/{a}.mp3"
+    f=f"{VO}/{a}.mp3"
     if not os.path.exists(f):return None
     x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af",f"atempo={vel}","-ac","1","-ar",str(S),"-f","f32le","-"],capture_output=True).stdout,np.float32)
     k=np.where(abs(x)>.012)[0];return x[:min(len(x),k[-1]+int(.12*S))]  # tira o silencio do fim
@@ -15,7 +15,7 @@ for i,c in enumerate(C):
         if f=="conta":c["containi"]=q+.1;q+=.25+c["conta"];continue
         q+=f.get("gap",0);v=f.get("vel",1);x=audio(f["arq"],v)
         if x is None:falta.append(f["arq"]);n=.5+len(f["texto"])*.062;ws=f["texto"].split();W=[[w,n*j/len(ws)] for j,w in enumerate(ws)]
-        else:n=len(x)/S;p=f"vo/{f['arq']}.json";W=[[w,s/v] for w,s in json.load(open(p))] if os.path.exists(p) else []
+        else:n=len(x)/S;p=f"{VO}/{f['arq']}.json";W=[[w,s/v] for w,s in json.load(open(p))] if os.path.exists(p) else []
         if f.get("card"):c["card"]=q
         if f.get("trad"):c["tradt"]=q+(W[f["trad_em"]][1] if "trad_em" in f else 0)
         if f.get("revela"):c["revela"]=q
@@ -27,7 +27,7 @@ for i,c in enumerate(C):
 for a,b in zip(F,F[1:]+[None]):
     cena=next(c for c in C if c["ini"]<=a["t"]<c["fimabs"]);a["ate"]=min(cena["fimabs"],b["t"] if b else 1e9)
 D=round(t*30)/30;N=int(D*S);mus,fx,vo=(np.zeros(N) for _ in range(3))
-tr={"04":-2,"05":-5,"06":3,"07":-3,"08":2,"09":-4}.get(K,0);B=.45;n=0;m=0
+tr={"04":-2,"05":-5,"06":3,"07":-3}.get(K,[-2,3,-5,0,2,-4][int(K)%6]);B=.45;n=0;m=0
 while m<D-.75:
     ch=CH[(n//8)%4];s=n%8
     if s in(0,3,6):add(mus,m,pluck(mid(ch[0]-12+tr),.5),.5)

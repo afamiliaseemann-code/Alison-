@@ -1,0 +1,85 @@
+{
+ "nome": "54_falso-amigo-salire_IT_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "Parece “sair”,<br>mas não é!",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "salire",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "54_a",
+     "texto": "Parece sair, mas não é!"
+    },
+    {
+     "arq": "54_f1",
+     "texto": "salire",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "susto",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*salire*",
+   "grande": 1,
+   "trad": "subir",
+   "falas": [
+    {
+     "arq": "54_s",
+     "texto": "Em italiano, isso significa: subir!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E como se<br>diz “sair”?",
+   "flag": "it",
+   "idioma": "em italiano",
+   "frase": "*uscire*",
+   "grande": 1,
+   "trad": "sair",
+   "falas": [
+    {
+     "arq": "54_q2",
+     "texto": "E como se diz sair?"
+    },
+    {
+     "arq": "54_f2",
+     "texto": "uscire",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "uscire",
+   "flag": "it",
+   "falas": [
+    {
+     "arq": "54_f2",
+     "texto": "uscire",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

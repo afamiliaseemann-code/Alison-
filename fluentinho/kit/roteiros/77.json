@@ -1,0 +1,85 @@
+{
+ "nome": "77_falso-amigo-library_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "pergunta": "Parece “livraria”,<br>mas não é!",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "library",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "77_a",
+     "texto": "Parece livraria, mas não é!"
+    },
+    {
+     "arq": "77_f1",
+     "texto": "library",
+     "card": 1,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*library*",
+   "grande": 1,
+   "trad": "biblioteca",
+   "falas": [
+    {
+     "arq": "77_s",
+     "texto": "Em inglês, isso significa: biblioteca!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "pergunta": "E como se diz<br>“livraria”?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "*bookstore*",
+   "grande": 1,
+   "trad": "livraria",
+   "falas": [
+    {
+     "arq": "77_q2",
+     "texto": "E como se diz livraria?"
+    },
+    {
+     "arq": "77_f2",
+     "texto": "bookstore",
+     "card": 1,
+     "gap": 0.4
+    }
+   ],
+   "fim": 1.1
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "bookstore",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "77_f2",
+     "texto": "bookstore",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

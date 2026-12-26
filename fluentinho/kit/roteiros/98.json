@@ -1,0 +1,76 @@
+{
+ "nome": "98_estou-morrendo-de-fome_EN_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "pizza",
+   "titulo": "Como dizer que<br>está com fome?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "98_a",
+     "texto": "Como dizer que está com fome?"
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "I’m starving!",
+   "trad": "Estou morrendo de fome!",
+   "falas": [
+    {
+     "arq": "98_f1",
+     "texto": "I'm starving!",
+     "card": 1
+    },
+    {
+     "arq": "98_t1",
+     "texto": "Estou morrendo de fome!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "fones",
+   "repita": "I’m starving!",
+   "flag": "uk",
+   "falas": [
+    {
+     "arq": "98_f1",
+     "texto": "I'm starving!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "pizza",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "I’m so thirsty!",
+   "trad": "Estou com muita sede!",
+   "pergunta": "E se for<br>sede?",
+   "falas": [
+    {
+     "arq": "98_q2",
+     "texto": "E se for sede?"
+    },
+    {
+     "arq": "98_f2",
+     "texto": "I'm so thirsty!",
+     "card": 1,
+     "gap": 0.6
+    }
+   ],
+   "fim": 1.4
+  }
+ ]
+}
