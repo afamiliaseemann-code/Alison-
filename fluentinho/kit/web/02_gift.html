@@ -22,7 +22,7 @@
 </defs></svg>
 <div id=root></div><div id=cap class=a></div>
 <script>
-const R=document.getElementById('root'),D=19.6;
+const R=document.getElementById('root'),D=22.8;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),pr=(t,a,d)=>cl((t-a)/d),lerp=(a,b,x)=>a+(b-a)*x;
 const out=x=>1-(1-x)**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,back=x=>x<=0?0:x>=1?1:1+2.9*(x-1)**3+1.9*(x-1)**2;
 const bnc=x=>{const n=7.5625,d=2.75;if(x<1/d)return n*x*x;if(x<2/d)return n*(x-=1.5/d)*x+.75;if(x<2.5/d)return n*(x-=2.25/d)*x+.9375;return n*(x-=2.625/d)*x+.984375};
@@ -82,10 +82,17 @@ E(s,'z6',u('star',200,200,'fill:#fff'),'left:610px;top:480px');
 for(let i=0;i<6;i++)E(s,'y'+i,u('star',90,90,`fill:${['#FFDC38','#36E6A5'][i%2]}`),`left:${[70,900,110,890,60,930][i]}px;top:${[330,300,860,900,600,620][i]}px`);
 E(s,'lg',`<img src=logo.png width=940 style="display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in">`,'left:70px;top:1010px');
 E(s,'at','@fluentinho.oficial',`left:190px;top:1270px;width:700px;background:#FFDC38;color:${dk};border-radius:60px;font-size:64px;padding:16px 0 20px;text-align:center;box-shadow:0 10px 0 #4b0a8a`);
+// S7: encerramento padrao (link da bio)
+s=S('s7','radial-gradient(circle at 50% 50%,#ffe65c,#ffd21f)','#fff');
+E(s,'t7','Conheça nossas<br>páginas!',`top:240px;width:1080px;text-align:center;font-size:124px;line-height:1.05;color:${dk}`);
+E(s,'sh7','','left:220px;top:1105px;width:640px;height:46px;border-radius:50%;background:#a87800;filter:blur(20px);opacity:.6');
+E(s,'c7',im('wave',760),'left:150px;top:515px;transform-origin:35% 100%');
+E(s,'p7','Link na bio',`left:190px;top:1165px;width:700px;background:#5b1fc4;color:#fff;border-radius:70px;font-size:104px;line-height:1;padding:26px 0 34px;text-align:center;box-shadow:0 14px 0 #2f0a78`);
+E(s,'u7','tiny.cc/seemannlinks2',`left:190px;top:1365px;width:700px;text-align:center;font-size:58px;color:${dk}`);
 const C=[[.4,3,[['Você',.08],['aceitaria',.4],['um',1.2],['Gift?',1.6]]],[3.1,6.6,[['Em',.13],['inglês,',.24],['gift',.96],['significa',1.64],['presente!',2.24]]],[6.75,9.2,[['Mas,',.24],['em',1.2],['alemão…',1.56]]],[9.3,12.7,[['Das',.07],['Gift',.4],['significa…',1.12],['VENENO!',2.4]]],[12.75,16.6,[['Melhor',.96],['perguntar',1.36],['o',1.8],['idioma',1.96],['antes',2.44],['de',2.64],['aceitar!',2.8]]],[16.75,19.6,[['Mais',.16],['um',.48],['neurônio',.64],['desbloqueado!',1.24]]]];
-const st=[0,3,6.6,9.2,12.7,16.6,99],cap=document.getElementById('cap');
+const st=[0,3,6.6,9.2,12.7,16.6,19.6,99],cap=document.getElementById('cap');
 window.render=(t,nocap)=>{
- for(let i=0;i<6;i++){const e=el['s'+(i+1)],on=t>=st[i]&&t<st[i+1]+.25;e.style.display=on?'block':'none';if(!on)continue;
+ for(let i=0;i<7;i++){const e=el['s'+(i+1)],on=t>=st[i]&&t<st[i+1]+.25;e.style.display=on?'block':'none';if(!on)continue;
   const p=i?io(pr(t,st[i],.25)):1;e.style.clipPath=`circle(${p*1250}px at 540px 1000px)`;T('s'+(i+1)+'r',0,0,1,t*14,i==3?.1:i==5?.14:.3)}
  const bob=(f=2.2)=>Math.sin(t*Math.PI*f);
  let p,q;
@@ -123,6 +130,9 @@ window.render=(t,nocap)=>{
  q=pr(t,17.3,.75);T('z6',lerp(-330,60,io(q)),lerp(60,-40,q),1.5*Math.sin(Math.PI*q),q*180);
  for(let i=0;i<6;i++)T('y'+i,0,8*Math.sin(t*3+i),back(pr(t,17.35+i*.07,.3))*(1+.15*Math.sin(t*6+i*2)),12*Math.sin(t*2+i));
  T('lg',0,0,back(pr(t,17.0,.4)));T('at',0,0,back(pr(t,18.05,.35))*(1+.02*Math.sin(t*8)));
+ // 7
+ T('t7',0,0,back(pr(t,19.7,.35)));T('c7',0,lerp(1300,0,out(pr(t,19.65,.4)))-14*Math.abs(bob()),1,4*Math.sin(t*6));T('sh7',0,0,1,0,.6*pr(t,19.9,.2));
+ T('p7',0,0,back(pr(t,20.0,.35))*(1+.12*Math.sin(Math.PI*pr(t,21.4,.45))));T('u7',0,0,back(pr(t,20.15,.3)));
  // caption: 3 e 6 seguem acima do rodape
  let L=C.find((c,i)=>t>=st[i]&&t<st[i+1]);cap.innerHTML='';
  if(!nocap&&L&&t>=L[0])L[2].forEach((w,i)=>{const a=L[0]+w[1],n=L[2][i+1]?L[0]+L[2][i+1][1]:1e9,on=t>=a-.03&&t<n-.03,e=document.createElement('span');e.className='w';e.textContent=w[0];

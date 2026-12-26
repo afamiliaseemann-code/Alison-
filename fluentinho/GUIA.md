@@ -19,13 +19,17 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 - Trilha e efeitos: sintetizados em `kit/02_gift_som.py`, sem música de terceiros.
 - Entregar também a capa e o texto da legenda com hashtags.
 
+## Encerramento padrão (últimos 3 s de todo vídeo)
+- Depois da assinatura do Lingo: "Conheça nossas páginas!", botão "Link na bio" e `tiny.cc/seemannlinks2`. Só o link da bio, sem listar as outras páginas.
+- Fala pronta: `kit/vo/7.mp3` ("Conheça nossas páginas: link na bio!"). Cena pronta: bloco S7 de `kit/web/02_gift.html`.
+
 ## Kit (`kit/`)
 - `gerar.sh` refaz o Reel 02 em `kit/out/`. `web/02_gift.html` é a animação: `render(t)` desenha o instante t. Para um novo Reel, copiar o HTML e o script de som e trocar cenas, falas e tempos.
 - `web/`: poses com fundo transparente: `wave` (acena), `avatar` (rosto), `thinknf` (pensando), `shock` (susto), `giftnf` (nervoso com caixa), mais `flag` (Alemanha) e `logo` (só sobre roxo #8824fc).
 - As outras poses (mala, café, pizza, boina, fones, coração, conta) estão na página 5 do PDF. Pedir o PDF de novo para recortá-las: ampliar com realesr-general-x4v3 e recortar com isnet-general-use.
 
 ## Roteiros
-Feito: 02 Gift (v01, 19,6 s). Estilo ainda sem aprovação explícita.
+Feito: 02 Gift (v02, 22,8 s, com encerramento do link da bio). Estilo ainda sem aprovação explícita.
 
 - **01 Inglês na viagem, 16 s.** 0-4 Lingo corre com a mala: "Como pergunto onde fica o portão 12?" 4-11 placa e "Where's gate twelve?", pausa para repetir, tradução "Onde fica o portão 12?". 11-16 número 8: "E agora?" "Where's gate eight?"
 - **03 Bom dia em japonês, 18 s.** 0-4 café: "Vai cumprimentar um amigo?" 4-12 "Ohayō", depois "Ohayō gozaimasu" (mais polida), em letras latinas. 12-18 "E se for seu professor?" Repete a polida.

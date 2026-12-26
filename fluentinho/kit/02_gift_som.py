@@ -1,6 +1,6 @@
 import numpy as np,subprocess
 from numpy import pi
-S=48000;D=19.6;N=int(S*D);mus=np.zeros(N);fx=np.zeros(N);vo=np.zeros(N);rg=np.random.default_rng(1)
+S=48000;D=22.8;N=int(S*D);mus=np.zeros(N);fx=np.zeros(N);vo=np.zeros(N);rg=np.random.default_rng(1)
 def add(b,t,x,g=1):
     i=int(t*S);x=x[:N-i];b[i:i+len(x)]+=g*x
 def tt(d):return np.arange(int(d*S))/S
@@ -20,8 +20,8 @@ def loop(a,b):
         if s%4==0:add(mus,t,kick(),.55)
         if s%4==2:add(mus,t,snap(),.22)
         add(mus,t,hat(),.09 if s%2 else .05);n+=1;t=a+n*beat/2
-loop(0,6.55);loop(12.7,18.9)
-for i,n in enumerate([72,76,79,84]):add(mus,18.9+i*.05,pluck(mid(n),.9),.25)
+loop(0,6.55);loop(12.7,22.1)
+for i,n in enumerate([72,76,79,84]):add(mus,22.1+i*.05,pluck(mid(n),.9),.25)
 # suspense
 t=tt(5.0);dr=(np.sin(2*pi*65.4*t)+.6*np.sin(2*pi*77.8*t)+.3*np.sin(2*pi*92.5*t))*(.6+.4*np.sin(2*pi*3*t))
 add(mus,6.9,dr*np.minimum(1,t/.8)*np.minimum(1,(5-t)/.1).clip(0,1),.13)
@@ -34,7 +34,7 @@ def bell(n,d=1.1):t=tt(d);f=mid(n);return sum(a*np.sin(2*pi*f*r*t)*np.exp(-t*q) 
 def whoosh():
     t=tt(.4);x=rg.normal(size=len(t));y=np.convolve(x,np.ones(12)/12,'same');return y*np.sin(pi*t/.4)**2
 add(fx,.95,sweep(900,250,.35),.12);add(fx,1.3,thud(),.55)
-for x in(3.0,9.2,12.7,16.6):add(fx,x-.2,whoosh(),.6)
+for x in(3.0,9.2,12.7,16.6,19.6):add(fx,x-.2,whoosh(),.6)
 add(fx,3.95,pop(),.4)
 for i,n in enumerate([72,76,79,84,88]):add(fx,4.0+i*.07,bell(n,.7),.1)
 for i in range(3):add(fx,4.05+i*.06,rg.normal(size=int(.12*S))*np.exp(-tt(.12)*40),.12)
@@ -45,7 +45,8 @@ for n in(36,42,48,51):add(fx,11.68,pluck(mid(n),1.2),.3)
 add(fx,11.68,thud(),.8)
 add(fx,15.85,whoosh(),.4);add(fx,14.9,pop(),.35)
 add(fx,17.35,bell(91,1.6),.16);add(fx,17.45,bell(96,1.6),.12);add(fx,18.1,pop(),.3)
-for i,at in enumerate([.4,3.1,6.75,9.3,12.75,16.75],1):
+add(fx,20.05,pop(),.4);add(fx,21.4,bell(88,1.2),.12)
+for i,at in enumerate([.4,3.1,6.75,9.3,12.75,16.75,19.75],1):
     a=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f"vo/{i}.mp3","-ac","1","-ar",str(S),"-f","f32le","-"],capture_output=True).stdout,np.float32)
     r=np.sqrt((a[abs(a)>.02]**2).mean());add(vo,at,a*.16/r)
 e=np.convolve(abs(vo),np.ones(9600)/9600,'same');duck=1-.55*np.clip(e/.04,0,1)

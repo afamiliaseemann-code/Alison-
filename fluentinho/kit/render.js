@@ -3,5 +3,5 @@ const mk=async()=>{const p=await b.newPage({viewport:{width:1080,height:1920}});
 const shot=(p,t,f)=>p.evaluate(t=>render(t),t).then(()=>p.screenshot({path:f,type:'jpeg',quality:95}));
 if(mode=='c'){const p=await mk();await p.evaluate(()=>render(2.2,1));await p.screenshot({path:'out/02_gift_capa.jpg',type:'jpeg',quality:95})}
 else if(mode=='t'){const p=await mk();for(const t of a)await shot(p,+t,`frames/t${t}.jpg`)}
-else{const n=588;let i=0;await Promise.all([0,1,2,3].map(async()=>{const p=await mk();while(i<n){const k=i++;await shot(p,k/30,`frames/f${String(k).padStart(4,'0')}.jpg`)}}))}
+else{const n=684;let i=0;await Promise.all([0,1,2,3].map(async()=>{const p=await mk();while(i<n){const k=i++;await shot(p,k/30,`frames/f${String(k).padStart(4,'0')}.jpg`)}}))}
 await b.close()})()
