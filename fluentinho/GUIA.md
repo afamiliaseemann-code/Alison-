@@ -31,6 +31,7 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 
 ## Fluxo combinado
 A pessoa não baixa nem reenvia áudios. Gerar as falas no ElevenLabs (uma por vez: muitas juntas são recusadas no plano gratuito), salvar no Google Drive em `Fluentinho/Áudios`, montar o vídeo direto e salvar MP4 e capa em `Fluentinho/Vídeos`.
+O envio ao Drive aceita até 7 MB por arquivo: mandar uma versão leve do MP4 (H.264 em 2 passagens, 1780 kbps) e entregar a de qualidade máxima no chat. Enviar JPG e MP4 com `disableConversionToGoogleType`, senão a capa vira documento. Se o download do ElevenLabs falhar, usar os áudios que a pessoa puser em `Fluentinho/Áudios`.
 
 ## Roteiros
 Feitos: 04 Pizza, 05 Eu te amo, 06 Baguete (v01, cerca de 26 s cada).
