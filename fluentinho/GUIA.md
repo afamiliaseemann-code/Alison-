@@ -37,6 +37,7 @@ O envio ao Drive aceita até 7 MB por arquivo: mandar a versão leve do MP4 (`le
 
 ## Rotina diária (agendada, de madrugada)
 Três vídeos novos por dia, com capa, salvos no Drive. Sempre terminar os três e avisar. Sem repetir tema: a ordem está em `kit/plano.json` (100 temas, do 10 ao 109).
+**Trava:** parar quando o uso do Claude chegar em 75%, na janela de 5 horas ou na semanal. Ver com `list_events` da própria sessão, kinds `rate_limit_event`, campo `unifiedWindows`. Conferir antes de cada vídeo; entregar o que estiver pronto e avisar.
 1. `python3 dia.py proximos 3` escreve os roteiros e legendas e lista as falas que faltam (arquivo, voz, texto).
 2. Prioridade é a voz do ElevenLabs. `account_get_usage` e `python3 dia.py checar USADO LIMITE`: ao chegar em 75% não gastar mais créditos até renovar. A conta também é usada fora deste projeto. Gravar uma fala por vez, `generations_count` 1, flow `tk0jZXzlMCSU0NqTyYET`, e baixar com `baixa.py`.
 3. Se não der (75%, fila ocupada, erro), não insistir: `python3 voz.py NN NN NN` gera voz própria sem créditos (`./instala_voz.sh` uma vez por máquina). Um vídeo nunca mistura as duas vozes. Palavra solta em espanhol (falso amigo) pode sair ruim: conferir e, se preciso, falar com artigo ("el jarrón").
@@ -44,7 +45,7 @@ Três vídeos novos por dia, com capa, salvos no Drive. Sempre terminar os três
 5. `python3 dia.py feito NN`, commit e push na branch de trabalho.
 
 Pastas do Drive: Vídeos `1mHNa1zXCyrTodqSR3ThpvGSVoaVWUUD0`, Áudios `1WVT9zICPfdTghPGDL5dcsnUzm0UNKRrB`.
-Voz própria: Kokoro (português `pm_alex`) e Piper (alemão). São vozes livres parecidas em tom, não cópias das vozes do ElevenLabs.
+Voz própria (aprovada): Kokoro (português `pm_alex`) e Piper (alemão). São vozes livres parecidas em tom, não cópias das vozes do ElevenLabs.
 
 ## Roteiros
 Feitos: 04 Pizza, 05 Eu te amo, 06 Baguete (v01, cerca de 26 s cada), 07 Que língua é essa (v01, 28,4 s).
