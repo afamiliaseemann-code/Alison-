@@ -1,0 +1,82 @@
+{
+ "nome": "08_embarazada_ES_v01",
+ "cenas": [
+  {
+   "bg": "amarelo",
+   "pose": "pensa",
+   "pergunta": "Embarazada?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Estoy embarazada",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "08_a",
+     "texto": "Você quis dizer que está com vergonha, e falou:"
+    },
+    {
+     "arq": "08_es1",
+     "texto": "Estoy embarazada.",
+     "card": 1,
+     "gap": 0.15
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "roxo",
+   "pose": "susto",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "Estoy *embarazada*",
+   "trad": "Estou grávida!",
+   "falas": [
+    {
+     "arq": "08_sig",
+     "texto": "Em espanhol, isso significa: estou grávida!",
+     "card": 1,
+     "legenda": 1,
+     "trad": 1,
+     "trad_em": 4
+    }
+   ],
+   "fim": 0.9
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "pergunta": "E “que<br>vergonha”?",
+   "flag": "es",
+   "idioma": "em espanhol",
+   "frase": "¡Qué *vergüenza!*",
+   "trad": "Que vergonha!",
+   "falas": [
+    {
+     "arq": "08_use",
+     "texto": "Pra dizer que vergonha, fala assim:"
+    },
+    {
+     "arq": "08_es2",
+     "texto": "¡Qué vergüenza!",
+     "card": 1,
+     "gap": 0.15
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "roxo",
+   "pose": "fones",
+   "repita": "¡Qué vergüenza!",
+   "flag": "es",
+   "falas": [
+    {
+     "arq": "08_es2",
+     "texto": "¡Qué vergüenza!",
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 2.4
+  }
+ ]
+}

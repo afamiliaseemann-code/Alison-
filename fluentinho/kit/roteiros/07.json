@@ -1,0 +1,78 @@
+{
+ "nome": "07_que-lingua_DE_v01",
+ "cenas": [
+  {
+   "bg": "menta",
+   "pose": "fones",
+   "pergunta": "Que língua<br>é essa?",
+   "idioma": "Escuta só...",
+   "frase": "Guten Morgen! Wie geht’s dir?",
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "07_a",
+     "texto": "Que língua é essa?"
+    },
+    {
+     "arq": "07_de",
+     "texto": "Guten Morgen! Wie geht's dir?",
+     "card": 1,
+     "gap": 0.3
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "roxo",
+   "pose": "pensa",
+   "titulo": "Que língua é essa?",
+   "opcoes": [
+    "Holandês",
+    "Alemão",
+    "Sueco"
+   ],
+   "resposta": 1,
+   "flag": "de",
+   "falas": [
+    {
+     "arq": "07_op",
+     "texto": "Letra A, holandês. Letra B, alemão. Ou letra C, sueco?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "07_resp",
+     "texto": "Letra B, alemão!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.5
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "de",
+   "idioma": "em alemão",
+   "frase": "*Guten Morgen!* Wie geht’s dir?",
+   "trad": "Bom dia! Como você está?",
+   "falas": [
+    {
+     "arq": "07_de",
+     "texto": "Guten Morgen! Wie geht's dir?",
+     "card": 1,
+     "vel": 0.85
+    },
+    {
+     "arq": "07_pt",
+     "texto": "Bom dia! Como você está?",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.9
+  }
+ ]
+}

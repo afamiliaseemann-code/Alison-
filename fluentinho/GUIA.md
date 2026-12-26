@@ -25,16 +25,19 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 
 ## Kit (`kit/`)
 - **Novo Reel:** criar `kit/roteiros/NN.json` (cenas, poses, frases, falas), pôr as falas em `kit/vo/NN_*.mp3` com os tempos das palavras em `.json` ao lado, e rodar `./video.sh NN`. Saem o MP4 e a capa em `kit/out/`. Os tempos seguem a duração das falas; assinatura e tela da bio entram sozinhas. `monta.py` avisa se faltar fala. Prévia: `node motor.js NN fotos 1 5 9`.
+- `python3 baixa.py status.json "trecho=07_a" ...` baixa as falas a partir da resposta do ElevenLabs. `./leve.sh NOME` gera a versão para o Drive.
+- Quiz: `opcoes`, `resposta`, `conta` e `depois` (ver `roteiros/07.json`). Poses extras: `pensa` e `susto` (recortes justos de `thinknf` e `shock`).
 - `gerar.sh` refaz só o Reel 02, que tem animação própria (`web/02_gift.html`).
 - `web/`: poses com fundo transparente: `wave` (acena), `avatar` (rosto), `thinknf` (pensando), `shock` (susto), `giftnf` (nervoso com caixa), mais `flag` (Alemanha) e `logo` (só sobre roxo #8824fc).
 - Também: `menu` (susto com cardápio), `pizza`, `cafe`, `fones`, `coracao`, `boina` (com baguete). Falta recortar a mala (página 5 do PDF: ampliar com realesr-general-x4v3, recortar com isnet-general-use).
 
 ## Fluxo combinado
 A pessoa não baixa nem reenvia áudios. Gerar as falas no ElevenLabs (uma por vez: muitas juntas são recusadas no plano gratuito), salvar no Google Drive em `Fluentinho/Áudios`, montar o vídeo direto e salvar MP4 e capa em `Fluentinho/Vídeos`.
-O envio ao Drive aceita até 7 MB por arquivo: mandar uma versão leve do MP4 (H.264 em 2 passagens, 1780 kbps) e entregar a de qualidade máxima no chat. Enviar JPG e MP4 com `disableConversionToGoogleType`, senão a capa vira documento. Se o download do ElevenLabs falhar, usar os áudios que a pessoa puser em `Fluentinho/Áudios`.
+O envio ao Drive aceita até 7 MB por arquivo: mandar a versão leve do MP4 (`leve.sh`) e entregar a de qualidade máxima no chat. Enviar JPG e MP4 com `disableConversionToGoogleType`, senão a capa vira documento. Se o download do ElevenLabs falhar, usar os áudios que a pessoa puser em `Fluentinho/Áudios`.
 
 ## Roteiros
-Feitos: 04 Pizza, 05 Eu te amo, 06 Baguete (v01, cerca de 26 s cada).
+Feitos: 04 Pizza, 05 Eu te amo, 06 Baguete (v01, cerca de 26 s cada), 07 Que língua é essa (v01, 28,4 s).
+Montados em `kit/roteiros/`, esperando vozes: 08 (faltam `08_es1`, `08_sig`, `08_use`, `08_es2`) e 09 (todas). Textos das falas no próprio roteiro. No 09 quem paga é "a amiga", com a voz da Bella.
 Feito: 02 Gift (v02, 22,8 s, com encerramento do link da bio). Estilo ainda sem aprovação explícita.
 
 - **01 Inglês na viagem, 16 s.** 0-4 Lingo corre com a mala: "Como pergunto onde fica o portão 12?" 4-11 placa e "Where's gate twelve?", pausa para repetir, tradução "Onde fica o portão 12?". 11-16 número 8: "E agora?" "Where's gate eight?"

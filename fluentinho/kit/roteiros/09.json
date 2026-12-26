@@ -1,0 +1,91 @@
+{
+ "nome": "09_quem-paga_EN_v01",
+ "cenas": [
+  {
+   "bg": "roxo",
+   "pose": "menu",
+   "pergunta": "Quem paga<br>a conta?",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "It’s on me!",
+   "grande": 1,
+   "nome": 1,
+   "falas": [
+    {
+     "arq": "09_a",
+     "texto": "Na pizzaria, sua amiga fala:"
+    },
+    {
+     "arq": "09_en",
+     "texto": "It's on me!",
+     "card": 1,
+     "gap": 0.15
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "menta",
+   "pose": "pensa",
+   "titulo": "Quem paga?",
+   "opcoes": [
+    "A amiga",
+    "O Lingo",
+    "Cada um o seu"
+   ],
+   "resposta": 0,
+   "falas": [
+    {
+     "arq": "09_op",
+     "texto": "Quem paga? Letra A, a amiga. Letra B, o Lingo. Ou letra C, cada um paga o seu?",
+     "opcoes": 1,
+     "mudo_legenda": 1
+    }
+   ],
+   "conta": 3,
+   "depois": [
+    {
+     "arq": "09_resp",
+     "texto": "Letra A, a amiga!",
+     "revela": 1
+    }
+   ],
+   "fim": 0.4
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "flag": "uk",
+   "idioma": "em inglês",
+   "frase": "It’s *on me!*",
+   "grande": 1,
+   "trad": "É por minha conta!",
+   "falas": [
+    {
+     "arq": "09_en",
+     "texto": "It's on me!",
+     "card": 1
+    },
+    {
+     "arq": "09_pt",
+     "texto": "É por minha conta!",
+     "trad": 1,
+     "gap": 0.35
+    }
+   ],
+   "fim": 0.6
+  },
+  {
+   "bg": "roxo",
+   "pose": "pizza",
+   "titulo": "Oba!<br>Sobremesa!",
+   "falas": [
+    {
+     "arq": "09_fim",
+     "texto": "Oba! Então eu quero sobremesa!"
+    }
+   ],
+   "fim": 0.5
+  }
+ ]
+}

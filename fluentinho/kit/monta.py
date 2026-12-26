@@ -11,21 +11,23 @@ def audio(a,vel=1):
 F=[];falta=[];t=0;C=R["cenas"]+[dict(tipo="logo",bg="roxo",falas=[dict(arq="6",texto="")],atraso=.15,dur=3.0),dict(tipo="bio",bg="amarelo",falas=[dict(arq="7",texto="",mudo_legenda=1)],atraso=.15,dur=3.2)]
 for i,c in enumerate(C):
     c["ini"]=t;q=t+c.get("atraso",.35)
-    for f in c["falas"]:
+    for f in c["falas"]+["conta"]*("conta" in c)+c.get("depois",[]):
+        if f=="conta":c["containi"]=q+.1;q+=.25+c["conta"];continue
         q+=f.get("gap",0);v=f.get("vel",1);x=audio(f["arq"],v)
         if x is None:falta.append(f["arq"]);n=.5+len(f["texto"])*.062;ws=f["texto"].split();W=[[w,n*j/len(ws)] for j,w in enumerate(ws)]
         else:n=len(x)/S;p=f"vo/{f['arq']}.json";W=[[w,s/v] for w,s in json.load(open(p))] if os.path.exists(p) else []
         if f.get("card"):c["card"]=q
-        if f.get("trad"):c["tradt"]=q
+        if f.get("trad"):c["tradt"]=q+(W[f["trad_em"]][1] if "trad_em" in f else 0)
+        if f.get("revela"):c["revela"]=q
+        if f.get("opcoes"):c["opt"]=[q+next(s for w,s in W if w.strip(".,:?!")==L) for L in "ABC"]
         # legenda so nas falas em portugues; a frase estrangeira ja esta no cartao
-        F.append(dict(t=q,dur=n,x=x,palavras=W,legenda=not(f.get("card") or f.get("mudo_legenda"))));q+=n
-    if "conta" in c:c["containi"]=q+.1;q+=.1+c["conta"]
+        F.append(dict(t=q,dur=n,x=x,palavras=W,legenda=bool(f.get("legenda")) or not(f.get("card") or f.get("mudo_legenda"))));q+=n
     t=c["ini"]+c["dur"] if "dur" in c else q+c.get("fim",.1)
     c["fimabs"]=t
 for a,b in zip(F,F[1:]+[None]):
     cena=next(c for c in C if c["ini"]<=a["t"]<c["fimabs"]);a["ate"]=min(cena["fimabs"],b["t"] if b else 1e9)
 D=round(t*30)/30;N=int(D*S);mus,fx,vo=(np.zeros(N) for _ in range(3))
-tr={"04":-2,"05":-5,"06":3}.get(K,0);B=.45;n=0;m=0
+tr={"04":-2,"05":-5,"06":3,"07":-3,"08":2,"09":-4}.get(K,0);B=.45;n=0;m=0
 while m<D-.75:
     ch=CH[(n//8)%4];s=n%8
     if s in(0,3,6):add(mus,m,pluck(mid(ch[0]-12+tr),.5),.5)
@@ -38,6 +40,8 @@ for c in C:
     if c["ini"]:add(fx,c["ini"]-.2,whoosh(),.5)
     if "card" in c:add(fx,c["card"]-.05,pop(),.35)
     if "tradt" in c:add(fx,c["tradt"],pop(),.3)
+    for o in c.get("opt",[]):add(fx,o-.05,pop(),.3)
+    if "revela" in c:add(fx,c["revela"],bell(88,1.2),.16);add(fx,c["revela"]+.09,bell(93,1.2),.14)
     if "containi" in c:
         for j in range(3):add(fx,c["containi"]+j*c["conta"]/3,bell(84,.25),.16)
         add(fx,c["containi"]+c["conta"]-.05,bell(91,.8),.16)
