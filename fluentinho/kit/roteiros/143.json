@@ -46,7 +46,7 @@
    "depois": [
     {
      "arq": "resp_A",
-     "texto": "Resposta: letra A!",
+     "texto": "A resposta é a letra A!",
      "revela": 1
     }
    ],

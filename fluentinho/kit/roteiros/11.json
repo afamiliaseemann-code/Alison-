@@ -46,7 +46,7 @@
    "depois": [
     {
      "arq": "resp_B",
-     "texto": "Resposta: letra B!",
+     "texto": "A resposta é a letra B!",
      "revela": 1
     }
    ],
@@ -74,5 +74,6 @@
    ],
    "fim": 0.9
   }
- ]
+ ],
+ "voz": "propria"
 }

@@ -7,7 +7,7 @@
    "pergunta": "Parece “vaso”,<br>mas não é!",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "vaso",
+   "frase": "el vaso",
    "grande": 1,
    "nome": 1,
    "falas": [
@@ -17,7 +17,7 @@
     },
     {
      "arq": "12_f1",
-     "texto": "vaso",
+     "texto": "el vaso",
      "card": 1,
      "gap": 0.2
     }
@@ -29,7 +29,7 @@
    "pose": "susto",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "*vaso*",
+   "frase": "el *vaso*",
    "grande": 1,
    "trad": "copo",
    "falas": [
@@ -50,7 +50,7 @@
    "pergunta": "E como se<br>diz “vaso”?",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "*jarrón*",
+   "frase": "el *jarrón*",
    "grande": 1,
    "trad": "vaso",
    "falas": [
@@ -60,7 +60,7 @@
     },
     {
      "arq": "12_f2",
-     "texto": "jarrón",
+     "texto": "el jarrón",
      "card": 1,
      "gap": 0.4
     }
@@ -70,16 +70,17 @@
   {
    "bg": "amarelo",
    "pose": "fones",
-   "repita": "jarrón",
+   "repita": "el jarrón",
    "flag": "es",
    "falas": [
     {
      "arq": "12_f2",
-     "texto": "jarrón",
+     "texto": "el jarrón",
      "mudo_legenda": 1
     }
    ],
    "conta": 2.4
   }
- ]
+ ],
+ "voz": "propria"
 }

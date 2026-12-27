@@ -40,7 +40,7 @@ Três vídeos novos por dia, com capa, salvos no Drive. Sempre terminar os três
 **Trava:** parar quando o uso do Claude chegar em 75%, na janela de 5 horas ou na semanal. Ver com `list_events` da própria sessão, kinds `rate_limit_event`, campo `unifiedWindows`. Conferir antes de cada vídeo; entregar o que estiver pronto e avisar.
 1. `python3 dia.py proximos 3` escreve os roteiros e legendas e lista as falas que faltam (arquivo, voz, texto).
 2. Prioridade é a voz do ElevenLabs. `account_get_usage` e `python3 dia.py checar USADO LIMITE`: ao chegar em 75% não gastar mais créditos até renovar. A conta também é usada fora deste projeto. Gravar uma fala por vez, `generations_count` 1, flow `tk0jZXzlMCSU0NqTyYET`, e baixar com `baixa.py`.
-3. Se não der (75%, fila ocupada, erro), não insistir: `python3 voz.py NN NN NN` gera voz própria sem créditos (`./instala_voz.sh` uma vez por máquina). Um vídeo nunca mistura as duas vozes. Palavra solta em espanhol (falso amigo) pode sair ruim: conferir e, se preciso, falar com artigo ("el jarrón").
+3. Se não der (75%, fila ocupada, erro), não insistir: `python3 voz.py NN NN NN` gera voz própria sem créditos (`./instala_voz.sh` uma vez por máquina). Um vídeo nunca mistura as duas vozes. Palavra solta em espanhol (falso amigo) pode sair ruim: conferir e, se preciso, falar com artigo ("el jarrón"). No roteiro, trocar também `frase`/`repita`, e gravar com `voz.grava('NN_f1','el jarrón.','es')`.
 4. `./video.sh NN 3`, `./confere.sh NN NN NN` (olhar `out/folha.png` e as transcrições), `./entrega.sh NN` e enviar ao Drive.
 5. `python3 dia.py feito NN`, commit e push na branch de trabalho.
 

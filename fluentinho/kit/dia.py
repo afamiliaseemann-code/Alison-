@@ -30,7 +30,7 @@ def monta(p):
         _,l,pose,tipo,fr,tr,A,B,C,ok=x;g=FL.get(l,l);v=ap(fr.split("~")[0]);per="Que língua é essa?" if tipo=="L" else "O que isso quer dizer?";i="ABC".index(ok)
         ab=f("07_a" if tipo=="L" else "ab_significa","pt",per,"curious")
         c=[dict(bg=BG[0],pose=pose,pergunta=br(per),idioma="Escuta só..." if tipo=="L" else NO[l],frase=v,nome=1,falas=[ab,f("f1",l,fr,card=1,gap=.3)],fim=.5,**({} if tipo=="L" else dict(flag=g))),
-           dict(bg=BG[1],pose="pensa",titulo=per if tipo=="L" else "O que quer dizer?",opcoes=[A,B,C],resposta=i,flag=g if tipo=="L" else None,falas=[f("op","pt",f"Letra A: {A.rstrip('!?')}. Letra B: {B.rstrip('!?')}. Ou letra C: {C.rstrip('!?')}?","playful",opcoes=1,mudo_legenda=1)],conta=3,depois=[f("resp_"+ok,"pt",f"Resposta: letra {ok}!","excited",revela=1)],fim=.5),
+           dict(bg=BG[1],pose="pensa",titulo=per if tipo=="L" else "O que quer dizer?",opcoes=[A,B,C],resposta=i,flag=g if tipo=="L" else None,falas=[f("op","pt",f"Letra A: {A.rstrip('!?')}. Letra B: {B.rstrip('!?')}. Ou letra C: {C.rstrip('!?')}?","playful",opcoes=1,mudo_legenda=1)],conta=3,depois=[f("resp_"+ok,"pt",f"A resposta é a letra {ok}!","excited",revela=1)],fim=.5),
            dict(bg=BG[2],pose="wave",flag=g,idioma=NO[l],frase=v,trad=tr,falas=[f("f1",l,fr,card=1),f("t1","pt",re.sub(r"\(.*?\)","",tr).strip(),"cheerful",trad=1,gap=.35)],fim=.9)]
         if tipo=="L" and BG[1]=="amarelo":c[1]["bg"]="roxo"
         leg=f"{per} {{}} A, B ou C?\nResponde antes de ver o final!\nMarca quem jura que sabe tudo de idiomas."
