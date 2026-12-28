@@ -57,11 +57,11 @@
    "idioma": "em francês",
    "frase": "Un café au lait, s’il vous plaît.",
    "trad": "Um café com leite, por favor.",
-   "pergunta": "E com leite?",
+   "pergunta": "E o café com leite?",
    "falas": [
     {
      "arq": "16_q2",
-     "texto": "E com leite?"
+     "texto": "E o café com leite?"
     },
     {
      "arq": "16_f2",
@@ -72,5 +72,6 @@
    ],
    "fim": 1.4
   }
- ]
+ ],
+ "voz": "propria"
 }
