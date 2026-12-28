@@ -2,3 +2,5 @@ frames/
 out/
 mix.wav
 __pycache__/
+vo_a/
+vo_t/
