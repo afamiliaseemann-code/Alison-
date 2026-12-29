@@ -8,7 +8,7 @@ V=dict(en2=("am_michael","en-us",.95,1),es2=("em_alex","es",.95,1),fr2=("ff_siwi
 JA={"お元気ですか？":"oɡeŋki desɨ ka?","はい、元気です！":"hai, ɡeŋki desɨ!","コーヒーはいかがですか？":"koːçiː wa ikaɡa desɨ ka?","はい、お願いします！":"hai, oneɡai ɕimasɨ!","積ん読":"ʦɨndokɯ.","木漏れ日":"komoɾebi.","天ぷら！":"tempɯɾa!","漢字":"kaɴʥi.","おはようございます！":"ohajoː ɡoʣaimasɨ!","おはよう！":"ohajoː!","ありがとうございます！":"aɾiɡatoː ɡoʣaimasɨ!","ありがとう！":"aɾiɡatoː!","りんご":"ɾiŋɡo.","すみません！":"sɨmimaseɴ!","ごめんなさい！":"ɡomeɴ nasai!","これは何ですか？":"koɾe wa naɴ desɨ ka?","また明日！":"mata aɕita!","じゃあ、また！":"ʥaː, mata!","はじめまして！":"haʥimemaɕite!","よろしくお願いします。":"joɾoɕikɯ oneɡai ɕimasɨ.","いただきます！":"itadakimasɨ!","ごちそうさまでした！":"ɡoʨisoːsama deɕita!","大丈夫？":"daiʥoːbɯ?","おやすみ！":"ojasɨmi!","おやすみなさい。":"ojasɨmi nasai."}
 # palavra solta e curta sai com ruido: gera dentro de uma frase e corta (frase, segundos). Novas palavras ruins no confere.sh entram aqui.
 CURTA={("es","Agua"):("Agua, por favor.",.40),("fr","Eau"):("Eau. Merci beaucoup.",.28)}
-_k=_p=None;DIR="vo_p"
+_k=_p=None
 def apara(x):
     q=np.where(abs(x)>.01)[0];return x[max(0,q[0]-int(.03*SR)):q[-1]+int(.06*SR)] if len(q) else x
 def diz(t,l):
@@ -37,8 +37,8 @@ def grava(a,texto,l):
     for i,s in enumerate(P):
         x=diz(s,l);x=x*(.1/np.sqrt((x[abs(x)>.02]**2).mean()));n0=sum(map(len,out))/SR;d=len(x)/SR;ws=s.split();c=np.cumsum([0]+[len(w)+1 for w in ws])
         W+=[[w,round(n0+d*c[j]/c[-1],3)] for j,w in enumerate(ws)];out+=[x,np.zeros(int((.12 if s.endswith(":") else .22)*SR),np.float32)]
-    y=np.clip(np.concatenate(out),-1,1);sf.write("/tmp/_v.wav",y,SR);subprocess.run(["ffmpeg","-v","error","-y","-i","/tmp/_v.wav","-ar","44100","-b:a","128k",f"{DIR}/{a}.mp3"],check=True)
-    json.dump(W,open(f"{DIR}/{a}.json","w"),ensure_ascii=False);print(a,l,round(len(y)/SR,2),t)
+    y=np.clip(np.concatenate(out),-1,1);sf.write("/tmp/_v.wav",y,SR);subprocess.run(["ffmpeg","-v","error","-y","-i","/tmp/_v.wav","-ar","44100","-b:a","128k",f"vo_p/{a}.mp3"],check=True)
+    json.dump(W,open(f"vo_p/{a}.json","w"),ensure_ascii=False);print(a,l,round(len(y)/SR,2),t)
 FIM=[("6","Mais um neurônio desbloqueado!"),("7","Conheça nossas páginas: link na bio!")]
 if __name__=="__main__":
     import dia

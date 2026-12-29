@@ -13,7 +13,7 @@ try:
 except ImportError:sys.exit("sem faster-whisper: pip install faster-whisper")
 m=WhisperModel("small",compute_type="int8",cpu_threads=4);v=set()
 for k in sys.argv[1:]:
-    VO={"propria":"vo_p","alisson":"vo_a","primo":"vo_pt"}.get(json.load(open(f"roteiros/{k}.json")).get("voz"),"vo")
+    VO={"propria":"vo_p","alisson":"vo_a"}.get(json.load(open(f"roteiros/{k}.json")).get("voz"),"vo")
     for c in json.load(open(f"roteiros/{k}.json"))["cenas"]:
         for f in c["falas"]+c.get("depois",[]):
             if f["arq"] in v:continue

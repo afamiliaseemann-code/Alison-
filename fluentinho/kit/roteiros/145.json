@@ -6,11 +6,11 @@
    "pose": "susto",
    "titulo": "O Lingo<br>ficou rouco!",
    "selo": "Veio o primo!",
-   "nome": "Primo de Portugal",
+   "nome": "Primo do Lingo",
    "falas": [
     {
      "arq": "primo_0",
-     "texto": "Ora viva! O Lingo ficou rouco de tanto falar! Eu sou o primo dele, de Portugal, e vim para não ficares sem vídeo!"
+     "texto": "O Lingo ficou rouco de tanto falar! Eu sou o primo dele, e vim pra você não ficar sem vídeo!"
     }
    ],
    "fim": 0.3
@@ -86,5 +86,5 @@
    "fim": 1.4
   }
  ],
- "voz": "primo"
+ "voz": "propria"
 }
