@@ -1,76 +1,115 @@
 {
- "nome": "30_onde-fica-a-saida_ES_v01",
+ "nome": "30_niveis-espanhol_ES_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "mala",
-   "titulo": "Como achar a saída<br>em espanhol?",
+   "pose": "pensa",
+   "titulo": "3 palavras em espanhol.<br>A última engana!",
    "nome": 1,
    "falas": [
     {
      "arq": "30_a",
-     "texto": "Como achar a saída em espanhol?"
+     "texto": "Três palavras em espanhol. A última engana!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.25
   },
   {
    "bg": "menta",
    "pose": "wave",
+   "pergunta": "Nível 1:<br>fácil",
    "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Dónde está la salida?",
-   "trad": "Onde fica a saída?",
+   "idioma": "Nível 1: fácil",
+   "frase": "*la salida*",
+   "grande": 1,
+   "trad": "a saída",
    "falas": [
     {
-     "arq": "30_f1",
-     "texto": "¿Dónde está la salida?",
-     "card": 1
+     "arq": "nivel_1",
+     "texto": "Fácil!",
+     "mudo_legenda": 1
     },
     {
-     "arq": "30_t1",
-     "texto": "Onde fica a saída?",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "30_w1",
+     "texto": "la salida",
+     "card": 1,
+     "gap": 0.15
     }
    ],
-   "fim": 0.4
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "30_t1",
+     "texto": "a saída",
+     "trad": 1
+    }
+   ],
+   "fim": 0.7
   },
   {
    "bg": "roxo",
-   "pose": "fones",
-   "repita": "¿Dónde está la salida?",
+   "pose": "pensa",
+   "pergunta": "Nível 2:<br>médio",
    "flag": "es",
+   "idioma": "Nível 2: médio",
+   "frase": "*la ventana*",
+   "grande": 1,
+   "trad": "a janela",
    "falas": [
     {
-     "arq": "30_f1",
-     "texto": "¿Dónde está la salida?",
+     "arq": "nivel_2",
+     "texto": "Médio!",
      "mudo_legenda": 1
+    },
+    {
+     "arq": "30_w2",
+     "texto": "la ventana",
+     "card": 1,
+     "gap": 0.15
     }
    ],
-   "conta": 2.6
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "30_t2",
+     "texto": "a janela",
+     "trad": 1
+    }
+   ],
+   "fim": 0.7
   },
   {
    "bg": "amarelo",
-   "pose": "mala",
+   "pose": "susto",
+   "pergunta": "Nível 3:<br>engana!",
    "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Dónde está la entrada?",
-   "trad": "Onde fica a entrada?",
-   "pergunta": "E a entrada?",
+   "idioma": "Nível 3: engana!",
+   "frase": "*el polvo*",
+   "grande": 1,
+   "trad": "a poeira",
    "falas": [
     {
-     "arq": "30_q2",
-     "texto": "E a entrada?"
+     "arq": "nivel_3",
+     "texto": "Essa engana!",
+     "mudo_legenda": 1
     },
     {
-     "arq": "30_f2",
-     "texto": "¿Dónde está la entrada?",
+     "arq": "30_w3",
+     "texto": "el polvo",
      "card": 1,
-     "gap": 0.6
+     "gap": 0.15
     }
    ],
-   "fim": 1.4
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "30_t3",
+     "texto": "a poeira",
+     "trad": 1
+    }
+   ],
+   "fim": 1.2
   }
- ]
+ ],
+ "voz": "propria"
 }

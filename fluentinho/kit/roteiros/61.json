@@ -1,31 +1,78 @@
 {
- "nome": "61_falso-amigo-push_EN_v01",
+ "nome": "61_piada-push_EN_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "pensa",
-   "pergunta": "Parece “puxe”,<br>mas não é!",
-   "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "push",
-   "grande": 1,
+   "pose": "mala",
+   "titulo": "A porta que não<br>abre em inglês",
    "nome": 1,
    "falas": [
     {
      "arq": "61_a",
-     "texto": "Parece puxe, mas não é!"
-    },
-    {
-     "arq": "61_f1",
-     "texto": "push",
-     "card": 1,
-     "gap": 0.2
+     "texto": "A porta que não abre em inglês!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.25
   },
   {
    "bg": "amarelo",
+   "pose": "susto",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Push the door, please!",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "Tô puxando!",
+     "trad": "Lingo"
+    },
+    {
+     "lado": 0,
+     "texto": "No, no! Push!",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "Tô puxando com toda a força!",
+     "trad": "Lingo"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "61_c1",
+     "texto": "Push the door, please!",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.2
+    },
+    {
+     "arq": "61_c2",
+     "texto": "Tô puxando!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.2
+    },
+    {
+     "arq": "61_c3",
+     "texto": "No, no! Push!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.2
+    },
+    {
+     "arq": "61_c4",
+     "texto": "Tô puxando com toda a força!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.7
+  },
+  {
+   "bg": "menta",
    "pose": "susto",
    "flag": "uk",
    "idioma": "em inglês",
@@ -35,19 +82,35 @@
    "falas": [
     {
      "arq": "61_s",
-     "texto": "Em inglês, isso significa: empurre!",
+     "texto": "Em inglês, push é empurre!",
      "card": 1,
      "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "trad": 1
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
-   "bg": "menta",
+   "bg": "roxo",
    "pose": "wave",
-   "pergunta": "E como se<br>diz “puxe”?",
+   "flag": "uk",
+   "idioma": "O que foi dito",
+   "frase": "Push the door, please!",
+   "trad": "Empurre a porta, por favor!",
+   "falas": [
+    {
+     "arq": "61_c1",
+     "texto": "Push the door, please!",
+     "card": 1,
+     "trad": 1
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "amarelo",
+   "pose": "wave",
+   "pergunta": "E pra puxar?",
    "flag": "uk",
    "idioma": "em inglês",
    "frase": "*pull*",
@@ -56,30 +119,16 @@
    "falas": [
     {
      "arq": "61_q2",
-     "texto": "E como se diz puxe?"
+     "texto": "E pra puxar?"
     },
     {
      "arq": "61_f2",
      "texto": "pull",
      "card": 1,
-     "gap": 0.4
+     "gap": 0.3
     }
    ],
-   "fim": 1.1
-  },
-  {
-   "bg": "amarelo",
-   "pose": "fones",
-   "repita": "pull",
-   "flag": "uk",
-   "falas": [
-    {
-     "arq": "61_f2",
-     "texto": "pull",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.4
+   "fim": 1.2
   }
  ]
 }

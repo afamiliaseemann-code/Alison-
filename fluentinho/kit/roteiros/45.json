@@ -1,31 +1,78 @@
 {
- "nome": "45_falso-amigo-rat_DE_v01",
+ "nome": "45_piada-rat_DE_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "pergunta": "Parece “rato”,<br>mas não é!",
-   "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Rat",
-   "grande": 1,
+   "pose": "wave",
+   "titulo": "O alemão me<br>deu um rato?",
    "nome": 1,
    "falas": [
     {
      "arq": "45_a",
-     "texto": "Parece rato, mas não é!"
-    },
-    {
-     "arq": "45_f1",
-     "texto": "Rat",
-     "card": 1,
-     "gap": 0.2
+     "texto": "O alemão quer me dar um rato?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.25
   },
   {
    "bg": "menta",
+   "pose": "susto",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Ich habe einen Rat für dich!",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "Um rato? Pra mim?",
+     "trad": "Lingo"
+    },
+    {
+     "lado": 0,
+     "texto": "Einen guten Rat!",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "Rato bom é rato longe!",
+     "trad": "Lingo"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "45_c1",
+     "texto": "Ich habe einen Rat für dich!",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.2
+    },
+    {
+     "arq": "45_c2",
+     "texto": "Um rato? Pra mim?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.2
+    },
+    {
+     "arq": "45_c3",
+     "texto": "Einen guten Rat!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.2
+    },
+    {
+     "arq": "45_c4",
+     "texto": "Rato bom é rato longe!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.7
+  },
+  {
+   "bg": "roxo",
    "pose": "susto",
    "flag": "de",
    "idioma": "em alemão",
@@ -35,19 +82,35 @@
    "falas": [
     {
      "arq": "45_s",
-     "texto": "Em alemão, isso significa: conselho!",
+     "texto": "Em alemão, Rat é conselho!",
      "card": 1,
      "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "trad": 1
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
-   "bg": "roxo",
+   "bg": "amarelo",
    "pose": "wave",
-   "pergunta": "E como se<br>diz “rato”?",
+   "flag": "de",
+   "idioma": "O que foi dito",
+   "frase": "Ich habe einen Rat für dich!",
+   "trad": "Tenho um conselho pra você!",
+   "falas": [
+    {
+     "arq": "45_c1",
+     "texto": "Ich habe einen Rat für dich!",
+     "card": 1,
+     "trad": 1
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "menta",
+   "pose": "wave",
+   "pergunta": "E o bicho<br>rato?",
    "flag": "de",
    "idioma": "em alemão",
    "frase": "*Ratte*",
@@ -56,30 +119,16 @@
    "falas": [
     {
      "arq": "45_q2",
-     "texto": "E como se diz rato?"
+     "texto": "E o bicho rato?"
     },
     {
      "arq": "45_f2",
      "texto": "Ratte",
      "card": 1,
-     "gap": 0.4
+     "gap": 0.3
     }
    ],
-   "fim": 1.1
-  },
-  {
-   "bg": "amarelo",
-   "pose": "fones",
-   "repita": "Ratte",
-   "flag": "de",
-   "falas": [
-    {
-     "arq": "45_f2",
-     "texto": "Ratte",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.4
+   "fim": 1.2
   }
  ]
 }

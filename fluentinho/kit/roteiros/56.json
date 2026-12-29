@@ -1,76 +1,112 @@
 {
- "nome": "56_um-cafe-por-favor_DE_v01",
+ "nome": "56_escola-x-vida-real_DE_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "cafe",
-   "titulo": "Como pedir um<br>café em alemão?",
+   "pose": "wave",
+   "titulo": "Alemão da escola<br>x vida real",
    "nome": 1,
    "falas": [
     {
      "arq": "56_a",
-     "texto": "Como pedir um café em alemão?"
+     "texto": "Alemão da escola, ou da vida real?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.3
   },
   {
    "bg": "roxo",
-   "pose": "wave",
+   "pose": "pensa",
+   "titulo": "“Tchau!”",
    "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Einen Kaffee, bitte.",
-   "trad": "Um café, por favor.",
-   "falas": [
+   "chat": [
     {
-     "arq": "56_f1",
-     "texto": "Einen Kaffee, bitte.",
-     "card": 1
+     "lado": 0,
+     "texto": "Auf Wiedersehen!",
+     "trad": "Na escola"
     },
     {
-     "arq": "56_t1",
-     "texto": "Um café, por favor.",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Tschüss!",
+     "trad": "Na vida real"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "56_p1",
+     "texto": "Tchau!",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "56_e1",
+     "texto": "Auf Wiedersehen!",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "56_r1",
+     "texto": "Tschüss!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "amarelo",
-   "pose": "fones",
-   "repita": "Einen Kaffee, bitte.",
+   "pose": "coracao",
+   "titulo": "“Tudo bem?”",
    "flag": "de",
-   "falas": [
+   "chat": [
     {
-     "arq": "56_f1",
-     "texto": "Einen Kaffee, bitte.",
-     "mudo_legenda": 1
+     "lado": 0,
+     "texto": "Wie geht es Ihnen?",
+     "trad": "Na escola"
+    },
+    {
+     "lado": 1,
+     "texto": "Wie geht’s?",
+     "trad": "Na vida real"
     }
    ],
-   "conta": 2.6
+   "falas": [
+    {
+     "arq": "56_p2",
+     "texto": "Tudo bem?",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "56_e2",
+     "texto": "Wie geht es Ihnen?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "56_r2",
+     "texto": "Wie geht's?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "roxo",
-   "pose": "cafe",
+   "pose": "fones",
+   "repita": "Tschüss!",
    "flag": "de",
-   "idioma": "em alemão",
-   "frase": "Mit Milch, bitte.",
-   "trad": "Com leite, por favor.",
-   "pergunta": "E com leite?",
    "falas": [
     {
-     "arq": "56_q2",
-     "texto": "E com leite?"
-    },
-    {
-     "arq": "56_f2",
-     "texto": "Mit Milch, bitte.",
-     "card": 1,
-     "gap": 0.6
+     "arq": "56_r1",
+     "texto": "Tschüss!",
+     "mudo_legenda": 1
     }
    ],
-   "fim": 1.4
+   "conta": 2.4
   }
  ]
 }

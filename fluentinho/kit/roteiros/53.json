@@ -1,31 +1,78 @@
 {
- "nome": "53_falso-amigo-exquisito_ES_v01",
+ "nome": "53_piada-exquisito_ES_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "pensa",
-   "pergunta": "Parece “esquisito”,<br>mas não é!",
-   "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "exquisito",
-   "grande": 1,
+   "pose": "menu",
+   "titulo": "Falaram mal da<br>minha comida!",
    "nome": 1,
    "falas": [
     {
      "arq": "53_a",
-     "texto": "Parece esquisito, mas não é!"
-    },
-    {
-     "arq": "53_f1",
-     "texto": "exquisito",
-     "card": 1,
-     "gap": 0.2
+     "texto": "Falaram mal da minha comida!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.25
   },
   {
    "bg": "roxo",
+   "pose": "susto",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "¡Tu comida está exquisita!",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "Esquisita?",
+     "trad": "Lingo"
+    },
+    {
+     "lado": 0,
+     "texto": "¡Sí! ¡Muy exquisita!",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "Então devolve o prato!",
+     "trad": "Lingo"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "53_c1",
+     "texto": "¡Tu comida está exquisita!",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.2
+    },
+    {
+     "arq": "53_c2",
+     "texto": "Esquisita?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.2
+    },
+    {
+     "arq": "53_c3",
+     "texto": "¡Sí! ¡Muy exquisita!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.2
+    },
+    {
+     "arq": "53_c4",
+     "texto": "Então devolve o prato!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.7
+  },
+  {
+   "bg": "amarelo",
    "pose": "susto",
    "flag": "es",
    "idioma": "em espanhol",
@@ -35,19 +82,35 @@
    "falas": [
     {
      "arq": "53_s",
-     "texto": "Em espanhol, isso significa: delicioso!",
+     "texto": "Em espanhol, exquisito é delicioso! Era elogio!",
      "card": 1,
      "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "trad": 1
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
-   "bg": "amarelo",
+   "bg": "menta",
    "pose": "wave",
-   "pergunta": "E como se diz<br>“esquisito”?",
+   "flag": "es",
+   "idioma": "O que foi dito",
+   "frase": "¡Tu comida está exquisita!",
+   "trad": "Sua comida está deliciosa!",
+   "falas": [
+    {
+     "arq": "53_c1",
+     "texto": "¡Tu comida está exquisita!",
+     "card": 1,
+     "trad": 1
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E esquisito?",
    "flag": "es",
    "idioma": "em espanhol",
    "frase": "*raro*",
@@ -56,30 +119,16 @@
    "falas": [
     {
      "arq": "53_q2",
-     "texto": "E como se diz esquisito?"
+     "texto": "E esquisito?"
     },
     {
      "arq": "53_f2",
      "texto": "raro",
      "card": 1,
-     "gap": 0.4
+     "gap": 0.3
     }
    ],
-   "fim": 1.1
-  },
-  {
-   "bg": "roxo",
-   "pose": "fones",
-   "repita": "raro",
-   "flag": "es",
-   "falas": [
-    {
-     "arq": "53_f2",
-     "texto": "raro",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.4
+   "fim": 1.2
   }
  ]
 }

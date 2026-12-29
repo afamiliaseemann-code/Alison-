@@ -1,76 +1,112 @@
 {
- "nome": "44_um-lugar-na-janela-por-favor_EN_v01",
+ "nome": "44_escola-x-vida-real_EN_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "mala",
-   "titulo": "Janela ou corredor<br>no avião?",
+   "pose": "fones",
+   "titulo": "Inglês da escola<br>x vida real",
    "nome": 1,
    "falas": [
     {
      "arq": "44_a",
-     "texto": "Janela ou corredor no avião?"
+     "texto": "Inglês da escola, ou da vida real?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.3
   },
   {
    "bg": "roxo",
-   "pose": "wave",
+   "pose": "pensa",
+   "titulo": "“E aí?”",
    "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "A window seat, please.",
-   "trad": "Um lugar na janela, por favor.",
-   "falas": [
+   "chat": [
     {
-     "arq": "44_f1",
-     "texto": "A window seat, please.",
-     "card": 1
+     "lado": 0,
+     "texto": "How are you?",
+     "trad": "Na escola"
     },
     {
-     "arq": "44_t1",
-     "texto": "Um lugar na janela, por favor.",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "What’s up?",
+     "trad": "Na vida real"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "44_p1",
+     "texto": "E aí?",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "44_e1",
+     "texto": "How are you?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "44_r1",
+     "texto": "What's up?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "amarelo",
-   "pose": "fones",
-   "repita": "A window seat, please.",
+   "pose": "coracao",
+   "titulo": "“Tchau!”",
    "flag": "uk",
-   "falas": [
+   "chat": [
     {
-     "arq": "44_f1",
-     "texto": "A window seat, please.",
-     "mudo_legenda": 1
+     "lado": 0,
+     "texto": "Goodbye!",
+     "trad": "Na escola"
+    },
+    {
+     "lado": 1,
+     "texto": "See ya!",
+     "trad": "Na vida real"
     }
    ],
-   "conta": 2.6
+   "falas": [
+    {
+     "arq": "44_p2",
+     "texto": "Tchau!",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "44_e2",
+     "texto": "Goodbye!",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "44_r2",
+     "texto": "See ya!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "roxo",
-   "pose": "mala",
+   "pose": "fones",
+   "repita": "What’s up?",
    "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "An aisle seat, please.",
-   "trad": "Um lugar no corredor, por favor.",
-   "pergunta": "E se quiser<br>corredor?",
    "falas": [
     {
-     "arq": "44_q2",
-     "texto": "E se quiser corredor?"
-    },
-    {
-     "arq": "44_f2",
-     "texto": "An aisle seat, please.",
-     "card": 1,
-     "gap": 0.6
+     "arq": "44_r1",
+     "texto": "What's up?",
+     "mudo_legenda": 1
     }
    ],
-   "fim": 1.4
+   "conta": 2.4
   }
  ]
 }

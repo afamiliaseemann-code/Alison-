@@ -1,116 +1,118 @@
 {
- "nome": "31_bom-dia-5-idiomas_MULTI_v01",
+ "nome": "31_borboleta-5-idiomas_MULTI_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "cafe",
-   "titulo": "“Bom dia” em<br>5 idiomas",
+   "pose": "pensa",
+   "titulo": "“Borboleta”<br>em 5 idiomas",
+   "selo": "Espera o alemão!",
    "nome": 1,
    "falas": [
     {
      "arq": "31_a",
-     "texto": "Como se diz bom dia em cinco idiomas?"
+     "texto": "Borboleta em cinco idiomas. Espera o alemão!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.3
   },
   {
    "bg": "amarelo",
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Good morning!",
+   "frase": "butterfly",
    "grande": 1,
    "n": 1,
    "falas": [
     {
      "arq": "31_en",
-     "texto": "Good morning!",
+     "texto": "butterfly",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "menta",
    "pose": "coracao",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "¡Buenos días!",
+   "frase": "mariposa",
    "grande": 1,
    "n": 2,
    "falas": [
     {
      "arq": "31_es",
-     "texto": "¡Buenos días!",
+     "texto": "mariposa",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "roxo",
    "pose": "boina",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "Bonjour !",
+   "frase": "papillon",
    "grande": 1,
    "n": 3,
    "falas": [
     {
      "arq": "31_fr",
-     "texto": "Bonjour !",
+     "texto": "papillon",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "amarelo",
    "pose": "pizza",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Buongiorno!",
+   "frase": "farfalla",
    "grande": 1,
    "n": 4,
    "falas": [
     {
      "arq": "31_it",
-     "texto": "Buongiorno!",
+     "texto": "farfalla",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "menta",
-   "pose": "fones",
+   "pose": "susto",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Guten Morgen!",
+   "frase": "Schmetterling",
    "grande": 1,
    "n": 5,
    "falas": [
     {
      "arq": "31_de",
-     "texto": "Guten Morgen!",
+     "texto": "Schmetterling",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 1.2
   },
   {
    "bg": "amarelo",
    "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
+   "titulo": "Calma, é só<br>uma borboleta!",
+   "selo": "Qual ganhou?",
    "falas": [
     {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "31_z",
+     "texto": "Calma, é só uma borboleta! Qual você achou mais bonita?"
     }
    ],
-   "fim": 0.9
+   "fim": 1.0
   }
- ]
+ ],
+ "voz": "propria"
 }

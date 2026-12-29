@@ -1,31 +1,91 @@
 {
- "nome": "29_falso-amigo-burro_IT_v01",
+ "nome": "29_piada-burro_IT_v01",
  "cenas": [
   {
    "bg": "menta",
-   "pose": "pensa",
-   "pergunta": "Parece “burro”,<br>mas não é!",
-   "flag": "it",
-   "idioma": "em italiano",
-   "frase": "burro",
-   "grande": 1,
-   "nome": 1,
+   "pose": "menu",
+   "titulo": "O garçom italiano<br>me xingou?",
    "falas": [
     {
      "arq": "29_a",
-     "texto": "Parece burro, mas não é!"
-    },
-    {
-     "arq": "29_f1",
-     "texto": "burro",
-     "card": 1,
-     "gap": 0.2
+     "texto": "O garçom italiano me xingou?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.25
+  },
+  {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "O Lingo tá<br>doente!",
+   "selo": "Veio o primo!",
+   "nome": "Primo do Lingo",
+   "falas": [
+    {
+     "arq": "primo_4",
+     "texto": "O Lingo tá doente hoje, coitado! Eu sou o primo dele!"
+    }
+   ],
+   "fim": 0.3
   },
   {
    "bg": "roxo",
+   "pose": "susto",
+   "chat": [
+    {
+     "lado": 0,
+     "texto": "Vuole il burro?",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "Burro é você!",
+     "trad": "Lingo"
+    },
+    {
+     "lado": 0,
+     "texto": "Il burro! Per il pane!",
+     "trad": "???"
+    },
+    {
+     "lado": 1,
+     "texto": "E ainda chamou o pão de burro!",
+     "trad": "Lingo"
+    }
+   ],
+   "falas": [
+    {
+     "arq": "29_c1",
+     "texto": "Vuole il burro?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.2
+    },
+    {
+     "arq": "29_c2",
+     "texto": "Burro é você!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.2
+    },
+    {
+     "arq": "29_c3",
+     "texto": "Il burro! Per il pane!",
+     "mudo_legenda": 1,
+     "chat": 2,
+     "gap": 0.2
+    },
+    {
+     "arq": "29_c4",
+     "texto": "E ainda chamou o pão de burro!",
+     "mudo_legenda": 1,
+     "chat": 3,
+     "gap": 0.2
+    }
+   ],
+   "fim": 0.7
+  },
+  {
+   "bg": "amarelo",
    "pose": "susto",
    "flag": "it",
    "idioma": "em italiano",
@@ -35,19 +95,35 @@
    "falas": [
     {
      "arq": "29_s",
-     "texto": "Em italiano, isso significa: manteiga!",
+     "texto": "Em italiano, burro é manteiga!",
      "card": 1,
      "legenda": 1,
-     "trad": 1,
-     "trad_em": 4
+     "trad": 1
     }
    ],
-   "fim": 0.9
+   "fim": 0.4
   },
   {
-   "bg": "amarelo",
+   "bg": "menta",
    "pose": "wave",
-   "pergunta": "E como se<br>diz “burro”?",
+   "flag": "it",
+   "idioma": "O que foi dito",
+   "frase": "Vuole il burro?",
+   "trad": "Quer manteiga?",
+   "falas": [
+    {
+     "arq": "29_c1",
+     "texto": "Vuole il burro?",
+     "card": 1,
+     "trad": 1
+    }
+   ],
+   "fim": 1.3
+  },
+  {
+   "bg": "roxo",
+   "pose": "wave",
+   "pergunta": "E o bicho<br>burro?",
    "flag": "it",
    "idioma": "em italiano",
    "frase": "*asino*",
@@ -56,30 +132,17 @@
    "falas": [
     {
      "arq": "29_q2",
-     "texto": "E como se diz burro?"
+     "texto": "E o bicho burro?"
     },
     {
      "arq": "29_f2",
      "texto": "asino",
      "card": 1,
-     "gap": 0.4
+     "gap": 0.3
     }
    ],
-   "fim": 1.1
-  },
-  {
-   "bg": "roxo",
-   "pose": "fones",
-   "repita": "asino",
-   "flag": "it",
-   "falas": [
-    {
-     "arq": "29_f2",
-     "texto": "asino",
-     "mudo_legenda": 1
-    }
-   ],
-   "conta": 2.4
+   "fim": 1.2
   }
- ]
+ ],
+ "voz": "propria"
 }

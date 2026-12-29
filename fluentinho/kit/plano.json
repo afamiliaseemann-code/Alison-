@@ -332,48 +332,83 @@
 },
 {
 "n": "29",
-"tema": "falso-amigo-burro",
+"tema": "piada-burro",
 "idioma": "IT",
-"feito": null,
+"feito": "2026-12-29",
 "dados": [
-"V",
+"P",
 "it",
-"burro",
+"menu",
+"O garçom italiano me xingou?",
+"O garçom italiano me xingou?",
+[
+[
+"o",
+"Vuole il burro?",
+"Quer manteiga?"
+],
+[
+"L",
+"Burro é você!"
+],
+[
+"o",
+"Il burro! Per il pane!",
+"A manteiga! Pro pão!"
+],
+[
+"L",
+"E ainda chamou o pão de burro!"
+]
+],
 "burro",
 "manteiga",
-"asino"
+"Em italiano, burro é manteiga!",
+"E o bicho burro?",
+"asino",
+"burro"
 ]
 },
 {
 "n": "30",
-"tema": "onde-fica-a-saida",
+"tema": "niveis-espanhol",
 "idioma": "ES",
 "feito": null,
 "dados": [
-"F",
+"N",
 "es",
-"mala",
-"Como achar a saída em espanhol?",
-"¿Dónde está la salida?",
-"Onde fica a saída?",
-"E a entrada?",
-"¿Dónde está la entrada?",
-"Onde fica a entrada?"
+"pensa",
+"3 palavras em espanhol. A última engana!",
+"Três palavras em espanhol. A última engana!",
+[
+"la salida",
+"a saída~A saída!"
+],
+[
+"la ventana",
+"a janela~A janela!"
+],
+[
+"el polvo",
+"a poeira~Poeira! O bicho polvo é pulpo!"
+]
 ]
 },
 {
 "n": "31",
-"tema": "bom-dia-5-idiomas",
+"tema": "borboleta-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
 "dados": [
-"M",
-"bom dia",
-"Good morning!",
-"¡Buenos días!",
-"Bonjour !",
-"Buongiorno!",
-"Guten Morgen!"
+"A",
+"borboleta",
+"Borboleta em cinco idiomas. Espera o alemão!",
+"Calma, é só uma borboleta!",
+"butterfly",
+"mariposa",
+"papillon",
+"farfalla",
+"Schmetterling"
 ]
 },
 {
@@ -413,19 +448,25 @@
 },
 {
 "n": "34",
-"tema": "voce-pode-repetir",
+"tema": "escola-x-vida-real",
 "idioma": "FR",
 "feito": null,
 "dados": [
-"F",
+"X",
 "fr",
-"fones",
-"E se você não entender o francês?",
-"Vous pouvez répéter ?",
-"Você pode repetir?",
-"E mais devagar?",
-"Plus lentement, s'il vous plaît.",
-"Mais devagar, por favor."
+"boina",
+"Francês da escola x vida real",
+"Francês da escola, ou da vida real?",
+[
+"Comment allez-vous ?",
+"Ça va ?",
+"Tudo bem?"
+],
+[
+"Je ne sais pas.",
+"Aucune idée !",
+"Não faço ideia!"
+]
 ]
 },
 {
@@ -465,16 +506,41 @@
 },
 {
 "n": "37",
-"tema": "falso-amigo-entendre",
+"tema": "piada-entendre",
 "idioma": "FR",
 "feito": null,
 "dados": [
-"V",
+"P",
 "fr",
+"fones",
+"Ligação em francês dá nisso!",
+"Ligação em francês dá nisso!",
+[
+[
+"o",
+"Allô ? Tu m'entends ?",
+"Alô? Está me ouvindo?"
+],
+[
+"L",
+"Entendo nada!"
+],
+[
+"o",
+"Tu ne m'entends pas ?",
+"Não está me ouvindo?"
+],
+[
+"L",
+"Não! Eu não falo francês!"
+]
+],
 "entendre",
-"entender",
 "ouvir",
-"comprendre"
+"Em francês, entendre é ouvir!",
+"E entender?",
+"comprendre",
+"entender"
 ]
 },
 {
@@ -531,17 +597,19 @@
 },
 {
 "n": "41",
-"tema": "boa-noite-5-idiomas",
+"tema": "hospital-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
 "dados": [
-"M",
-"boa noite",
-"Good night!",
-"¡Buenas noches!",
-"Bonne nuit !",
-"Buonanotte!",
-"Gute Nacht!"
+"A",
+"hospital",
+"Hospital em cinco idiomas. Espera o alemão!",
+"Calma, é só um hospital!",
+"hospital",
+"hospital",
+"hôpital",
+"ospedale",
+"Krankenhaus"
 ]
 },
 {
@@ -581,33 +649,64 @@
 },
 {
 "n": "44",
-"tema": "um-lugar-na-janela-por-favor",
+"tema": "escola-x-vida-real",
 "idioma": "EN",
 "feito": null,
 "dados": [
-"F",
+"X",
 "en",
-"mala",
-"Janela ou corredor no avião?",
-"A window seat, please.",
-"Um lugar na janela, por favor.",
-"E se quiser corredor?",
-"An aisle seat, please.",
-"Um lugar no corredor, por favor."
+"fones",
+"Inglês da escola x vida real",
+"Inglês da escola, ou da vida real?",
+[
+"How are you?",
+"What's up?",
+"E aí?"
+],
+[
+"Goodbye!",
+"See ya!",
+"Tchau!"
+]
 ]
 },
 {
 "n": "45",
-"tema": "falso-amigo-rat",
+"tema": "piada-rat",
 "idioma": "DE",
 "feito": null,
 "dados": [
-"V",
+"P",
 "de",
+"wave",
+"O alemão me deu um rato?",
+"O alemão quer me dar um rato?",
+[
+[
+"o",
+"Ich habe einen Rat für dich!",
+"Tenho um conselho pra você!"
+],
+[
+"L",
+"Um rato? Pra mim?"
+],
+[
+"o",
+"Einen guten Rat!",
+"Um bom conselho!"
+],
+[
+"L",
+"Rato bom é rato longe!"
+]
+],
 "Rat",
-"rato",
 "conselho",
-"Ratte"
+"Em alemão, Rat é conselho!",
+"E o bicho rato?",
+"Ratte",
+"rato"
 ]
 },
 {
@@ -647,19 +746,25 @@
 },
 {
 "n": "48",
-"tema": "voce-tem-um-tamanho-maior",
+"tema": "escola-x-vida-real",
 "idioma": "ES",
 "feito": null,
 "dados": [
-"F",
+"X",
 "es",
-"pensa",
-"Como pedir um tamanho maior?",
-"¿Tiene una talla más grande?",
-"Você tem um tamanho maior?",
-"E um menor?",
-"¿Tiene una talla más pequeña?",
-"Você tem um tamanho menor?"
+"coracao",
+"Espanhol da escola x vida real",
+"Espanhol da escola, ou da vida real?",
+[
+"¿Cómo está usted?",
+"¿Qué tal?",
+"Tudo bem?"
+],
+[
+"Estoy muy cansado.",
+"¡Estoy muerto!",
+"Tô morto de cansado!"
+]
 ]
 },
 {
@@ -714,33 +819,66 @@
 },
 {
 "n": "52",
-"tema": "vamos-tomar-um-cafe",
+"tema": "niveis-italiano",
 "idioma": "IT",
 "feito": null,
 "dados": [
-"F",
+"N",
 "it",
-"cafe",
-"Como chamar alguém pra um café?",
-"Andiamo a prendere un caffè?",
-"Vamos tomar um café?",
-"E pra aceitar o convite?",
-"Volentieri!",
-"Com prazer!"
+"pizza",
+"3 palavras em italiano. A última engana!",
+"Três palavras em italiano. A última engana!",
+[
+"il gatto",
+"o gato~O gato!"
+],
+[
+"la finestra",
+"a janela~A janela!"
+],
+[
+"la camera",
+"o quarto~O quarto! Não é a câmera!"
+]
 ]
 },
 {
 "n": "53",
-"tema": "falso-amigo-exquisito",
+"tema": "piada-exquisito",
 "idioma": "ES",
 "feito": null,
 "dados": [
-"V",
+"P",
 "es",
+"menu",
+"Falaram mal da minha comida!",
+"Falaram mal da minha comida!",
+[
+[
+"o",
+"¡Tu comida está exquisita!",
+"Sua comida está deliciosa!"
+],
+[
+"L",
+"Esquisita?"
+],
+[
+"o",
+"¡Sí! ¡Muy exquisita!",
+"Sim! Muito deliciosa!"
+],
+[
+"L",
+"Então devolve o prato!"
+]
+],
 "exquisito",
-"esquisito",
 "delicioso",
-"raro"
+"Em espanhol, exquisito é delicioso! Era elogio!",
+"E esquisito?",
+"raro",
+"esquisito"
 ]
 },
 {
@@ -780,19 +918,25 @@
 },
 {
 "n": "56",
-"tema": "um-cafe-por-favor",
+"tema": "escola-x-vida-real",
 "idioma": "DE",
 "feito": null,
 "dados": [
-"F",
+"X",
 "de",
-"cafe",
-"Como pedir um café em alemão?",
-"Einen Kaffee, bitte.",
-"Um café, por favor.",
-"E com leite?",
-"Mit Milch, bitte.",
-"Com leite, por favor."
+"wave",
+"Alemão da escola x vida real",
+"Alemão da escola, ou da vida real?",
+[
+"Auf Wiedersehen!",
+"Tschüss!",
+"Tchau!"
+],
+[
+"Wie geht es Ihnen?",
+"Wie geht's?",
+"Tudo bem?"
+]
 ]
 },
 {
@@ -832,17 +976,19 @@
 },
 {
 "n": "59",
-"tema": "desculpa-5-idiomas",
+"tema": "surpresa-5-idiomas",
 "idioma": "MULTI",
 "feito": null,
 "dados": [
-"M",
-"desculpa",
-"Sorry!",
-"¡Perdón!",
-"Pardon !",
-"Scusa!",
-"Entschuldigung!"
+"A",
+"surpresa",
+"Surpresa em cinco idiomas. Espera o alemão!",
+"Calma, é só uma surpresa!",
+"surprise",
+"sorpresa",
+"surprise",
+"sorpresa",
+"Überraschung"
 ]
 },
 {
@@ -865,16 +1011,41 @@
 },
 {
 "n": "61",
-"tema": "falso-amigo-push",
+"tema": "piada-push",
 "idioma": "EN",
 "feito": null,
 "dados": [
-"V",
+"P",
 "en",
+"mala",
+"A porta que não abre em inglês",
+"A porta que não abre em inglês!",
+[
+[
+"o",
+"Push the door, please!",
+"Empurre a porta, por favor!"
+],
+[
+"L",
+"Tô puxando!"
+],
+[
+"o",
+"No, no! Push!",
+"Não, não! Empurra!"
+],
+[
+"L",
+"Tô puxando com toda a força!"
+]
+],
 "push",
-"puxe",
 "empurre",
-"pull"
+"Em inglês, push é empurre!",
+"E pra puxar?",
+"pull",
+"puxe"
 ]
 },
 {
@@ -896,19 +1067,27 @@
 },
 {
 "n": "63",
-"tema": "eu-tenho-uma-reserva",
+"tema": "niveis-ingles",
 "idioma": "EN",
 "feito": null,
 "dados": [
-"F",
+"N",
 "en",
-"mala",
-"Como chegar no hotel falando inglês?",
-"I have a reservation.",
-"Eu tenho uma reserva.",
-"E pra pedir a chave?",
-"My room key, please.",
-"A chave do quarto, por favor."
+"pensa",
+"3 palavras em inglês. A última engana!",
+"Três palavras em inglês. A última engana!",
+[
+"the house",
+"a casa~A casa!"
+],
+[
+"the window",
+"a janela~A janela!"
+],
+[
+"the lunch",
+"o almoço~O almoço! Lanche é snack!"
+]
 ]
 },
 {
@@ -1015,16 +1194,41 @@
 },
 {
 "n": "70",
-"tema": "falso-amigo-salire",
+"tema": "piada-salire",
 "idioma": "IT",
 "feito": null,
 "dados": [
-"V",
+"P",
 "it",
+"mala",
+"O italiano me mandou embora?",
+"O italiano me mandou embora?",
+[
+[
+"o",
+"Dobbiamo salire!",
+"Temos que subir!"
+],
+[
+"L",
+"Sair? Mas eu acabei de chegar!"
+],
+[
+"o",
+"Salire! Al secondo piano!",
+"Subir! Ao segundo andar!"
+],
+[
+"L",
+"Tá bom, já tô saindo!"
+]
+],
 "salire",
-"sair",
 "subir",
-"uscire"
+"Em italiano, salire é subir!",
+"E sair?",
+"uscire",
+"sair"
 ]
 },
 {
@@ -2278,6 +2482,170 @@
 "E pra carregar o celular?",
 "Can I charge my phone?",
 "Posso carregar meu celular?"
+]
+},
+{
+"n": "146",
+"tema": "onde-fica-a-saida",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"mala",
+"Como achar a saída em espanhol?",
+"¿Dónde está la salida?",
+"Onde fica a saída?",
+"E a entrada?",
+"¿Dónde está la entrada?",
+"Onde fica a entrada?"
+]
+},
+{
+"n": "147",
+"tema": "bom-dia-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"bom dia",
+"Good morning!",
+"¡Buenos días!",
+"Bonjour !",
+"Buongiorno!",
+"Guten Morgen!"
+]
+},
+{
+"n": "148",
+"tema": "voce-pode-repetir",
+"idioma": "FR",
+"feito": null,
+"dados": [
+"F",
+"fr",
+"fones",
+"E se você não entender o francês?",
+"Vous pouvez répéter ?",
+"Você pode repetir?",
+"E mais devagar?",
+"Plus lentement, s'il vous plaît.",
+"Mais devagar, por favor."
+]
+},
+{
+"n": "149",
+"tema": "boa-noite-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"boa noite",
+"Good night!",
+"¡Buenas noches!",
+"Bonne nuit !",
+"Buonanotte!",
+"Gute Nacht!"
+]
+},
+{
+"n": "150",
+"tema": "um-lugar-na-janela-por-favor",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"mala",
+"Janela ou corredor no avião?",
+"A window seat, please.",
+"Um lugar na janela, por favor.",
+"E se quiser corredor?",
+"An aisle seat, please.",
+"Um lugar no corredor, por favor."
+]
+},
+{
+"n": "151",
+"tema": "voce-tem-um-tamanho-maior",
+"idioma": "ES",
+"feito": null,
+"dados": [
+"F",
+"es",
+"pensa",
+"Como pedir um tamanho maior?",
+"¿Tiene una talla más grande?",
+"Você tem um tamanho maior?",
+"E um menor?",
+"¿Tiene una talla más pequeña?",
+"Você tem um tamanho menor?"
+]
+},
+{
+"n": "152",
+"tema": "vamos-tomar-um-cafe",
+"idioma": "IT",
+"feito": null,
+"dados": [
+"F",
+"it",
+"cafe",
+"Como chamar alguém pra um café?",
+"Andiamo a prendere un caffè?",
+"Vamos tomar um café?",
+"E pra aceitar o convite?",
+"Volentieri!",
+"Com prazer!"
+]
+},
+{
+"n": "153",
+"tema": "um-cafe-por-favor",
+"idioma": "DE",
+"feito": null,
+"dados": [
+"F",
+"de",
+"cafe",
+"Como pedir um café em alemão?",
+"Einen Kaffee, bitte.",
+"Um café, por favor.",
+"E com leite?",
+"Mit Milch, bitte.",
+"Com leite, por favor."
+]
+},
+{
+"n": "154",
+"tema": "desculpa-5-idiomas",
+"idioma": "MULTI",
+"feito": null,
+"dados": [
+"M",
+"desculpa",
+"Sorry!",
+"¡Perdón!",
+"Pardon !",
+"Scusa!",
+"Entschuldigung!"
+]
+},
+{
+"n": "155",
+"tema": "eu-tenho-uma-reserva",
+"idioma": "EN",
+"feito": null,
+"dados": [
+"F",
+"en",
+"mala",
+"Como chegar no hotel falando inglês?",
+"I have a reservation.",
+"Eu tenho uma reserva.",
+"E pra pedir a chave?",
+"My room key, please.",
+"A chave do quarto, por favor."
 ]
 }
 ]

@@ -1,76 +1,113 @@
 {
- "nome": "34_voce-pode-repetir_FR_v01",
+ "nome": "34_escola-x-vida-real_FR_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "fones",
-   "titulo": "E se você não<br>entender o francês?",
+   "pose": "boina",
+   "titulo": "Francês da escola<br>x vida real",
    "nome": 1,
    "falas": [
     {
      "arq": "34_a",
-     "texto": "E se você não entender o francês?"
+     "texto": "Francês da escola, ou da vida real?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.3
   },
   {
    "bg": "amarelo",
-   "pose": "wave",
+   "pose": "pensa",
+   "titulo": "“Tudo bem?”",
    "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Vous pouvez répéter ?",
-   "trad": "Você pode repetir?",
-   "falas": [
+   "chat": [
     {
-     "arq": "34_f1",
-     "texto": "Vous pouvez répéter ?",
-     "card": 1
+     "lado": 0,
+     "texto": "Comment allez-vous ?",
+     "trad": "Na escola"
     },
     {
-     "arq": "34_t1",
-     "texto": "Você pode repetir?",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "Ça va ?",
+     "trad": "Na vida real"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "34_p1",
+     "texto": "Tudo bem?",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "34_e1",
+     "texto": "Comment allez-vous ?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "34_r1",
+     "texto": "Ça va ?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "menta",
-   "pose": "wave",
-   "repita": "Vous pouvez répéter ?",
+   "pose": "coracao",
+   "titulo": "“Não faço ideia!”",
    "flag": "fr",
-   "falas": [
+   "chat": [
     {
-     "arq": "34_f1",
-     "texto": "Vous pouvez répéter ?",
-     "mudo_legenda": 1
+     "lado": 0,
+     "texto": "Je ne sais pas.",
+     "trad": "Na escola"
+    },
+    {
+     "lado": 1,
+     "texto": "Aucune idée !",
+     "trad": "Na vida real"
     }
    ],
-   "conta": 2.6
+   "falas": [
+    {
+     "arq": "34_p2",
+     "texto": "Não faço ideia!",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "34_e2",
+     "texto": "Je ne sais pas.",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "34_r2",
+     "texto": "Aucune idée !",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "amarelo",
    "pose": "fones",
+   "repita": "Ça va ?",
    "flag": "fr",
-   "idioma": "em francês",
-   "frase": "Plus lentement, s’il vous plaît.",
-   "trad": "Mais devagar, por favor.",
-   "pergunta": "E mais<br>devagar?",
    "falas": [
     {
-     "arq": "34_q2",
-     "texto": "E mais devagar?"
-    },
-    {
-     "arq": "34_f2",
-     "texto": "Plus lentement, s'il vous plaît.",
-     "card": 1,
-     "gap": 0.6
+     "arq": "34_r1",
+     "texto": "Ça va ?",
+     "mudo_legenda": 1
     }
    ],
-   "fim": 1.4
+   "conta": 2.4
   }
- ]
+ ],
+ "voz": "propria"
 }

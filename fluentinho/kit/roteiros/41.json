@@ -1,116 +1,117 @@
 {
- "nome": "41_boa-noite-5-idiomas_MULTI_v01",
+ "nome": "41_hospital-5-idiomas_MULTI_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Boa noite”<br>em 5 idiomas",
+   "pose": "pensa",
+   "titulo": "“Hospital”<br>em 5 idiomas",
+   "selo": "Espera o alemão!",
    "nome": 1,
    "falas": [
     {
      "arq": "41_a",
-     "texto": "Como se diz boa noite em cinco idiomas?"
+     "texto": "Hospital em cinco idiomas. Espera o alemão!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.3
   },
   {
    "bg": "amarelo",
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Good night!",
+   "frase": "hospital",
    "grande": 1,
    "n": 1,
    "falas": [
     {
      "arq": "41_en",
-     "texto": "Good night!",
+     "texto": "hospital",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "menta",
    "pose": "coracao",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "¡Buenas noches!",
+   "frase": "hospital",
    "grande": 1,
    "n": 2,
    "falas": [
     {
      "arq": "41_es",
-     "texto": "¡Buenas noches!",
+     "texto": "hospital",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "roxo",
    "pose": "boina",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "Bonne nuit !",
+   "frase": "hôpital",
    "grande": 1,
    "n": 3,
    "falas": [
     {
      "arq": "41_fr",
-     "texto": "Bonne nuit !",
+     "texto": "hôpital",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "amarelo",
    "pose": "pizza",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Buonanotte!",
+   "frase": "ospedale",
    "grande": 1,
    "n": 4,
    "falas": [
     {
      "arq": "41_it",
-     "texto": "Buonanotte!",
+     "texto": "ospedale",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "menta",
-   "pose": "fones",
+   "pose": "susto",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Gute Nacht!",
+   "frase": "Krankenhaus",
    "grande": 1,
    "n": 5,
    "falas": [
     {
      "arq": "41_de",
-     "texto": "Gute Nacht!",
+     "texto": "Krankenhaus",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 1.2
   },
   {
    "bg": "amarelo",
    "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
+   "titulo": "Calma, é só<br>um hospital!",
+   "selo": "Qual ganhou?",
    "falas": [
     {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "41_z",
+     "texto": "Calma, é só um hospital! Qual você achou mais bonita?"
     }
    ],
-   "fim": 0.9
+   "fim": 1.0
   }
  ]
 }

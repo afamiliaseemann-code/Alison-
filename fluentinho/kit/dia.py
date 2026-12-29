@@ -16,7 +16,7 @@ ap=lambda s:s.replace("'","’")
 def monta(p):
     n=p["n"];x=p["dados"];t=x[0];falas=[];BG=[["amarelo","menta","roxo","amarelo"],["roxo","amarelo","menta","amarelo"],["menta","roxo","amarelo","roxo"]][int(n)%3]
     def f(k,lang,texto,tom="",**o):
-        a=k if k.startswith(("resp_","ab_","05_","07_")) else f"{n}_{k}"
+        a=k if k.startswith(("resp_","ab_","05_","07_","nivel_")) else f"{n}_{k}"
         vis,_,dito=texto.partition("~");falas.append(dict(arq=a,voz=VOZ[lang],lang=lang,prompt=(f"[{tom}] " if tom else "")+(dito or vis)));return dict(arq=a,texto=vis,**o)
     if t=="F":
         _,l,pose,ab,f1,t1,q2,f2,t2=x;g=FL.get(l,l);v1,v2=[ap(s.split("~")[0]) for s in(f1,f2)]
@@ -54,6 +54,33 @@ def monta(p):
            dict(bg=BG[2],pose="wave",pergunta=br(f"E como se diz “{par}”?"),flag=g,idioma=nm,frase=f"*{cer}*",grande=1,trad=par,falas=[f("q2","pt",f"E como se diz {par}?","curious"),f("f2",l,cer,card=1,gap=.4)],fim=1.1),
            dict(bg=BG[3],pose="fones",repita=cer,flag=g,falas=[f("f2",l,cer,mudo_legenda=1)],conta=2.4)]
         leg=f"Cuidado com esse falso amigo {{}}\n{nm.capitalize()}, “{w}” é {sig}. Pra dizer {par}, use “{cer}”.\nJá caiu nessa? Conta aqui!"
+    elif t=="P":  # piada que ensina: mal-entendido em baloes, revelacao e a frase de novo com a traducao
+        _,l,pose,tela,gan,chat,w,sig,exp,per,cer,tcer=x;g=FL.get(l,l);nm=NO[l];z=chat[0]
+        bal=[dict(lado=int(q=="L"),texto=ap(a),trad="Lingo" if q=="L" else "???") for q,a,*_ in chat]
+        c=[dict(bg=BG[0],pose=pose,titulo=br(tela),nome=1,falas=[f("a","pt",gan,"laughs")],fim=.25),
+           dict(bg=BG[1],pose="susto",chat=bal,falas=[f(f"c{i+1}","pt" if q=="L" else l,a,"shocked" if q=="L" else "",mudo_legenda=1,chat=i,gap=.2) for i,(q,a,*_) in enumerate(chat)],fim=.7),
+           dict(bg=BG[2],pose="susto",flag=g,idioma=nm,frase=f"*{w}*",grande=1,trad=sig,falas=[f("s","pt",exp,"laughs",card=1,legenda=1,trad=1)],fim=.4),
+           dict(bg=BG[0],pose="wave",flag=g,idioma="O que foi dito",frase=ap(z[1]),trad=z[2],falas=[f("c1",l,z[1],card=1,trad=1)],fim=1.3),
+           dict(bg=BG[1],pose="wave",pergunta=br(per),flag=g,idioma=nm,frase=f"*{cer}*",grande=1,trad=tcer,falas=[f("q2","pt",per,"curious"),f("f2",l,cer,card=1,gap=.3)],fim=1.2)]
+        leg=f"{tela} {{}}\n{nm.capitalize()}, “{w}” é {sig}! E {tcer} é “{cer}”.\nManda pra quem ia passar essa vergonha com você!"
+    elif t=="X":  # na escola x na vida real
+        _,l,pose,tela,gan,*ps=x;g=FL.get(l,l);nm=NO[l];c=[dict(bg=BG[0],pose=pose,titulo=br(tela),nome=1,falas=[f("a","pt",gan,"playful")],fim=.3)]
+        for i,(e,r,tr) in enumerate(ps):
+            c+=[dict(bg=BG[1+i],pose=["pensa","coracao"][i],titulo=f"“{tr}”",flag=g,chat=[dict(lado=0,texto=ap(e),trad="Na escola"),dict(lado=1,texto=ap(r),trad="Na vida real")],falas=[f(f"p{i+1}","pt",tr,"cheerful",mudo_legenda=1),f(f"e{i+1}",l,e,mudo_legenda=1,chat=0,gap=.25),f(f"r{i+1}",l+"2" if l!="de" else l,r,mudo_legenda=1,chat=1,gap=.45)],fim=1.1)]
+        c+=[dict(bg=BG[3],pose="fones",repita=ap(ps[0][1]),flag=g,falas=[f("r1",l+"2" if l!="de" else l,ps[0][1],mudo_legenda=1)],conta=2.4)]
+        leg=f"{tela} {{}}\n“{ps[0][2]}” = “{ap(ps[0][1])}”\n“{ps[1][2]}” = “{ap(ps[1][1])}”\nSalva e manda pra quem fala igual ao livro!"
+    elif t=="A":  # cinco idiomas com o alemao no final
+        pal,fala,fim=x[1:4];B5=["amarelo","menta","roxo","amarelo","menta"];PS=["wave","coracao","boina","pizza","susto"]
+        c=[dict(bg="roxo",pose="pensa",titulo=br(f"“{pal.capitalize()}” em 5 idiomas"),selo="Espera o alemão!",nome=1,falas=[f("a","pt",fala,"playful")],fim=.3)]
+        c+=[dict(bg=B5[i],pose=PS[i],flag=FL.get(l,l),idioma=NO[l],frase=ap(w),grande=1,n=i+1,falas=[f(l,l,w,card=1)],fim=.75 if l!="de" else 1.2) for i,(l,w) in enumerate(zip(T("en es fr it de"),x[4:]))]
+        c+=[dict(bg="amarelo",pose="coracao",titulo=br(fim),selo="Qual ganhou?",falas=[f("z","pt",fim+" Qual você achou mais bonita?","laughs")],fim=1.0)]
+        leg=f"“{pal.capitalize()}” em 5 idiomas. Espera o alemão! {{}}\nQual ganhou? Comenta aqui!\nManda pra quem estuda alemão."
+    elif t=="N":  # tres niveis, a ultima palavra engana
+        _,l,pose,tela,gan,*ns=x;g=FL.get(l,l);nm=NO[l];c=[dict(bg=BG[0],pose=pose,titulo=br(tela),nome=1,falas=[f("a","pt",gan,"playful")],fim=.25)]
+        for i,(w,tr) in enumerate(ns):
+            nv=["Nível 1: fácil","Nível 2: médio","Nível 3: engana!"][i]
+            c+=[dict(bg=BG[1+i],pose=["wave","pensa","susto"][i],pergunta=br(nv),flag=g,idioma=nv,frase=f"*{ap(w)}*",grande=1,trad=tr.split("~")[0],falas=[f(f"nivel_{i+1}","pt",["Fácil!","Médio!","Essa engana!"][i],"playful",mudo_legenda=1),f(f"w{i+1}",l,w,card=1,gap=.15)],conta=2.4,depois=[f(f"t{i+1}","pt",tr,"cheerful",trad=1)],fim=.7 if i<2 else 1.2)]
+        leg=f"{tela} {{}}\nAcertou as três? Comenta 1, 2 ou 3!\nManda pra quem jura que entende tudo {nm}."
     else:
         tm=x[1];B5=["amarelo","menta","roxo","amarelo","menta"];PS=["wave","coracao","boina","pizza","fones"]
         c=[dict(bg="roxo",pose="cafe" if tm in("café","água","bom dia") else "coracao",titulo=br(f"“{tm.capitalize()}” em 5 idiomas"),nome=1,falas=[f("a","pt",f"Como se diz {tm} em cinco idiomas?","curious")],fim=.4)]

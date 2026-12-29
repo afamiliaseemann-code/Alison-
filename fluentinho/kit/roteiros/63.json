@@ -1,76 +1,114 @@
 {
- "nome": "63_eu-tenho-uma-reserva_EN_v01",
+ "nome": "63_niveis-ingles_EN_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "mala",
-   "titulo": "Como chegar no hotel<br>falando inglês?",
+   "pose": "pensa",
+   "titulo": "3 palavras em inglês.<br>A última engana!",
    "nome": 1,
    "falas": [
     {
      "arq": "63_a",
-     "texto": "Como chegar no hotel falando inglês?"
+     "texto": "Três palavras em inglês. A última engana!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.25
   },
   {
    "bg": "menta",
    "pose": "wave",
+   "pergunta": "Nível 1:<br>fácil",
    "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "I have a reservation.",
-   "trad": "Eu tenho uma reserva.",
+   "idioma": "Nível 1: fácil",
+   "frase": "*the house*",
+   "grande": 1,
+   "trad": "a casa",
    "falas": [
     {
-     "arq": "63_f1",
-     "texto": "I have a reservation.",
-     "card": 1
+     "arq": "nivel_1",
+     "texto": "Fácil!",
+     "mudo_legenda": 1
     },
     {
-     "arq": "63_t1",
-     "texto": "Eu tenho uma reserva.",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "63_w1",
+     "texto": "the house",
+     "card": 1,
+     "gap": 0.15
     }
    ],
-   "fim": 0.4
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "63_t1",
+     "texto": "a casa",
+     "trad": 1
+    }
+   ],
+   "fim": 0.7
   },
   {
    "bg": "roxo",
-   "pose": "fones",
-   "repita": "I have a reservation.",
+   "pose": "pensa",
+   "pergunta": "Nível 2:<br>médio",
    "flag": "uk",
+   "idioma": "Nível 2: médio",
+   "frase": "*the window*",
+   "grande": 1,
+   "trad": "a janela",
    "falas": [
     {
-     "arq": "63_f1",
-     "texto": "I have a reservation.",
+     "arq": "nivel_2",
+     "texto": "Médio!",
      "mudo_legenda": 1
+    },
+    {
+     "arq": "63_w2",
+     "texto": "the window",
+     "card": 1,
+     "gap": 0.15
     }
    ],
-   "conta": 2.6
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "63_t2",
+     "texto": "a janela",
+     "trad": 1
+    }
+   ],
+   "fim": 0.7
   },
   {
    "bg": "amarelo",
-   "pose": "mala",
+   "pose": "susto",
+   "pergunta": "Nível 3:<br>engana!",
    "flag": "uk",
-   "idioma": "em inglês",
-   "frase": "My room key, please.",
-   "trad": "A chave do quarto, por favor.",
-   "pergunta": "E pra pedir<br>a chave?",
+   "idioma": "Nível 3: engana!",
+   "frase": "*the lunch*",
+   "grande": 1,
+   "trad": "o almoço",
    "falas": [
     {
-     "arq": "63_q2",
-     "texto": "E pra pedir a chave?"
+     "arq": "nivel_3",
+     "texto": "Essa engana!",
+     "mudo_legenda": 1
     },
     {
-     "arq": "63_f2",
-     "texto": "My room key, please.",
+     "arq": "63_w3",
+     "texto": "the lunch",
      "card": 1,
-     "gap": 0.6
+     "gap": 0.15
     }
    ],
-   "fim": 1.4
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "63_t3",
+     "texto": "o almoço",
+     "trad": 1
+    }
+   ],
+   "fim": 1.2
   }
  ]
 }

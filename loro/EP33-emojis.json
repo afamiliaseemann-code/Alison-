@@ -1,0 +1,121 @@
+{
+ "fmt": "A",
+ "cor": "verde",
+ "niveis": 1,
+ "nomep": "SOU A PRIMA DO LORO!",
+ "arquivo": "Adivinhe o bicho pelos emojis",
+ "titulo": "QUE BICHO É?",
+ "hook": [
+  "ADIVINHA O BICHO",
+  "SÓ PELOS",
+  "EMOJIS!"
+ ],
+ "intro": "Adivinha o bicho só pelos emojis! O Loro perdeu a hora, e a prima dele veio! Valendo!",
+ "fim": "Quantos você acertou? Manda pra quem ia errar a última, e segue o Loro!",
+ "aman": "AMANHÃ: MULHER NO ESPAÇO",
+ "flo": [
+  "fish",
+  "shark",
+  "pig",
+  "kiss-mark",
+  "horse",
+  "star"
+ ],
+ "capa": {
+  "linhas": [
+   "QUE BICHO",
+   "É ESSE?"
+  ],
+  "selo": "A ÚLTIMA É IMPOSSÍVEL!",
+  "icones": [
+   "kiss-mark",
+   "hibiscus"
+  ]
+ },
+ "qs": [
+  {
+   "ic": "emo:fish+ox",
+   "q": [
+    "QUE BICHO",
+    "É ESSE?"
+   ],
+   "a": "PEIXE-BOI",
+   "ic2": "water-wave",
+   "com": "FOI FÁCIL, VAI!",
+   "fq": "Um! Que bicho é esse?",
+   "fa": "Peixe-boi!"
+  },
+  {
+   "ic": "emo:horse+water-wave",
+   "q": [
+    "QUE BICHO",
+    "É ESSE?"
+   ],
+   "a": "CAVALO-MARINHO",
+   "ic2": "coral",
+   "com": "GALOPA NA ÁGUA!",
+   "fq": "Dois! Que bicho é esse?",
+   "fa": "Cavalo-marinho!"
+  },
+  {
+   "ic": "emo:star+water-wave",
+   "q": [
+    "QUE BICHO",
+    "É ESSE?"
+   ],
+   "a": "ESTRELA-DO-MAR",
+   "ic2": "star",
+   "com": "FAMOSA!",
+   "fq": "Três! Que bicho é esse?",
+   "fa": "Estrela-do-mar!"
+  },
+  {
+   "ic": "emo:shark+hammer",
+   "q": [
+    "QUE BICHO",
+    "É ESSE?"
+   ],
+   "a": "TUBARÃO-MARTELO",
+   "ic2": "shark",
+   "com": "NÃO PREGA PREGO!",
+   "fq": "Quatro! Que bicho é esse?",
+   "fa": "Tubarão-martelo!"
+  },
+  {
+   "ic": "emo:pig+cactus",
+   "q": [
+    "QUE BICHO",
+    "É ESSE?"
+   ],
+   "a": "PORCO-ESPINHO",
+   "ic2": "hedgehog",
+   "com": "SEM ABRAÇO!",
+   "fq": "Cinco! Que bicho é esse?",
+   "fa": "Porco-espinho!"
+  },
+  {
+   "ic": "emo:kiss-mark+hibiscus",
+   "q": [
+    "QUE BICHO",
+    "É ESSE?"
+   ],
+   "a": "BEIJA-FLOR",
+   "ic2": "hibiscus",
+   "com": "QUE ROMÂNTICO!",
+   "fq": "Seis! Que bicho é esse?",
+   "fa": "Beija-flor!"
+  },
+  {
+   "ic": "emo:folded-hands+crown",
+   "q": [
+    "QUE BICHO",
+    "É ESSE?"
+   ],
+   "a": "LOUVA-A-DEUS",
+   "ic2": "folded-hands",
+   "com": "ESSA DOEU!",
+   "fq": "A última é impossível! Que bicho é esse?",
+   "fa": "Louva-a-deus!"
+  }
+ ]
+}

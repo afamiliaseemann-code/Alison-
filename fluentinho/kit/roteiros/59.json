@@ -1,116 +1,117 @@
 {
- "nome": "59_desculpa-5-idiomas_MULTI_v01",
+ "nome": "59_surpresa-5-idiomas_MULTI_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "coracao",
-   "titulo": "“Desculpa”<br>em 5 idiomas",
+   "pose": "pensa",
+   "titulo": "“Surpresa”<br>em 5 idiomas",
+   "selo": "Espera o alemão!",
    "nome": 1,
    "falas": [
     {
      "arq": "59_a",
-     "texto": "Como se diz desculpa em cinco idiomas?"
+     "texto": "Surpresa em cinco idiomas. Espera o alemão!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.3
   },
   {
    "bg": "amarelo",
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "Sorry!",
+   "frase": "surprise",
    "grande": 1,
    "n": 1,
    "falas": [
     {
      "arq": "59_en",
-     "texto": "Sorry!",
+     "texto": "surprise",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "menta",
    "pose": "coracao",
    "flag": "es",
    "idioma": "em espanhol",
-   "frase": "¡Perdón!",
+   "frase": "sorpresa",
    "grande": 1,
    "n": 2,
    "falas": [
     {
      "arq": "59_es",
-     "texto": "¡Perdón!",
+     "texto": "sorpresa",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "roxo",
    "pose": "boina",
    "flag": "fr",
    "idioma": "em francês",
-   "frase": "Pardon !",
+   "frase": "surprise",
    "grande": 1,
    "n": 3,
    "falas": [
     {
      "arq": "59_fr",
-     "texto": "Pardon !",
+     "texto": "surprise",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "amarelo",
    "pose": "pizza",
    "flag": "it",
    "idioma": "em italiano",
-   "frase": "Scusa!",
+   "frase": "sorpresa",
    "grande": 1,
    "n": 4,
    "falas": [
     {
      "arq": "59_it",
-     "texto": "Scusa!",
+     "texto": "sorpresa",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 0.75
   },
   {
    "bg": "menta",
-   "pose": "fones",
+   "pose": "susto",
    "flag": "de",
    "idioma": "em alemão",
-   "frase": "Entschuldigung!",
+   "frase": "Überraschung",
    "grande": 1,
    "n": 5,
    "falas": [
     {
      "arq": "59_de",
-     "texto": "Entschuldigung!",
+     "texto": "Überraschung",
      "card": 1
     }
    ],
-   "fim": 1.15
+   "fim": 1.2
   },
   {
    "bg": "amarelo",
    "pose": "coracao",
-   "titulo": "Qual você<br>conseguiu repetir?",
-   "selo": "Comenta aqui!",
+   "titulo": "Calma, é só<br>uma surpresa!",
+   "selo": "Qual ganhou?",
    "falas": [
     {
-     "arq": "05_fim",
-     "texto": "Qual você conseguiu repetir?"
+     "arq": "59_z",
+     "texto": "Calma, é só uma surpresa! Qual você achou mais bonita?"
     }
    ],
-   "fim": 0.9
+   "fim": 1.0
   }
  ]
 }

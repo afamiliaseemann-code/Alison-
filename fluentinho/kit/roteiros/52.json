@@ -1,76 +1,114 @@
 {
- "nome": "52_vamos-tomar-um-cafe_IT_v01",
+ "nome": "52_niveis-italiano_IT_v01",
  "cenas": [
   {
    "bg": "roxo",
-   "pose": "cafe",
-   "titulo": "Como chamar alguém<br>pra um café?",
+   "pose": "pizza",
+   "titulo": "3 palavras em italiano.<br>A última engana!",
    "nome": 1,
    "falas": [
     {
      "arq": "52_a",
-     "texto": "Como chamar alguém pra um café?"
+     "texto": "Três palavras em italiano. A última engana!"
     }
    ],
-   "fim": 0.4
+   "fim": 0.25
   },
   {
    "bg": "amarelo",
    "pose": "wave",
+   "pergunta": "Nível 1:<br>fácil",
    "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Andiamo a prendere un caffè?",
-   "trad": "Vamos tomar um café?",
+   "idioma": "Nível 1: fácil",
+   "frase": "*il gatto*",
+   "grande": 1,
+   "trad": "o gato",
    "falas": [
     {
-     "arq": "52_f1",
-     "texto": "Andiamo a prendere un caffè?",
-     "card": 1
+     "arq": "nivel_1",
+     "texto": "Fácil!",
+     "mudo_legenda": 1
     },
     {
-     "arq": "52_t1",
-     "texto": "Vamos tomar um café?",
-     "trad": 1,
-     "gap": 0.35
+     "arq": "52_w1",
+     "texto": "il gatto",
+     "card": 1,
+     "gap": 0.15
     }
    ],
-   "fim": 0.4
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "52_t1",
+     "texto": "o gato",
+     "trad": 1
+    }
+   ],
+   "fim": 0.7
   },
   {
    "bg": "menta",
-   "pose": "fones",
-   "repita": "Andiamo a prendere un caffè?",
+   "pose": "pensa",
+   "pergunta": "Nível 2:<br>médio",
    "flag": "it",
+   "idioma": "Nível 2: médio",
+   "frase": "*la finestra*",
+   "grande": 1,
+   "trad": "a janela",
    "falas": [
     {
-     "arq": "52_f1",
-     "texto": "Andiamo a prendere un caffè?",
+     "arq": "nivel_2",
+     "texto": "Médio!",
      "mudo_legenda": 1
+    },
+    {
+     "arq": "52_w2",
+     "texto": "la finestra",
+     "card": 1,
+     "gap": 0.15
     }
    ],
-   "conta": 2.6
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "52_t2",
+     "texto": "a janela",
+     "trad": 1
+    }
+   ],
+   "fim": 0.7
   },
   {
    "bg": "amarelo",
-   "pose": "cafe",
+   "pose": "susto",
+   "pergunta": "Nível 3:<br>engana!",
    "flag": "it",
-   "idioma": "em italiano",
-   "frase": "Volentieri!",
-   "trad": "Com prazer!",
-   "pergunta": "E pra aceitar<br>o convite?",
+   "idioma": "Nível 3: engana!",
+   "frase": "*la camera*",
+   "grande": 1,
+   "trad": "o quarto",
    "falas": [
     {
-     "arq": "52_q2",
-     "texto": "E pra aceitar o convite?"
+     "arq": "nivel_3",
+     "texto": "Essa engana!",
+     "mudo_legenda": 1
     },
     {
-     "arq": "52_f2",
-     "texto": "Volentieri!",
+     "arq": "52_w3",
+     "texto": "la camera",
      "card": 1,
-     "gap": 0.6
+     "gap": 0.15
     }
    ],
-   "fim": 1.4
+   "conta": 2.4,
+   "depois": [
+    {
+     "arq": "52_t3",
+     "texto": "o quarto",
+     "trad": 1
+    }
+   ],
+   "fim": 1.2
   }
  ]
 }

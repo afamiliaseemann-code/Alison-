@@ -1,76 +1,112 @@
 {
- "nome": "48_voce-tem-um-tamanho-maior_ES_v01",
+ "nome": "48_escola-x-vida-real_ES_v01",
  "cenas": [
   {
    "bg": "amarelo",
-   "pose": "pensa",
-   "titulo": "Como pedir um<br>tamanho maior?",
+   "pose": "coracao",
+   "titulo": "Espanhol da escola<br>x vida real",
    "nome": 1,
    "falas": [
     {
      "arq": "48_a",
-     "texto": "Como pedir um tamanho maior?"
+     "texto": "Espanhol da escola, ou da vida real?"
     }
    ],
-   "fim": 0.4
+   "fim": 0.3
   },
   {
    "bg": "menta",
-   "pose": "wave",
+   "pose": "pensa",
+   "titulo": "“Tudo bem?”",
    "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Tiene una talla más grande?",
-   "trad": "Você tem um tamanho maior?",
-   "falas": [
+   "chat": [
     {
-     "arq": "48_f1",
-     "texto": "¿Tiene una talla más grande?",
-     "card": 1
+     "lado": 0,
+     "texto": "¿Cómo está usted?",
+     "trad": "Na escola"
     },
     {
-     "arq": "48_t1",
-     "texto": "Você tem um tamanho maior?",
-     "trad": 1,
-     "gap": 0.35
+     "lado": 1,
+     "texto": "¿Qué tal?",
+     "trad": "Na vida real"
     }
    ],
-   "fim": 0.4
+   "falas": [
+    {
+     "arq": "48_p1",
+     "texto": "Tudo bem?",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "48_e1",
+     "texto": "¿Cómo está usted?",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "48_r1",
+     "texto": "¿Qué tal?",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "roxo",
-   "pose": "fones",
-   "repita": "¿Tiene una talla más grande?",
+   "pose": "coracao",
+   "titulo": "“Tô morto de cansado!”",
    "flag": "es",
-   "falas": [
+   "chat": [
     {
-     "arq": "48_f1",
-     "texto": "¿Tiene una talla más grande?",
-     "mudo_legenda": 1
+     "lado": 0,
+     "texto": "Estoy muy cansado.",
+     "trad": "Na escola"
+    },
+    {
+     "lado": 1,
+     "texto": "¡Estoy muerto!",
+     "trad": "Na vida real"
     }
    ],
-   "conta": 2.6
+   "falas": [
+    {
+     "arq": "48_p2",
+     "texto": "Tô morto de cansado!",
+     "mudo_legenda": 1
+    },
+    {
+     "arq": "48_e2",
+     "texto": "Estoy muy cansado.",
+     "mudo_legenda": 1,
+     "chat": 0,
+     "gap": 0.25
+    },
+    {
+     "arq": "48_r2",
+     "texto": "¡Estoy muerto!",
+     "mudo_legenda": 1,
+     "chat": 1,
+     "gap": 0.45
+    }
+   ],
+   "fim": 1.1
   },
   {
    "bg": "amarelo",
-   "pose": "pensa",
+   "pose": "fones",
+   "repita": "¿Qué tal?",
    "flag": "es",
-   "idioma": "em espanhol",
-   "frase": "¿Tiene una talla más pequeña?",
-   "trad": "Você tem um tamanho menor?",
-   "pergunta": "E um menor?",
    "falas": [
     {
-     "arq": "48_q2",
-     "texto": "E um menor?"
-    },
-    {
-     "arq": "48_f2",
-     "texto": "¿Tiene una talla más pequeña?",
-     "card": 1,
-     "gap": 0.6
+     "arq": "48_r1",
+     "texto": "¿Qué tal?",
+     "mudo_legenda": 1
     }
    ],
-   "fim": 1.4
+   "conta": 2.4
   }
  ]
 }
