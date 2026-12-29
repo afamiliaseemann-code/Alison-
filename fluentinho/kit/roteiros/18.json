@@ -1,5 +1,5 @@
 {
- "nome": "18_um-copo-de-agua-por-favor_IT_v01",
+ "nome": "18_um-copo-de-agua-por-favor_IT_v02",
  "cenas": [
   {
    "bg": "amarelo",
@@ -73,5 +73,5 @@
    "fim": 1.4
   }
  ],
- "voz": "propria"
+ "voz": "alisson"
 }
