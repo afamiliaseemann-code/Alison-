@@ -8,7 +8,7 @@ def audio(a,vel=1):
     if not os.path.exists(f):return None
     x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af",f"atempo={vel}","-ac","1","-ar",str(S),"-f","f32le","-"],capture_output=True).stdout,np.float32)
     k=np.where(abs(x)>.012)[0];return x[:min(len(x),k[-1]+int(.12*S))]  # tira o silencio do fim
-F=[];falta=[];t=0;C=R["cenas"]+[dict(tipo="logo",bg="roxo",falas=[dict(arq="6",texto="")],atraso=.15,dur=3.0),dict(tipo="bio",bg="amarelo",falas=[dict(arq="7",texto="",mudo_legenda=1)],atraso=.15,dur=3.2)]
+F=[];falta=[];t=0;C=R["cenas"]+[dict(bg="menta" if R["cenas"][-1]["bg"]!="menta" else "amarelo",pose="wave",titulo="O que você quer<br>no próximo?",selo="Segue e comenta!",falas=[dict(arq="cta",texto="Segue a gente e comenta: o que você quer no próximo?")],fim=.35),dict(tipo="logo",bg="roxo",falas=[dict(arq="6",texto="")],atraso=.15,dur=3.0),dict(tipo="bio",bg="amarelo",falas=[dict(arq="lojas",texto="",mudo_legenda=1)],atraso=.15,dur=3.2)]
 for i,c in enumerate(C):
     c["ini"]=t;q=t+c.get("atraso",.35)
     for f in c["falas"]+["conta"]*("conta" in c)+c.get("depois",[]):

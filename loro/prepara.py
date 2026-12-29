@@ -29,5 +29,7 @@ LVL=[pm(pill(NIV[nivel(i)][0],LF(46),WHT,NIV[nivel(i)][1],26,72,WHT,5)) for i in
 CARD=[];TIA=[]"""),
 ("                put(f,BDG[i],540-450*cs,532-144*cs,cs)\n","                put(f,BDG[i],540-450*cs,532-144*cs,cs)\n                if LVL:put(f,LVL[i],990-LVL[i].shape[1]/2,372,pop(u-.3,.3)*(1+.04*math.sin(t*6)),3)\n"),
 ])
+troca("eng.py",[("pill('SEGUE O LORO!',LF(54)","pill('SEGUE E PEDE O PRÓXIMO TEMA!',LF(54)")])
+troca("loro.py",[("if er:raise","if 'próximo' not in D['fim'].lower() or 'segue' not in D['fim'].lower():er.append('fim: pedir para seguir e comentar o tema do proximo')\nif er:raise")])
 troca("icones.py",[("def garante(n):\n","def garante(n):\n    if n.startswith('emo:'):\n        for p in n[4:].split('+'):garante(p)\n        return\n")])
 print("kit pronto: prima, niveis e emojis")

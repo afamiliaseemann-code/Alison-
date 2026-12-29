@@ -4,7 +4,7 @@ python3 alisson.py baixa NN NN   pega as falas prontas (resultado do creative_ge
 As gravacoes ficam em vo_a/, fora do repositorio publico."""
 import sys,os,re,json,glob,shutil,subprocess,numpy as np
 import dia
-FIM=[dict(arq="6",lang="pt",prompt="[excited] Mais um neurônio desbloqueado!"),dict(arq="7",lang="pt",prompt="[cheerful] Conheça nossas páginas: link na bio!")]
+FIM=[dict(arq="6",lang="pt",prompt="[excited] Mais um neurônio desbloqueado!"),dict(arq="lojas",lang="pt",prompt="[cheerful] Conheça nossas lojas: link na bio!"),dict(arq="cta",lang="pt",prompt="[cheerful] Segue a gente e comenta: o que você quer no próximo?")]
 cmd,ns=sys.argv[1],sys.argv[2:];os.makedirs("vo_a",exist_ok=True)
 L={}
 for n in ns:

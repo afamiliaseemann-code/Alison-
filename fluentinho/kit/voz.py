@@ -39,7 +39,7 @@ def grava(a,texto,l):
         W+=[[w,round(n0+d*c[j]/c[-1],3)] for j,w in enumerate(ws)];out+=[x,np.zeros(int((.12 if s.endswith(":") else .22)*SR),np.float32)]
     y=np.clip(np.concatenate(out),-1,1);sf.write("/tmp/_v.wav",y,SR);subprocess.run(["ffmpeg","-v","error","-y","-i","/tmp/_v.wav","-ar","44100","-b:a","128k",f"vo_p/{a}.mp3"],check=True)
     json.dump(W,open(f"vo_p/{a}.json","w"),ensure_ascii=False);print(a,l,round(len(y)/SR,2),t)
-FIM=[("6","Mais um neurônio desbloqueado!"),("7","Conheça nossas páginas: link na bio!")]
+FIM=[("6","Mais um neurônio desbloqueado!"),("lojas","Conheça nossas lojas: link na bio!"),("cta","Segue a gente e comenta: o que você quer no próximo?")]
 if __name__=="__main__":
     import dia
     os.makedirs("vo_p",exist_ok=True)

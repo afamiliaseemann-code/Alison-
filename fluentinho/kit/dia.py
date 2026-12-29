@@ -92,7 +92,7 @@ def monta(p):
     h=dict(EN="#ingles #aprenderingles",ES="#espanhol #aprenderespanhol",FR="#frances #aprenderfrances",IT="#italiano #aprenderitaliano",DE="#alemao #aprenderalemao",JA="#japones #aprenderjapones",MULTI="#poliglota #aprenderidiomas")[p["idioma"]]
     em=dict(EN="🇬🇧",ES="🇪🇸",FR="🇫🇷",IT="🇮🇹",DE="🇩🇪",JA="🇯🇵",MULTI="🌍")[p["idioma"]]
     if t=="Q" and x[3]=="L":em="🎧";h="#quiz #poliglota"  # nao entrega a resposta
-    open(f"roteiros/{n}_legenda.txt","w").write(leg.format(em)+f"\n#idiomas {h} #fluentinho\n");return falas
+    open(f"roteiros/{n}_legenda.txt","w").write(leg.format(em)+f"\nSegue a gente e comenta o que você quer no próximo!\nNossas lojas no link da bio 👇\n#idiomas {h} #fluentinho\n");return falas
 ANT={"08":[("08_a","pt","[curious] Você quis dizer que está com vergonha, e falou:"),("08_es1","es","Estoy embarazada."),("08_sig","pt","[laughs] Em espanhol, isso significa: estou grávida!"),("08_use","pt","[curious] Pra dizer que vergonha, fala assim:"),("08_es2","es","¡Qué vergüenza!")],
 "09":[("09_a","pt","[curious] Na pizzaria, sua amiga fala:"),("09_en","en","[cheerful] It's on me!"),("09_op","pt","[playful] Quem paga? Letra A, a amiga. Letra B, o Lingo. Ou letra C, cada um paga o seu?"),("09_resp","pt","[excited] Letra A, a amiga!"),("09_pt","pt","[cheerful] É por minha conta!"),("09_fim","pt","[excited] Oba, então eu quero sobremesa!")]}
 def todas(p):

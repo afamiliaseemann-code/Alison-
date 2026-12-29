@@ -19,9 +19,11 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 - Trilha e efeitos: sintetizados em `kit/02_gift_som.py`, sem música de terceiros.
 - Entregar também a capa e o texto da legenda com hashtags.
 
-## Encerramento padrão (últimos 3 s de todo vídeo)
-- Depois da assinatura do Lingo: "Conheça nossas páginas!", botão "Link na bio" e `tiny.cc/seemannlinks2`. Só o link da bio, sem listar as outras páginas.
-- Fala pronta: `kit/vo/7.mp3` ("Conheça nossas páginas: link na bio!"). Cena pronta: bloco S7 de `kit/web/02_gift.html`.
+## Encerramento padrão (pedido do Alisson, em todo vídeo; entra sozinho no `monta.py`)
+1. "Segue a gente e comenta: o que você quer no próximo?" (tela "O que você quer no próximo?", selo "Segue e comenta!"; fala `cta`).
+2. Assinatura do Lingo (fala `6`).
+3. Últimos 3 s: "Conheça nossas lojas!", botão "Link na bio" e `tiny.cc/seemannlinks2` (fala `lojas`). Só o link da bio, sem listar as lojas.
+A legenda também leva o convite e as lojas.
 
 ## Kit (`kit/`)
 - **Novo Reel:** criar `kit/roteiros/NN.json` (cenas, poses, frases, falas), pôr as falas em `kit/vo/NN_*.mp3` com os tempos das palavras em `.json` ao lado, e rodar `./video.sh NN`. Saem o MP4 e a capa em `kit/out/`. Os tempos seguem a duração das falas; assinatura e tela da bio entram sozinhas. `monta.py` avisa se faltar fala. Prévia: `node motor.js NN fotos 1 5 9`.

@@ -43,7 +43,7 @@ window.init=async tl=>{L=tl;for(const c of L.cenas){
   c.y=[...Array(6).keys()].map(i=>N(s,star(90,['#FFDC38','#36E6A5'][i%2]),`left:${[70,900,110,890,60,930][i]}px;top:${[330,300,860,900,600,620][i]}px`));
   c.lg=N(s,'<img src=logo.png width=940 style="display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in">','left:70px;top:1010px');
   c.at=N(s,'@fluentinho.oficial',`left:190px;top:1270px;width:700px;background:#FFDC38;color:${dk};border-radius:60px;font-size:64px;padding:16px 0 20px;text-align:center;box-shadow:0 10px 0 #4b0a8a`);continue}
- if(c.tipo=='bio'){c.t=N(s,'Conheça nossas<br>páginas!',`top:240px;width:1080px;text-align:center;font-size:124px;line-height:1.05;color:${dk}`);
+ if(c.tipo=='bio'){c.t=N(s,'Conheça nossas<br>lojas!',`top:240px;width:1080px;text-align:center;font-size:124px;line-height:1.05;color:${dk}`);
   c.sh=N(s,'','left:220px;top:1105px;width:640px;height:46px;border-radius:50%;background:#a87800;filter:blur(20px)');c.p=N(s,'<img src=wave.png width=760 style="display:block">','left:150px;top:515px;transform-origin:35% 100%');
   c.b=N(s,'Link na bio','left:190px;top:1165px;width:700px;background:#5b1fc4;color:#fff;border-radius:70px;font-size:104px;line-height:1;padding:26px 0 34px;text-align:center;box-shadow:0 14px 0 #2f0a78');
   c.u=N(s,'tiny.cc/seemannlinks2',`left:190px;top:1365px;width:700px;text-align:center;font-size:58px;color:${dk}`);continue}
