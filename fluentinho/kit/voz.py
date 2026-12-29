@@ -6,15 +6,20 @@ M=os.path.expanduser("~/.cache/fluentinho-voz/");SR=24000
 V=dict(en2=("am_michael","en-us",.95,1),es2=("em_alex","es",.95,1),fr2=("ff_siwis","fr-fr",.95,.8),it2=("im_nicola","it",.95,1),ja2=("jm_kumo","ja",.9,1),pt=("pm_alex","pt-br",1.0,1.06),en=("af_heart","en-us",.95,1),es=("ef_dora","es",.95,1),fr=("ff_siwis","fr-fr",.9,1),it=("if_sara","it",.95,1),ja=("jf_alpha","ja",.9,1))
 # japones: leitura fonetica escrita a mao (a automatica saiu ininteligivel). Frase nova precisa entrar aqui.
 JA={"お元気ですか？":"oɡeŋki desɨ ka?","はい、元気です！":"hai, ɡeŋki desɨ!","コーヒーはいかがですか？":"koːçiː wa ikaɡa desɨ ka?","はい、お願いします！":"hai, oneɡai ɕimasɨ!","積ん読":"ʦɨndokɯ.","木漏れ日":"komoɾebi.","天ぷら！":"tempɯɾa!","漢字":"kaɴʥi.","おはようございます！":"ohajoː ɡoʣaimasɨ!","おはよう！":"ohajoː!","ありがとうございます！":"aɾiɡatoː ɡoʣaimasɨ!","ありがとう！":"aɾiɡatoː!","りんご":"ɾiŋɡo.","すみません！":"sɨmimaseɴ!","ごめんなさい！":"ɡomeɴ nasai!","これは何ですか？":"koɾe wa naɴ desɨ ka?","また明日！":"mata aɕita!","じゃあ、また！":"ʥaː, mata!","はじめまして！":"haʥimemaɕite!","よろしくお願いします。":"joɾoɕikɯ oneɡai ɕimasɨ.","いただきます！":"itadakimasɨ!","ごちそうさまでした！":"ɡoʨisoːsama deɕita!","大丈夫？":"daiʥoːbɯ?","おやすみ！":"ojasɨmi!","おやすみなさい。":"ojasɨmi nasai."}
+# palavra solta e curta sai com ruido: gera dentro de uma frase e corta (frase, segundos). Novas palavras ruins no confere.sh entram aqui.
+CURTA={("es","Agua"):("Agua, por favor.",.40),("fr","Eau"):("Eau. Merci beaucoup.",.28)}
 _k=_p=None
 def apara(x):
     q=np.where(abs(x)>.01)[0];return x[max(0,q[0]-int(.03*SR)):q[-1]+int(.06*SR)] if len(q) else x
 def diz(t,l):
     global _k,_p
+    if (l,t) in CURTA:
+        f,c=CURTA[l,t];x=diz(f,l)[:int(c*SR)].copy();n=int(.05*SR);x[-n:]*=np.linspace(1,0,n);return x
+    if l[:2]=="de" and t.isalpha():t+="."
     if l in("de","de2"):
         import piper_tts,io,wave
         _p=_p or piper_tts.PiperVoice.load(M+"de_DE-thorsten-high.onnx");b=io.BytesIO()
-        with wave.open(b,"wb") as w:_p.synthesize_wav(t,w)
+        with wave.open(b,"wb") as w:_p.synthesize_wav(t,w,syn_config=piper_tts.SynthesisConfig(length_scale=1.2,noise_scale=.2,noise_w_scale=.3) if t[:-1].isalpha() else None)
         b.seek(0);x,s=sf.read(b,dtype="float32");tom=1
         x=np.interp(np.arange(0,len(x),s/SR),np.arange(len(x)),x);tom=1.17 if l=="de2" else 1
         return apara(muda(x,tom))
