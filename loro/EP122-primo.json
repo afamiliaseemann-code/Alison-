@@ -1,0 +1,160 @@
+{
+ "fmt": "A",
+ "cor": "vermelho",
+ "voz": "primo",
+ "nomep": "O PRIMO DE PORTUGAL!",
+ "arquivo": "Revisao das pegadinhas (teste primo)",
+ "titulo": "PEGADINHAS!",
+ "hook": [
+  "O LORO FICOU",
+  "SEM VOZ! VEIO",
+  "O PRIMO!"
+ ],
+ "intro": "Ora viva! O Loro comeu pimenta a mais e ficou sem voz! Eu sou o primo dele, de Portugal, e vim cá para não ficares sem vídeo! Vamos a isso!",
+ "seg": "Estás a gostar? Então segue já a página, para não perderes o próximo!",
+ "loj": "E passa nas nossas lojas! O link está na bio!",
+ "fim": "Quantas acertaste? Comenta aqui o teu resultado! E segue o Loro!",
+ "aman": "AS MELHORAS, LORO!",
+ "flo": [
+  "hot-pepper",
+  "flag:pt",
+  "thinking-face",
+  "hot-pepper",
+  "flag:pt",
+  "thinking-face"
+ ],
+ "capa": {
+  "linhas": [
+   "VOCÊ CAI",
+   "NESSAS 10?"
+  ],
+  "selo": "COM O PRIMO DE PORTUGAL",
+  "icones": [
+   "flag:pt",
+   "hot-pepper"
+  ]
+ },
+ "qs": [
+  {
+   "ic": "spider",
+   "q": [
+    "ARANHA",
+    "É INSETO?"
+   ],
+   "a": "NÃO É!",
+   "com": "É ARACNÍDEO!",
+   "fq": "Um! Uma aranha é um inseto?",
+   "fa": "Não é! É um aracnídeo!",
+   "rec": "ARANHA: NÃO"
+  },
+  {
+   "ic": "whale",
+   "q": [
+    "BALEIA",
+    "É PEIXE?"
+   ],
+   "a": "É MAMÍFERO!",
+   "com": "DÁ LEITE E TUDO!",
+   "fq": "Dois! A baleia é um peixe?",
+   "fa": "Nada disso! É um mamífero!",
+   "rec": "BALEIA: NÃO"
+  },
+  {
+   "ic": "airplane",
+   "ic2": "orange-square",
+   "q": [
+    "QUE COR TEM A",
+    "CAIXA-PRETA",
+    "DO AVIÃO?"
+   ],
+   "a": "LARANJA!",
+   "com": "DE PRETA, NADA!",
+   "fq": "Três! De que cor é a caixa preta do avião?",
+   "fa": "Cor de laranja! De preta não tem nada!",
+   "rec": "LARANJA"
+  },
+  {
+   "ic": "tomato",
+   "q": [
+    "TOMATE:",
+    "FRUTO OU",
+    "LEGUME?"
+   ],
+   "a": "É FRUTO!",
+   "com": "TEM SEMENTES!",
+   "fq": "Quatro! Para a ciência, o tomate é o quê?",
+   "fa": "É um fruto! Tem sementes lá dentro!",
+   "rec": "TOMATE: FRUTO"
+  },
+  {
+   "ic": "flag:ca",
+   "q": [
+    "QUAL É A",
+    "CAPITAL?"
+   ],
+   "a": "OTTAWA",
+   "com": "NÃO É TORONTO!",
+   "fq": "Cinco! Qual é a capital do Canadá?",
+   "fa": "É Otava! Toronto não é!"
+  },
+  {
+   "ic": "flag:au",
+   "q": [
+    "QUAL É A",
+    "CAPITAL?"
+   ],
+   "a": "CAMBERRA",
+   "com": "NÃO É SYDNEY!",
+   "fq": "Seis! Qual é a capital da Austrália?",
+   "fa": "É Camberra! Sidnei não é!"
+  },
+  {
+   "ic": "flag:tr",
+   "q": [
+    "QUAL É A",
+    "CAPITAL?"
+   ],
+   "a": "ANCARA",
+   "com": "NÃO É ISTAMBUL!",
+   "fq": "Sete! Qual é a capital da Turquia?",
+   "fa": "É Ancara! Istambul não é!"
+  },
+  {
+   "ic": "flag:ch",
+   "q": [
+    "QUAL É A",
+    "CAPITAL?"
+   ],
+   "a": "BERNA",
+   "com": "NÃO É ZURIQUE!",
+   "fq": "Oito! Qual é a capital da Suíça?",
+   "fa": "É Berna! Zurique não é!"
+  },
+  {
+   "ic": "desert",
+   "ic2": "snowflake",
+   "q": [
+    "QUAL É O MAIOR",
+    "DESERTO",
+    "DO MUNDO?"
+   ],
+   "a": "ANTÁRTIDA",
+   "com": "DESERTO DE GELO!",
+   "fq": "Nove! Qual é o maior deserto do mundo?",
+   "fa": "Antártida! É um deserto de gelo!"
+  },
+  {
+   "ic": "alarm-clock",
+   "ic2": "flag:fr",
+   "q": [
+    "QUE PAÍS TEM",
+    "MAIS FUSOS",
+    "HORÁRIOS?"
+   ],
+   "a": "FRANÇA",
+   "com": "CULPA DAS ILHAS!",
+   "fq": "Dez! A mais difícil! Que país tem mais fusos horários?",
+   "fa": "França! Por causa das ilhas espalhadas pelo mundo!"
+  }
+ ]
+}

@@ -2,10 +2,23 @@
  "nome": "145_qual-e-a-senha-do-wi-fi_EN_v01",
  "cenas": [
   {
+   "bg": "amarelo",
+   "pose": "susto",
+   "titulo": "O Lingo<br>ficou rouco!",
+   "selo": "Veio o primo!",
+   "nome": "Primo de Portugal",
+   "falas": [
+    {
+     "arq": "primo_0",
+     "texto": "Ora viva! O Lingo ficou rouco de tanto falar! Eu sou o primo dele, de Portugal, e vim para não ficares sem vídeo!"
+    }
+   ],
+   "fim": 0.3
+  },
+  {
    "bg": "roxo",
    "pose": "fones",
    "titulo": "Como pedir a<br>senha do wi-fi?",
-   "nome": 1,
    "falas": [
     {
      "arq": "145_a",
@@ -19,12 +32,12 @@
    "pose": "wave",
    "flag": "uk",
    "idioma": "em inglês",
-   "frase": "What’s the wi-fi password?",
+   "frase": "What’s the wifi password?",
    "trad": "Qual é a senha do wi-fi?",
    "falas": [
     {
      "arq": "145_f1",
-     "texto": "What's the wi-fi password?",
+     "texto": "What's the wifi password?",
      "card": 1
     },
     {
@@ -39,12 +52,12 @@
   {
    "bg": "menta",
    "pose": "wave",
-   "repita": "What’s the wi-fi password?",
+   "repita": "What’s the wifi password?",
    "flag": "uk",
    "falas": [
     {
      "arq": "145_f1",
-     "texto": "What's the wi-fi password?",
+     "texto": "What's the wifi password?",
      "mudo_legenda": 1
     }
    ],
@@ -72,5 +85,6 @@
    ],
    "fim": 1.4
   }
- ]
+ ],
+ "voz": "primo"
 }
