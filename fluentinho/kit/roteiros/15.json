@@ -1,5 +1,5 @@
 {
- "nome": "15_obrigado-5-idiomas_MULTI_v01",
+ "nome": "15_obrigado-5-idiomas_MULTI_v02",
  "cenas": [
   {
    "bg": "roxo",
@@ -113,5 +113,5 @@
    "fim": 0.9
   }
  ],
- "voz": "propria"
+ "voz": "alisson"
 }

@@ -2,7 +2,7 @@
 import sys,json,os,subprocess,wave,numpy as np
 import sons as Z
 from sons import S,add,pluck,mid,kick,snap,hat,whoosh,pop,bell,tt,CH
-K=sys.argv[1];R=json.load(open(f"roteiros/{K}.json"));os.makedirs("out",exist_ok=True);VO={"propria":"vo_p","alisson":"vo_a","alisson_tom":"vo_t"}.get(R.get("voz"),"vo")
+K=sys.argv[1];R=json.load(open(f"roteiros/{K}.json"));os.makedirs("out",exist_ok=True);VO={"propria":"vo_p","alisson":"vo_a"}.get(R.get("voz"),"vo")
 def audio(a,vel=1):
     f=f"{VO}/{a}.mp3"
     if not os.path.exists(f):return None
