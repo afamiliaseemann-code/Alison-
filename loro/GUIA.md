@@ -10,7 +10,7 @@ Dois vídeos por dia, com capa, na pasta do Drive "Loro Curioso - Vídeos pronto
    - No fim, `ritmo.py feito L32=alisson L33=reserva` com a voz que saiu de verdade, commit e push na branch de trabalho.
    - **Nunca** pôr no repositório (público) as gravações do Alisson nem o id da voz. Parar em 75% dos créditos.
 5. `loro.py confere NN`, `previa NN` (olhar `e7/pNN.jpg` e corrigir), `faz NN` em segundo plano (5 a 8 minutos).
-6. **Drive:** vídeo (versão leve, se houver) e capa. **Aqui:** `SendUserFile` com os vídeos em qualidade cheia e as capas.
+6. **Drive:** vídeo (versão leve, se houver), capa e a legenda (`EPnn Nome - LEGENDA.txt`, texto simples), porque quem posta depois pega tudo de lá. **Aqui:** `SendUserFile` com os vídeos em qualidade cheia e as capas.
 7. **Aviso curto:** episódios, voz de cada um, créditos por vídeo, total, limite e %, uso do Claude, link da pasta, legendas (sem entregar a resposta, "Comenta seu placar" ou "Comenta a letra", chamada do próximo, "Nossas lojas no link da bio 👇", 5 a 7 hashtags) e quantos faltam.
 
 Quando todos acabarem, não inventar outros: avisar e perguntar se o Alisson quer mais.
