@@ -1,0 +1,437 @@
+{
+  "idiomas": [
+    {
+      "id": "en",
+      "nome": "Inglês",
+      "htmlLang": "en-US"
+    },
+    {
+      "id": "de",
+      "nome": "Alemão",
+      "htmlLang": "de-DE"
+    },
+    {
+      "id": "fr",
+      "nome": "Francês",
+      "htmlLang": "fr-FR"
+    }
+  ],
+  "pro": {
+    "planos": [
+      {
+        "id": "anual",
+        "nome": "Anual",
+        "preco": "R$ 149,90",
+        "periodo": "por ano",
+        "checkout": ""
+      },
+      {
+        "id": "mensal",
+        "nome": "Mensal",
+        "preco": "R$ 19,90",
+        "periodo": "por mês",
+        "checkout": ""
+      }
+    ]
+  },
+  "licoes": [
+    {
+      "id": "ola",
+      "titulo": "Dizer oi e tchau",
+      "abertura": "Bora começar pelo começo: um oi bem dado abre qualquer conversa.",
+      "cartoes": [
+        {
+          "id": "ola-1",
+          "pt": "Oi! Tudo bem?",
+          "en": "Hi! How are you?",
+          "de": "Hallo! Wie geht's?",
+          "fr": "Salut ! Ça va ?",
+          "dica": {
+            "fr": "Salut é informal: use com amigos."
+          }
+        },
+        {
+          "id": "ola-2",
+          "pt": "Bom dia!",
+          "en": "Good morning!",
+          "de": "Guten Morgen!",
+          "fr": "Bonjour !",
+          "dica": {
+            "fr": "Bonjour serve para a manhã e também para a tarde."
+          }
+        },
+        {
+          "id": "ola-3",
+          "pt": "Boa noite! (ao chegar)",
+          "en": "Good evening!",
+          "de": "Guten Abend!",
+          "fr": "Bonsoir !",
+          "dica": {
+            "en": "Good night é só para se despedir ou ir dormir."
+          }
+        },
+        {
+          "id": "ola-4",
+          "pt": "Eu me chamo Ana.",
+          "en": "My name is Ana.",
+          "de": "Ich heiße Ana.",
+          "fr": "Je m'appelle Ana.",
+          "dica": {
+            "de": "A letra ß tem som de dois S."
+          }
+        },
+        {
+          "id": "ola-5",
+          "pt": "Prazer em conhecer você!",
+          "en": "Nice to meet you!",
+          "de": "Freut mich!",
+          "fr": "Enchanté !",
+          "dica": {
+            "fr": "Mulheres escrevem enchantée, com um E a mais. O som é igual."
+          }
+        },
+        {
+          "id": "ola-6",
+          "pt": "Até mais tarde!",
+          "en": "See you later!",
+          "de": "Bis später!",
+          "fr": "À plus tard !"
+        }
+      ]
+    },
+    {
+      "id": "educacao",
+      "titulo": "Palavras educadas",
+      "abertura": "Cinco palavrinhas educadas resolvem metade da viagem. E tem uma de bônus.",
+      "cartoes": [
+        {
+          "id": "educacao-1",
+          "pt": "Por favor.",
+          "en": "Please.",
+          "de": "Bitte.",
+          "fr": "S'il vous plaît.",
+          "dica": {
+            "de": "Bitte também serve para responder a um obrigado."
+          }
+        },
+        {
+          "id": "educacao-2",
+          "pt": "Obrigado! / Obrigada!",
+          "en": "Thank you!",
+          "de": "Danke!",
+          "fr": "Merci !",
+          "dica": {
+            "en": "Não muda entre homem e mulher.",
+            "de": "Não muda entre homem e mulher.",
+            "fr": "Não muda entre homem e mulher."
+          }
+        },
+        {
+          "id": "educacao-3",
+          "pt": "De nada!",
+          "en": "You're welcome!",
+          "de": "Gern geschehen!",
+          "fr": "De rien !"
+        },
+        {
+          "id": "educacao-4",
+          "pt": "Com licença.",
+          "en": "Excuse me.",
+          "de": "Entschuldigung.",
+          "fr": "Excusez-moi."
+        },
+        {
+          "id": "educacao-5",
+          "pt": "Sinto muito!",
+          "en": "I'm sorry!",
+          "de": "Es tut mir leid!",
+          "fr": "Je suis désolé !",
+          "dica": {
+            "fr": "Mulheres escrevem désolée. O som é igual."
+          }
+        },
+        {
+          "id": "educacao-6",
+          "pt": "Pode repetir, por favor?",
+          "en": "Could you repeat that, please?",
+          "de": "Können Sie das bitte wiederholen?",
+          "fr": "Pouvez-vous répéter, s'il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "titulo": "Pedir um café",
+      "abertura": "Missão importante: conseguir um café sem apontar para nada.",
+      "cartoes": [
+        {
+          "id": "cafe-1",
+          "pt": "Um café, por favor.",
+          "en": "A coffee, please.",
+          "de": "Einen Kaffee, bitte.",
+          "fr": "Un café, s'il vous plaît.",
+          "dica": {
+            "fr": "Na França, un café costuma ser um expresso."
+          }
+        },
+        {
+          "id": "cafe-2",
+          "pt": "Com leite.",
+          "en": "With milk.",
+          "de": "Mit Milch.",
+          "fr": "Avec du lait."
+        },
+        {
+          "id": "cafe-3",
+          "pt": "Sem açúcar.",
+          "en": "Without sugar.",
+          "de": "Ohne Zucker.",
+          "fr": "Sans sucre."
+        },
+        {
+          "id": "cafe-4",
+          "pt": "Para viagem.",
+          "en": "To go.",
+          "de": "Zum Mitnehmen.",
+          "fr": "À emporter.",
+          "dica": {
+            "en": "No Reino Unido, diga takeaway."
+          }
+        },
+        {
+          "id": "cafe-5",
+          "pt": "Quanto custa?",
+          "en": "How much is it?",
+          "de": "Was kostet das?",
+          "fr": "C'est combien ?"
+        },
+        {
+          "id": "cafe-6",
+          "pt": "A conta, por favor.",
+          "en": "The check, please.",
+          "de": "Die Rechnung, bitte.",
+          "fr": "L'addition, s'il vous plaît.",
+          "dica": {
+            "en": "No Reino Unido, diga the bill."
+          }
+        }
+      ]
+    }
+  ],
+  "trilhas": [
+    {
+      "id": "padaria",
+      "titulo": "Padaria",
+      "abertura": "Sentiu o cheirinho? Hoje a aula é na padaria.",
+      "cartoes": [
+        {
+          "id": "padaria-1",
+          "pt": "Eu gostaria de dois pãezinhos.",
+          "en": "I'd like two bread rolls.",
+          "de": "Ich hätte gern zwei Brötchen.",
+          "fr": "Je voudrais deux petits pains."
+        },
+        {
+          "id": "padaria-2",
+          "pt": "Este pão é fresco?",
+          "en": "Is this bread fresh?",
+          "de": "Ist dieses Brot frisch?",
+          "fr": "Ce pain est frais ?"
+        },
+        {
+          "id": "padaria-3",
+          "pt": "Uma fatia de bolo, por favor.",
+          "en": "A slice of cake, please.",
+          "de": "Ein Stück Kuchen, bitte.",
+          "fr": "Une part de gâteau, s'il vous plaît."
+        },
+        {
+          "id": "padaria-4",
+          "pt": "Tem alguma coisa sem glúten?",
+          "en": "Do you have anything gluten-free?",
+          "de": "Haben Sie etwas Glutenfreies?",
+          "fr": "Avez-vous quelque chose sans gluten ?"
+        },
+        {
+          "id": "padaria-5",
+          "pt": "É só isso, obrigado.",
+          "en": "That's all, thank you.",
+          "de": "Das ist alles, danke.",
+          "fr": "C'est tout, merci."
+        }
+      ]
+    },
+    {
+      "id": "aeroporto",
+      "titulo": "Aeroporto",
+      "abertura": "Passaporte na mão e calma no coração: vamos ao aeroporto.",
+      "cartoes": [
+        {
+          "id": "aeroporto-1",
+          "pt": "Onde fica o portão 12?",
+          "en": "Where is gate twelve?",
+          "de": "Wo ist Gate zwölf?",
+          "fr": "Où est la porte douze ?"
+        },
+        {
+          "id": "aeroporto-2",
+          "pt": "Meu voo está atrasado?",
+          "en": "Is my flight delayed?",
+          "de": "Hat mein Flug Verspätung?",
+          "fr": "Mon vol est-il en retard ?"
+        },
+        {
+          "id": "aeroporto-3",
+          "pt": "Janela ou corredor?",
+          "en": "Window or aisle?",
+          "de": "Fenster oder Gang?",
+          "fr": "Côté fenêtre ou côté couloir ?"
+        },
+        {
+          "id": "aeroporto-4",
+          "pt": "Minha mala não chegou.",
+          "en": "My suitcase didn't arrive.",
+          "de": "Mein Koffer ist nicht angekommen.",
+          "fr": "Ma valise n'est pas arrivée."
+        },
+        {
+          "id": "aeroporto-5",
+          "pt": "Estou aqui de férias.",
+          "en": "I'm here on vacation.",
+          "de": "Ich bin im Urlaub hier.",
+          "fr": "Je suis ici en vacances."
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "titulo": "Hotel",
+      "abertura": "Chegamos! Agora é pegar a chave e descobrir a senha do wi-fi.",
+      "cartoes": [
+        {
+          "id": "hotel-1",
+          "pt": "Eu tenho uma reserva.",
+          "en": "I have a reservation.",
+          "de": "Ich habe eine Reservierung.",
+          "fr": "J'ai une réservation."
+        },
+        {
+          "id": "hotel-2",
+          "pt": "A que horas é o café da manhã?",
+          "en": "What time is breakfast?",
+          "de": "Um wie viel Uhr gibt es Frühstück?",
+          "fr": "À quelle heure est le petit-déjeuner ?"
+        },
+        {
+          "id": "hotel-3",
+          "pt": "Qual é a senha do wi-fi?",
+          "en": "What's the Wi-Fi password?",
+          "de": "Wie ist das WLAN-Passwort?",
+          "fr": "Quel est le mot de passe du wifi ?"
+        },
+        {
+          "id": "hotel-4",
+          "pt": "O chuveiro não funciona.",
+          "en": "The shower doesn't work.",
+          "de": "Die Dusche funktioniert nicht.",
+          "fr": "La douche ne marche pas."
+        },
+        {
+          "id": "hotel-5",
+          "pt": "Posso deixar minha mala aqui?",
+          "en": "Can I leave my suitcase here?",
+          "de": "Kann ich meinen Koffer hier lassen?",
+          "fr": "Je peux laisser ma valise ici ?"
+        }
+      ]
+    },
+    {
+      "id": "entrevista",
+      "titulo": "Entrevista",
+      "abertura": "Respira fundo: a vaga pode ser sua, em qualquer idioma.",
+      "cartoes": [
+        {
+          "id": "entrevista-1",
+          "pt": "Obrigado pelo convite.",
+          "en": "Thank you for inviting me.",
+          "de": "Vielen Dank für die Einladung.",
+          "fr": "Merci pour votre invitation."
+        },
+        {
+          "id": "entrevista-2",
+          "pt": "Tenho cinco anos de experiência.",
+          "en": "I have five years of experience.",
+          "de": "Ich habe fünf Jahre Berufserfahrung.",
+          "fr": "J'ai cinq ans d'expérience."
+        },
+        {
+          "id": "entrevista-3",
+          "pt": "Aprendo rápido.",
+          "en": "I'm a fast learner.",
+          "de": "Ich lerne schnell.",
+          "fr": "J'apprends vite."
+        },
+        {
+          "id": "entrevista-4",
+          "pt": "Por que você quer trabalhar aqui?",
+          "en": "Why do you want to work here?",
+          "de": "Warum möchten Sie hier arbeiten?",
+          "fr": "Pourquoi voulez-vous travailler ici ?"
+        },
+        {
+          "id": "entrevista-5",
+          "pt": "Quando eu posso começar?",
+          "en": "When can I start?",
+          "de": "Wann kann ich anfangen?",
+          "fr": "Quand est-ce que je peux commencer ?"
+        }
+      ]
+    },
+    {
+      "id": "trabalho",
+      "titulo": "Trabalho",
+      "abertura": "Primeiro dia no trabalho novo. Bora fazer bonito.",
+      "cartoes": [
+        {
+          "id": "trabalho-1",
+          "pt": "A reunião é às dez horas.",
+          "en": "The meeting is at ten o'clock.",
+          "de": "Die Besprechung ist um zehn Uhr.",
+          "fr": "La réunion est à dix heures."
+        },
+        {
+          "id": "trabalho-2",
+          "pt": "Você pode me ajudar?",
+          "en": "Can you help me?",
+          "de": "Kannst du mir helfen?",
+          "fr": "Tu peux m'aider ?",
+          "dica": {
+            "de": "Esta é a forma informal. Com o chefe, diga: Können Sie mir helfen?",
+            "fr": "Esta é a forma informal. Com o chefe, diga: Pouvez-vous m'aider ?"
+          }
+        },
+        {
+          "id": "trabalho-3",
+          "pt": "Vou enviar o e-mail hoje.",
+          "en": "I'll send the email today.",
+          "de": "Ich schicke die E-Mail heute.",
+          "fr": "J'envoie l'e-mail aujourd'hui."
+        },
+        {
+          "id": "trabalho-4",
+          "pt": "Preciso de mais tempo.",
+          "en": "I need more time.",
+          "de": "Ich brauche mehr Zeit.",
+          "fr": "J'ai besoin de plus de temps."
+        },
+        {
+          "id": "trabalho-5",
+          "pt": "Até amanhã!",
+          "en": "See you tomorrow!",
+          "de": "Bis morgen!",
+          "fr": "À demain !"
+        }
+      ]
+    }
+  ]
+}

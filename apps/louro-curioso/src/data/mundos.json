@@ -1,0 +1,594 @@
+{
+  "rodada": 5,
+  "pontos": {
+    "acerto": 10,
+    "comDica": 5
+  },
+  "falas": [
+    {
+      "id": "oi",
+      "texto": "Oi! Eu sou o Louro Curioso. Escolha um mundo e vamos descobrir coisas!"
+    },
+    {
+      "id": "fim-otimo",
+      "texto": "Uau! Você completou a minha cauda inteira!"
+    },
+    {
+      "id": "fim-bom",
+      "texto": "Muito bem! Minha cauda ficou linda."
+    },
+    {
+      "id": "fim-tente",
+      "texto": "Boa aventura! Vamos de novo buscar mais penas?"
+    }
+  ],
+  "loja": {
+    "produtos": [
+      {
+        "id": "passe",
+        "nome": "Passe Completo Vitalício",
+        "descricao": "Todos os mundos de hoje e os que chegarem depois.",
+        "preco": "R$ 29,90",
+        "mundos": [
+          "*"
+        ],
+        "checkout": ""
+      },
+      {
+        "id": "pacote-espaco",
+        "nome": "Pacote Espaço",
+        "descricao": "6 perguntas sobre planetas, estrelas e astronautas.",
+        "preco": "R$ 9,90",
+        "mundos": [
+          "espaco"
+        ],
+        "checkout": ""
+      },
+      {
+        "id": "pacote-dinossauros",
+        "nome": "Pacote Dinossauros",
+        "descricao": "6 perguntas sobre fósseis e gigantes do passado.",
+        "preco": "R$ 9,90",
+        "mundos": [
+          "dinossauros"
+        ],
+        "checkout": ""
+      },
+      {
+        "id": "pacote-corpo",
+        "nome": "Pacote Corpo Humano",
+        "descricao": "6 perguntas sobre ossos, coração e cérebro.",
+        "preco": "R$ 9,90",
+        "mundos": [
+          "corpo"
+        ],
+        "checkout": ""
+      }
+    ]
+  },
+  "mundos": [
+    {
+      "id": "animais",
+      "nome": "Animais & Natureza",
+      "gratis": true,
+      "cor": "#0B7A3B",
+      "perguntas": [
+        {
+          "id": "ani-polvo",
+          "imagem": {
+            "emoji": "🐙"
+          },
+          "pergunta": "Quantos corações tem um polvo?",
+          "certa": "Três",
+          "erradas": [
+            "Um",
+            "Oito"
+          ],
+          "dica": "É mais do que você tem, mas menos do que os braços dele.",
+          "curiosidade": "Dois corações mandam sangue para as brânquias e um manda para o resto do corpo."
+        },
+        {
+          "id": "ani-girafa",
+          "imagem": {
+            "emoji": "🌳"
+          },
+          "pergunta": "Qual é o animal mais alto do mundo?",
+          "certa": "A girafa",
+          "erradas": [
+            "O elefante",
+            "O avestruz"
+          ],
+          "dica": "Ele come folhas lá no topo das árvores.",
+          "curiosidade": "Um filhote de girafa já nasce mais alto que muitos adultos."
+        },
+        {
+          "id": "ani-morcego",
+          "imagem": {
+            "emoji": "🌙"
+          },
+          "pergunta": "Qual destes mamíferos voa de verdade?",
+          "certa": "O morcego",
+          "erradas": [
+            "O esquilo",
+            "O gambá"
+          ],
+          "dica": "Ele costuma sair à noite.",
+          "curiosidade": "O morcego é o único mamífero que bate asas e voa. Outros só planam."
+        },
+        {
+          "id": "ani-abelha",
+          "imagem": {
+            "emoji": "🌻"
+          },
+          "pergunta": "O que as abelhas procuram nas flores?",
+          "certa": "Néctar e pólen",
+          "erradas": [
+            "Água salgada",
+            "Sementes"
+          ],
+          "dica": "Uma dessas coisas vira mel.",
+          "curiosidade": "Ao visitar as flores, a abelha espalha pólen e ajuda as plantas a dar frutos."
+        },
+        {
+          "id": "ani-baleia",
+          "imagem": {
+            "emoji": "🐋"
+          },
+          "pergunta": "A baleia é um peixe?",
+          "certa": "Não, é um mamífero",
+          "erradas": [
+            "Sim, um peixe gigante",
+            "Não, é um réptil"
+          ],
+          "dica": "O filhote de baleia mama.",
+          "curiosidade": "A baleia respira ar e precisa subir à superfície, como os golfinhos."
+        },
+        {
+          "id": "ani-sapo",
+          "imagem": {
+            "emoji": "🐸"
+          },
+          "pergunta": "Como se chama o filhote do sapo?",
+          "certa": "Girino",
+          "erradas": [
+            "Alevino",
+            "Pintinho"
+          ],
+          "dica": "Ele nada e tem cauda.",
+          "curiosidade": "O girino vive na água. Quando cresce, ganha pernas e perde a cauda."
+        },
+        {
+          "id": "ani-papagaio",
+          "imagem": {
+            "emoji": "🦜"
+          },
+          "pergunta": "Quantos dedos o papagaio usa para trás quando segura um galho?",
+          "certa": "Dois",
+          "erradas": [
+            "Nenhum",
+            "Quatro"
+          ],
+          "dica": "O pé dele parece uma pinça: metade para cada lado.",
+          "curiosidade": "Papagaios têm dois dedos para a frente e dois para trás. Por isso seguram a comida tão bem!"
+        },
+        {
+          "id": "ani-planta",
+          "imagem": {
+            "emoji": "🌱"
+          },
+          "pergunta": "Do que as plantas precisam para fabricar o próprio alimento?",
+          "certa": "Luz, água e ar",
+          "erradas": [
+            "Só de terra",
+            "Areia e vento"
+          ],
+          "dica": "Uma dessas coisas vem do Sol.",
+          "curiosidade": "Esse processo se chama fotossíntese, e nele as plantas soltam oxigênio."
+        }
+      ]
+    },
+    {
+      "id": "bandeiras",
+      "nome": "Bandeiras & Países",
+      "gratis": true,
+      "cor": "#1B4FD8",
+      "perguntas": [
+        {
+          "id": "ban-japao",
+          "imagem": {
+            "bandeira": "<rect x=\"0\" y=\"0\" width=\"90\" height=\"60\" fill=\"#fff\"/><circle cx=\"45\" cy=\"30\" r=\"18\" fill=\"#BC002D\"/>"
+          },
+          "pergunta": "De qual país é esta bandeira?",
+          "certa": "Japão",
+          "erradas": [
+            "China",
+            "Bangladesh"
+          ],
+          "dica": "O círculo vermelho representa o Sol.",
+          "curiosidade": "O Japão é conhecido como a terra do Sol nascente.",
+          "audioPergunta": "qual-pais"
+        },
+        {
+          "id": "ban-franca",
+          "imagem": {
+            "bandeira": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"60\" fill=\"#0055A4\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"60\" fill=\"#fff\"/><rect x=\"60\" y=\"0\" width=\"30\" height=\"60\" fill=\"#EF4135\"/>"
+          },
+          "pergunta": "De qual país é esta bandeira?",
+          "certa": "França",
+          "erradas": [
+            "Itália",
+            "Holanda"
+          ],
+          "dica": "Neste país fica a Torre Eiffel.",
+          "curiosidade": "Os franceses chamam essa bandeira de tricolore, que quer dizer três cores.",
+          "audioPergunta": "qual-pais"
+        },
+        {
+          "id": "ban-alemanha",
+          "imagem": {
+            "bandeira": "<rect x=\"0\" y=\"0\" width=\"90\" height=\"20\" fill=\"#000\"/><rect x=\"0\" y=\"20\" width=\"90\" height=\"20\" fill=\"#DD0000\"/><rect x=\"0\" y=\"40\" width=\"90\" height=\"20\" fill=\"#FFCE00\"/>"
+          },
+          "pergunta": "De qual país é esta bandeira?",
+          "certa": "Alemanha",
+          "erradas": [
+            "Bélgica",
+            "Espanha"
+          ],
+          "dica": "Lá se diz Guten Tag para cumprimentar.",
+          "curiosidade": "A Alemanha faz fronteira com nove países.",
+          "audioPergunta": "qual-pais"
+        },
+        {
+          "id": "ban-italia",
+          "imagem": {
+            "bandeira": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"60\" fill=\"#009246\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"60\" fill=\"#fff\"/><rect x=\"60\" y=\"0\" width=\"30\" height=\"60\" fill=\"#CE2B37\"/>"
+          },
+          "pergunta": "De qual país é esta bandeira?",
+          "certa": "Itália",
+          "erradas": [
+            "México",
+            "Irlanda"
+          ],
+          "dica": "A pizza napolitana nasceu neste país.",
+          "curiosidade": "No mapa, a Itália tem o formato de uma bota.",
+          "audioPergunta": "qual-pais"
+        },
+        {
+          "id": "ban-suecia",
+          "imagem": {
+            "bandeira": "<rect x=\"0\" y=\"0\" width=\"90\" height=\"60\" fill=\"#006AA7\"/><rect x=\"28\" y=\"0\" width=\"12\" height=\"60\" fill=\"#FECC02\"/><rect x=\"0\" y=\"24\" width=\"90\" height=\"12\" fill=\"#FECC02\"/>"
+          },
+          "pergunta": "De qual país é esta bandeira?",
+          "certa": "Suécia",
+          "erradas": [
+            "Finlândia",
+            "Grécia"
+          ],
+          "dica": "Fica no norte da Europa e faz muito frio no inverno.",
+          "curiosidade": "Vários países vizinhos também têm uma cruz deitada na bandeira.",
+          "audioPergunta": "qual-pais"
+        },
+        {
+          "id": "ban-nigeria",
+          "imagem": {
+            "bandeira": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"60\" fill=\"#008751\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"60\" fill=\"#fff\"/><rect x=\"60\" y=\"0\" width=\"30\" height=\"60\" fill=\"#008751\"/>"
+          },
+          "pergunta": "De qual país é esta bandeira?",
+          "certa": "Nigéria",
+          "erradas": [
+            "Portugal",
+            "Arábia Saudita"
+          ],
+          "dica": "É o país com mais habitantes da África.",
+          "curiosidade": "Na Nigéria se falam centenas de línguas diferentes.",
+          "audioPergunta": "qual-pais"
+        },
+        {
+          "id": "ban-ucrania",
+          "imagem": {
+            "bandeira": "<rect x=\"0\" y=\"0\" width=\"90\" height=\"30\" fill=\"#0057B7\"/><rect x=\"0\" y=\"30\" width=\"90\" height=\"30\" fill=\"#FFD700\"/>"
+          },
+          "pergunta": "De qual país é esta bandeira?",
+          "certa": "Ucrânia",
+          "erradas": [
+            "Suécia",
+            "Argentina"
+          ],
+          "dica": "As cores lembram o céu azul e um campo de trigo.",
+          "curiosidade": "A Ucrânia produz tanto girassol que ele virou um símbolo do país.",
+          "audioPergunta": "qual-pais"
+        },
+        {
+          "id": "ban-brasil",
+          "imagem": {
+            "emoji": "🌟"
+          },
+          "pergunta": "Quantas estrelas tem a bandeira do Brasil?",
+          "certa": "27",
+          "erradas": [
+            "13",
+            "50"
+          ],
+          "dica": "É uma para cada estado e mais uma para o Distrito Federal.",
+          "curiosidade": "As estrelas mostram o céu do Rio de Janeiro na manhã de 15 de novembro de 1889."
+        }
+      ]
+    },
+    {
+      "id": "espaco",
+      "nome": "Espaço",
+      "gratis": false,
+      "cor": "#4B2A9B",
+      "perguntas": [
+        {
+          "id": "esp-maior",
+          "imagem": {
+            "emoji": "🪐"
+          },
+          "pergunta": "Qual é o maior planeta do Sistema Solar?",
+          "certa": "Júpiter",
+          "erradas": [
+            "Terra",
+            "Marte"
+          ],
+          "dica": "Ele tem uma grande mancha vermelha.",
+          "curiosidade": "A mancha vermelha de Júpiter é uma tempestade maior que a Terra."
+        },
+        {
+          "id": "esp-sol",
+          "imagem": {
+            "emoji": "☀️"
+          },
+          "pergunta": "O Sol é o quê?",
+          "certa": "Uma estrela",
+          "erradas": [
+            "Um planeta",
+            "Um cometa"
+          ],
+          "dica": "Ele tem luz própria.",
+          "curiosidade": "O Sol parece maior que as outras estrelas porque está muito mais perto de nós."
+        },
+        {
+          "id": "esp-luz",
+          "imagem": {
+            "emoji": "🌍"
+          },
+          "pergunta": "Quanto tempo a luz do Sol leva para chegar à Terra?",
+          "certa": "Cerca de 8 minutos",
+          "erradas": [
+            "1 segundo",
+            "Um dia inteiro"
+          ],
+          "dica": "Dá tempo de tomar um banho rápido.",
+          "curiosidade": "Quando você vê a luz do Sol, ela já saiu de lá faz uns 8 minutos."
+        },
+        {
+          "id": "esp-lua",
+          "imagem": {
+            "emoji": "👨‍🚀"
+          },
+          "pergunta": "Quem foi a primeira pessoa a pisar na Lua?",
+          "certa": "Neil Armstrong",
+          "erradas": [
+            "Santos Dumont",
+            "Yuri Gagarin"
+          ],
+          "dica": "Foi um astronauta da missão Apollo 11.",
+          "curiosidade": "Isso aconteceu em 1969. As pegadas ainda estão lá, porque na Lua não há vento."
+        },
+        {
+          "id": "esp-marte",
+          "imagem": {
+            "emoji": "🔴"
+          },
+          "pergunta": "Qual planeta é chamado de Planeta Vermelho?",
+          "certa": "Marte",
+          "erradas": [
+            "Vênus",
+            "Netuno"
+          ],
+          "dica": "É vizinho da Terra e já recebeu vários robôs.",
+          "curiosidade": "Marte é vermelho porque o solo tem ferro enferrujado."
+        },
+        {
+          "id": "esp-dia",
+          "imagem": {
+            "emoji": "🌗"
+          },
+          "pergunta": "O que faz existir o dia e a noite?",
+          "certa": "A Terra gira",
+          "erradas": [
+            "O Sol apaga",
+            "A Lua tampa o Sol"
+          ],
+          "dica": "Pense em um pião.",
+          "curiosidade": "A Terra dá uma volta em torno de si mesma em cerca de 24 horas."
+        }
+      ]
+    },
+    {
+      "id": "dinossauros",
+      "nome": "Dinossauros",
+      "gratis": false,
+      "cor": "#C4312B",
+      "perguntas": [
+        {
+          "id": "din-nome",
+          "imagem": {
+            "emoji": "🦴"
+          },
+          "pergunta": "O que faz um paleontólogo?",
+          "certa": "Estuda fósseis",
+          "erradas": [
+            "Cuida de cavalos",
+            "Prevê o tempo"
+          ],
+          "dica": "Ele trabalha com restos de seres muito antigos.",
+          "curiosidade": "Fósseis podem ser ossos, pegadas e até cocô de dinossauro!"
+        },
+        {
+          "id": "din-aves",
+          "imagem": {
+            "emoji": "🔍"
+          },
+          "pergunta": "Quais animais de hoje são parentes diretos dos dinossauros?",
+          "certa": "As aves",
+          "erradas": [
+            "Os sapos",
+            "Os tubarões"
+          ],
+          "dica": "Eu sou um deles!",
+          "curiosidade": "Os cientistas consideram as aves dinossauros que sobreviveram. Oi, eu sou o Louro, um dino!"
+        },
+        {
+          "id": "din-trex",
+          "imagem": {
+            "emoji": "🦖"
+          },
+          "pergunta": "O que o tiranossauro comia?",
+          "certa": "Carne",
+          "erradas": [
+            "Só folhas",
+            "Só frutas"
+          ],
+          "dica": "Olhe bem o tamanho dos dentes dele.",
+          "curiosidade": "A mordida do tiranossauro era tão forte que quebrava ossos."
+        },
+        {
+          "id": "din-tri",
+          "imagem": {
+            "emoji": "🦕"
+          },
+          "pergunta": "Quantos chifres tinha o tricerátops?",
+          "certa": "Três",
+          "erradas": [
+            "Um",
+            "Dois"
+          ],
+          "dica": "O começo do nome já diz: tri.",
+          "curiosidade": "Tricerátops quer dizer cara com três chifres."
+        },
+        {
+          "id": "din-fim",
+          "imagem": {
+            "emoji": "☄️"
+          },
+          "pergunta": "O que os cientistas acham que ajudou a acabar com os grandes dinossauros?",
+          "certa": "A queda de um asteroide",
+          "erradas": [
+            "Uma guerra",
+            "Falta de lagos"
+          ],
+          "dica": "Veio do espaço.",
+          "curiosidade": "Foi há cerca de 66 milhões de anos, e a cratera fica no México."
+        },
+        {
+          "id": "din-gente",
+          "imagem": {
+            "emoji": "⏳"
+          },
+          "pergunta": "As pessoas viveram na época do tiranossauro?",
+          "certa": "Não",
+          "erradas": [
+            "Sim, em cavernas",
+            "Sim, em cidades"
+          ],
+          "dica": "Muitos milhões de anos nos separam.",
+          "curiosidade": "O tiranossauro sumiu milhões de anos antes de existir a primeira pessoa."
+        }
+      ]
+    },
+    {
+      "id": "corpo",
+      "nome": "Corpo Humano",
+      "gratis": false,
+      "cor": "#C2347A",
+      "perguntas": [
+        {
+          "id": "cor-pele",
+          "imagem": {
+            "emoji": "✋"
+          },
+          "pergunta": "Qual é o maior órgão do corpo?",
+          "certa": "A pele",
+          "erradas": [
+            "O coração",
+            "O estômago"
+          ],
+          "dica": "Você pode ver e tocar nele agora.",
+          "curiosidade": "A pele protege o corpo e se renova o tempo todo."
+        },
+        {
+          "id": "cor-ossos",
+          "imagem": {
+            "emoji": "👶"
+          },
+          "pergunta": "Quem tem mais ossos?",
+          "certa": "Um bebê",
+          "erradas": [
+            "Um adulto",
+            "Os dois têm igual"
+          ],
+          "dica": "Alguns ossos se juntam quando a gente cresce.",
+          "curiosidade": "Um adulto tem 206 ossos. O bebê nasce com muito mais, e vários se unem depois."
+        },
+        {
+          "id": "cor-coracao",
+          "imagem": {
+            "emoji": "❤️"
+          },
+          "pergunta": "O que o coração faz?",
+          "certa": "Bombeia o sangue",
+          "erradas": [
+            "Digere a comida",
+            "Guarda o ar"
+          ],
+          "dica": "Coloque a mão no peito: tum, tum.",
+          "curiosidade": "O coração bate cerca de cem mil vezes por dia."
+        },
+        {
+          "id": "cor-dentes",
+          "imagem": {
+            "emoji": "🦷"
+          },
+          "pergunta": "Quantos dentes de leite uma criança costuma ter?",
+          "certa": "20",
+          "erradas": [
+            "10",
+            "32"
+          ],
+          "dica": "É o mesmo que todos os dedos das mãos e dos pés.",
+          "curiosidade": "Eles caem para dar lugar aos dentes permanentes."
+        },
+        {
+          "id": "cor-pulmao",
+          "imagem": {
+            "emoji": "🌬️"
+          },
+          "pergunta": "Com qual órgão a gente respira?",
+          "certa": "O pulmão",
+          "erradas": [
+            "O fígado",
+            "O rim"
+          ],
+          "dica": "Você tem dois, um de cada lado do peito.",
+          "curiosidade": "O pulmão esquerdo é um pouco menor, para sobrar espaço para o coração."
+        },
+        {
+          "id": "cor-cerebro",
+          "imagem": {
+            "emoji": "🤔"
+          },
+          "pergunta": "Que órgão comanda o corpo?",
+          "certa": "O cérebro",
+          "erradas": [
+            "O joelho",
+            "O intestino"
+          ],
+          "dica": "Ele fica dentro da cabeça.",
+          "curiosidade": "O cérebro continua trabalhando enquanto você dorme."
+        }
+      ]
+    }
+  ]
+}

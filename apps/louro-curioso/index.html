@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Louro Curioso</title>
+<meta name="description" content="Quiz para crianças curiosas: animais, bandeiras e muito mais.">
+<meta name="theme-color" content="#FFC928">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/img/icone-192.png">
+<link rel="apple-touch-icon" href="assets/img/icone-192.png">
+<style>
+/* Ideia: os mundos são as penas de uma asa aberta; os acertos pintam as penas da cauda do Louro. */
+@font-face{font-family:Grandstander;src:url(assets/fonts/grandstander.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--sol:#FFC928;--tinta:#0A3322;--mata:#0B7A3B;--papel:#fff;--cor:var(--mata)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sol);color:var(--tinta);font:500 18px/1.45 Grandstander,"Comic Sans MS",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2,h3{line-height:1.08;font-weight:800;text-wrap:balance}
+h1:focus,h2:focus{outline:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:4px solid var(--tinta);outline-offset:3px}
+
+main{max-width:1080px;min-height:100dvh;margin:auto;padding:max(16px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pontos{white-space:nowrap}
+.pontos b{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.botao{display:inline-block;border:0;border-radius:8px 28px 28px 28px;background:var(--tinta);color:#fff;font-weight:700;font-size:20px;padding:14px 26px;text-decoration:none;text-align:center}
+.simples{border:0;background:none;padding:12px 4px;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+
+.louro{display:block;height:100%;max-width:100%;margin:auto;overflow:visible}
+.pena{fill:rgb(10 51 34/.1);stroke:var(--tinta);stroke-width:2.5;stroke-dasharray:6 6}
+.pena.tem{fill:var(--cor);stroke-dasharray:none}
+.cabeca{transform-origin:120px 130px}
+.bico{transform-origin:120px 120px}
+
+/* Início */
+.inicio h1{font-size:clamp(32px,8.5vw,64px);font-weight:900}
+.inicio .palco{display:flex;align-items:center;gap:14px;margin:10px 0 16px}
+.inicio .louro{height:250px;flex:0 0 42%}
+.fala{background:var(--papel);border-radius:26px 26px 26px 4px;padding:16px 18px 10px}
+.asa{display:grid;gap:8px;margin-left:-20px}
+.mundo{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:76px;padding:12px 40px 10px 24px;border:0;border-radius:0 90px 90px 0/0 70px 30px 0;background:var(--cor);color:#fff;text-align:left}
+.mundo:nth-child(1){width:88%}.mundo:nth-child(2){width:98%}.mundo:nth-child(3){width:92%}.mundo:nth-child(4){width:82%}.mundo:nth-child(5){width:70%}
+.mundo span{font-size:23px;font-weight:800;line-height:1.1}
+.mundo small{font-size:16px}
+.mundo.fechado{background:#FFE48F;color:var(--tinta);box-shadow:inset 14px 0 var(--cor)}
+.mundo.fechado{padding-left:32px}
+footer{margin-top:18px}
+
+/* Quiz */
+.quiz{display:grid;grid-template-columns:34% 1fr;column-gap:18px;align-content:start}
+.quiz header{grid-column:1/-1;margin-bottom:8px}
+.quiz header>p:not(.pontos){font-weight:700;text-align:center;line-height:1.15}
+.quiz .pergunta{display:contents}
+.quiz .palco{grid-area:2/1;height:190px}
+.figura{grid-area:2/2;display:grid;place-items:center;height:190px;background:var(--papel);border-radius:14px 60px 14px 60px}
+.pergunta>:not(.figura){grid-column:1/-1}
+.emoji{font-size:104px;line-height:1}
+.bandeira{width:74%;max-height:80%;outline:2px solid rgb(10 51 34/.25)}
+.passo{margin-top:16px}
+.quiz h1{font-size:clamp(25px,6.4vw,38px);margin:4px 0 16px}
+.opcoes{display:grid;gap:10px}
+.opcao{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:12px 20px;border:3px solid var(--tinta);border-radius:8px 30px 30px 30px;background:var(--papel);font-size:20px;font-weight:700;text-align:left}
+.opcao:disabled{cursor:default;color:var(--tinta);opacity:1}
+.opcao.certa{background:var(--mata);border-color:var(--mata);color:#fff}
+.opcao.errada{background:#FFE48F;border-style:dashed}
+.ajuda{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:6px}
+.quiz .retorno{margin-top:12px}
+.quiz .retorno:empty{display:none}
+.quiz .retorno h2{font-size:24px;margin-bottom:6px}
+.quiz .retorno .botao{margin-top:14px;width:100%}
+
+/* Fim */
+.fim{display:grid;align-content:center;gap:20px;text-align:center}
+.fim .palco{height:min(46dvh,400px)}
+.fim h1{font-size:clamp(30px,8vw,52px)}
+.fim p{margin:10px 0 18px;font-size:20px}
+.fim section button{display:block;margin:0 auto}
+
+/* Área dos Pais: mais calma, para adultos */
+.pais{width:min(620px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:0;border-radius:20px;padding:24px;background:var(--papel);color:var(--tinta)}
+.pais::backdrop{background:rgb(10 51 34/.75)}
+.pais h2{font-size:30px;margin-bottom:10px}
+.pais h3{font-size:20px}
+.pais>h3{margin-top:22px}
+.fechar{float:right;border:0;background:none;font-weight:700;padding:8px 0 8px 12px;text-decoration:underline;text-underline-offset:4px}
+.pais form{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:18px}
+.pais label{font-size:30px;font-weight:800;white-space:nowrap}
+.pais input{width:88px;height:56px;border:3px solid var(--tinta);border-radius:12px;text-align:center;font-size:26px;font-weight:700}
+.erro{flex-basis:100%;color:#A81E19;font-weight:700}
+.erro:empty{display:none}
+.aviso{margin-top:12px;font-weight:700}
+.produtos{list-style:none;margin-top:16px}
+.produtos li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 0;border-top:2px solid #DDE6E1}
+.preco{font-size:20px;white-space:nowrap}
+.acoes{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+.acoes .botao{font-size:18px;padding:10px 20px}
+.tem{color:var(--mata)}
+
+@media (min-width:860px){
+  .inicio{display:grid;grid-template-columns:1fr 400px;grid-template-rows:auto 1fr auto;column-gap:40px}
+  .inicio header{grid-column:1/-1}
+  .inicio .palco{grid-area:2/2;flex-direction:column-reverse;justify-content:center}
+  .inicio .louro{height:440px;flex:none}
+  .fala{border-radius:26px 26px 26px 26px}
+  .asa{grid-area:2/1;align-content:center;margin-left:calc(-20px - max(0px,(100vw - 1080px)/2))}
+  .mundo{min-height:92px;padding-left:calc(24px + max(0px,(100vw - 1080px)/2))}
+  .mundo span{font-size:28px}
+  .quiz{grid-template-columns:320px 1fr;column-gap:56px}
+  .quiz .pergunta{display:block;grid-area:2/2}
+  .quiz .palco{height:540px;position:sticky;top:20px}
+  .figura{height:220px}.emoji{font-size:130px}
+  .quiz .retorno .botao{width:auto}
+}
+@media (hover:hover){.opcao:enabled:hover{background:#FFF3C9}.mundo:hover span{text-decoration:underline;text-underline-offset:5px}}
+@media (prefers-reduced-motion:no-preference){
+  .feliz .bico{animation:fala .22s 5 alternate}
+  .feliz .cabeca{animation:pula .3s 3 alternate}
+  .pensa .cabeca{animation:inclina .5s forwards}
+  @keyframes fala{to{transform:translateY(9px)}}
+  @keyframes pula{to{transform:translateY(-7px) rotate(4deg)}}
+  @keyframes inclina{to{transform:rotate(-13deg)}}
+}
+</style>
+</head>
+<body>
+<main id="tela"><noscript>Ative o JavaScript para jogar com o Louro Curioso.</noscript></main>
+<!-- Os blocos abaixo são gerados de src/ por apps/scripts/build.py. Não edite aqui. -->
+<!-- build:src/data/mundos.json -->
+<script type="application/json" id="dados">{"rodada":5,"pontos":{"acerto":10,"comDica":5},"falas":[{"id":"oi","texto":"Oi! Eu sou o Louro Curioso. Escolha um mundo e vamos descobrir coisas!"},{"id":"fim-otimo","texto":"Uau! Você completou a minha cauda inteira!"},{"id":"fim-bom","texto":"Muito bem! Minha cauda ficou linda."},{"id":"fim-tente","texto":"Boa aventura! Vamos de novo buscar mais penas?"}],"loja":{"produtos":[{"id":"passe","nome":"Passe Completo Vitalício","descricao":"Todos os mundos de hoje e os que chegarem depois.","preco":"R$ 29,90","mundos":["*"],"checkout":""},{"id":"pacote-espaco","nome":"Pacote Espaço","descricao":"6 perguntas sobre planetas, estrelas e astronautas.","preco":"R$ 9,90","mundos":["espaco"],"checkout":""},{"id":"pacote-dinossauros","nome":"Pacote Dinossauros","descricao":"6 perguntas sobre fósseis e gigantes do passado.","preco":"R$ 9,90","mundos":["dinossauros"],"checkout":""},{"id":"pacote-corpo","nome":"Pacote Corpo Humano","descricao":"6 perguntas sobre ossos, coração e cérebro.","preco":"R$ 9,90","mundos":["corpo"],"checkout":""}]},"mundos":[{"id":"animais","nome":"Animais & Natureza","gratis":true,"cor":"#0B7A3B","perguntas":[{"id":"ani-polvo","imagem":{"emoji":"🐙"},"pergunta":"Quantos corações tem um polvo?","certa":"Três","erradas":["Um","Oito"],"dica":"É mais do que você tem, mas menos do que os braços dele.","curiosidade":"Dois corações mandam sangue para as brânquias e um manda para o resto do corpo."},{"id":"ani-girafa","imagem":{"emoji":"🌳"},"pergunta":"Qual é o animal mais alto do mundo?","certa":"A girafa","erradas":["O elefante","O avestruz"],"dica":"Ele come folhas lá no topo das árvores.","curiosidade":"Um filhote de girafa já nasce mais alto que muitos adultos."},{"id":"ani-morcego","imagem":{"emoji":"🌙"},"pergunta":"Qual destes mamíferos voa de verdade?","certa":"O morcego","erradas":["O esquilo","O gambá"],"dica":"Ele costuma sair à noite.","curiosidade":"O morcego é o único mamífero que bate asas e voa. Outros só planam."},{"id":"ani-abelha","imagem":{"emoji":"🌻"},"pergunta":"O que as abelhas procuram nas flores?","certa":"Néctar e pólen","erradas":["Água salgada","Sementes"],"dica":"Uma dessas coisas vira mel.","curiosidade":"Ao visitar as flores, a abelha espalha pólen e ajuda as plantas a dar frutos."},{"id":"ani-baleia","imagem":{"emoji":"🐋"},"pergunta":"A baleia é um peixe?","certa":"Não, é um mamífero","erradas":["Sim, um peixe gigante","Não, é um réptil"],"dica":"O filhote de baleia mama.","curiosidade":"A baleia respira ar e precisa subir à superfície, como os golfinhos."},{"id":"ani-sapo","imagem":{"emoji":"🐸"},"pergunta":"Como se chama o filhote do sapo?","certa":"Girino","erradas":["Alevino","Pintinho"],"dica":"Ele nada e tem cauda.","curiosidade":"O girino vive na água. Quando cresce, ganha pernas e perde a cauda."},{"id":"ani-papagaio","imagem":{"emoji":"🦜"},"pergunta":"Quantos dedos o papagaio usa para trás quando segura um galho?","certa":"Dois","erradas":["Nenhum","Quatro"],"dica":"O pé dele parece uma pinça: metade para cada lado.","curiosidade":"Papagaios têm dois dedos para a frente e dois para trás. Por isso seguram a comida tão bem!"},{"id":"ani-planta","imagem":{"emoji":"🌱"},"pergunta":"Do que as plantas precisam para fabricar o próprio alimento?","certa":"Luz, água e ar","erradas":["Só de terra","Areia e vento"],"dica":"Uma dessas coisas vem do Sol.","curiosidade":"Esse processo se chama fotossíntese, e nele as plantas soltam oxigênio."}]},{"id":"bandeiras","nome":"Bandeiras & Países","gratis":true,"cor":"#1B4FD8","perguntas":[{"id":"ban-japao","imagem":{"bandeira":"<rect x=\"0\" y=\"0\" width=\"90\" height=\"60\" fill=\"#fff\"/><circle cx=\"45\" cy=\"30\" r=\"18\" fill=\"#BC002D\"/>"},"pergunta":"De qual país é esta bandeira?","certa":"Japão","erradas":["China","Bangladesh"],"dica":"O círculo vermelho representa o Sol.","curiosidade":"O Japão é conhecido como a terra do Sol nascente.","audioPergunta":"qual-pais"},{"id":"ban-franca","imagem":{"bandeira":"<rect x=\"0\" y=\"0\" width=\"30\" height=\"60\" fill=\"#0055A4\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"60\" fill=\"#fff\"/><rect x=\"60\" y=\"0\" width=\"30\" height=\"60\" fill=\"#EF4135\"/>"},"pergunta":"De qual país é esta bandeira?","certa":"França","erradas":["Itália","Holanda"],"dica":"Neste país fica a Torre Eiffel.","curiosidade":"Os franceses chamam essa bandeira de tricolore, que quer dizer três cores.","audioPergunta":"qual-pais"},{"id":"ban-alemanha","imagem":{"bandeira":"<rect x=\"0\" y=\"0\" width=\"90\" height=\"20\" fill=\"#000\"/><rect x=\"0\" y=\"20\" width=\"90\" height=\"20\" fill=\"#DD0000\"/><rect x=\"0\" y=\"40\" width=\"90\" height=\"20\" fill=\"#FFCE00\"/>"},"pergunta":"De qual país é esta bandeira?","certa":"Alemanha","erradas":["Bélgica","Espanha"],"dica":"Lá se diz Guten Tag para cumprimentar.","curiosidade":"A Alemanha faz fronteira com nove países.","audioPergunta":"qual-pais"},{"id":"ban-italia","imagem":{"bandeira":"<rect x=\"0\" y=\"0\" width=\"30\" height=\"60\" fill=\"#009246\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"60\" fill=\"#fff\"/><rect x=\"60\" y=\"0\" width=\"30\" height=\"60\" fill=\"#CE2B37\"/>"},"pergunta":"De qual país é esta bandeira?","certa":"Itália","erradas":["México","Irlanda"],"dica":"A pizza napolitana nasceu neste país.","curiosidade":"No mapa, a Itália tem o formato de uma bota.","audioPergunta":"qual-pais"},{"id":"ban-suecia","imagem":{"bandeira":"<rect x=\"0\" y=\"0\" width=\"90\" height=\"60\" fill=\"#006AA7\"/><rect x=\"28\" y=\"0\" width=\"12\" height=\"60\" fill=\"#FECC02\"/><rect x=\"0\" y=\"24\" width=\"90\" height=\"12\" fill=\"#FECC02\"/>"},"pergunta":"De qual país é esta bandeira?","certa":"Suécia","erradas":["Finlândia","Grécia"],"dica":"Fica no norte da Europa e faz muito frio no inverno.","curiosidade":"Vários países vizinhos também têm uma cruz deitada na bandeira.","audioPergunta":"qual-pais"},{"id":"ban-nigeria","imagem":{"bandeira":"<rect x=\"0\" y=\"0\" width=\"30\" height=\"60\" fill=\"#008751\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"60\" fill=\"#fff\"/><rect x=\"60\" y=\"0\" width=\"30\" height=\"60\" fill=\"#008751\"/>"},"pergunta":"De qual país é esta bandeira?","certa":"Nigéria","erradas":["Portugal","Arábia Saudita"],"dica":"É o país com mais habitantes da África.","curiosidade":"Na Nigéria se falam centenas de línguas diferentes.","audioPergunta":"qual-pais"},{"id":"ban-ucrania","imagem":{"bandeira":"<rect x=\"0\" y=\"0\" width=\"90\" height=\"30\" fill=\"#0057B7\"/><rect x=\"0\" y=\"30\" width=\"90\" height=\"30\" fill=\"#FFD700\"/>"},"pergunta":"De qual país é esta bandeira?","certa":"Ucrânia","erradas":["Suécia","Argentina"],"dica":"As cores lembram o céu azul e um campo de trigo.","curiosidade":"A Ucrânia produz tanto girassol que ele virou um símbolo do país.","audioPergunta":"qual-pais"},{"id":"ban-brasil","imagem":{"emoji":"🌟"},"pergunta":"Quantas estrelas tem a bandeira do Brasil?","certa":"27","erradas":["13","50"],"dica":"É uma para cada estado e mais uma para o Distrito Federal.","curiosidade":"As estrelas mostram o céu do Rio de Janeiro na manhã de 15 de novembro de 1889."}]},{"id":"espaco","nome":"Espaço","gratis":false,"cor":"#4B2A9B","perguntas":[{"id":"esp-maior","imagem":{"emoji":"🪐"},"pergunta":"Qual é o maior planeta do Sistema Solar?","certa":"Júpiter","erradas":["Terra","Marte"],"dica":"Ele tem uma grande mancha vermelha.","curiosidade":"A mancha vermelha de Júpiter é uma tempestade maior que a Terra."},{"id":"esp-sol","imagem":{"emoji":"☀️"},"pergunta":"O Sol é o quê?","certa":"Uma estrela","erradas":["Um planeta","Um cometa"],"dica":"Ele tem luz própria.","curiosidade":"O Sol parece maior que as outras estrelas porque está muito mais perto de nós."},{"id":"esp-luz","imagem":{"emoji":"🌍"},"pergunta":"Quanto tempo a luz do Sol leva para chegar à Terra?","certa":"Cerca de 8 minutos","erradas":["1 segundo","Um dia inteiro"],"dica":"Dá tempo de tomar um banho rápido.","curiosidade":"Quando você vê a luz do Sol, ela já saiu de lá faz uns 8 minutos."},{"id":"esp-lua","imagem":{"emoji":"👨‍🚀"},"pergunta":"Quem foi a primeira pessoa a pisar na Lua?","certa":"Neil Armstrong","erradas":["Santos Dumont","Yuri Gagarin"],"dica":"Foi um astronauta da missão Apollo 11.","curiosidade":"Isso aconteceu em 1969. As pegadas ainda estão lá, porque na Lua não há vento."},{"id":"esp-marte","imagem":{"emoji":"🔴"},"pergunta":"Qual planeta é chamado de Planeta Vermelho?","certa":"Marte","erradas":["Vênus","Netuno"],"dica":"É vizinho da Terra e já recebeu vários robôs.","curiosidade":"Marte é vermelho porque o solo tem ferro enferrujado."},{"id":"esp-dia","imagem":{"emoji":"🌗"},"pergunta":"O que faz existir o dia e a noite?","certa":"A Terra gira","erradas":["O Sol apaga","A Lua tampa o Sol"],"dica":"Pense em um pião.","curiosidade":"A Terra dá uma volta em torno de si mesma em cerca de 24 horas."}]},{"id":"dinossauros","nome":"Dinossauros","gratis":false,"cor":"#C4312B","perguntas":[{"id":"din-nome","imagem":{"emoji":"🦴"},"pergunta":"O que faz um paleontólogo?","certa":"Estuda fósseis","erradas":["Cuida de cavalos","Prevê o tempo"],"dica":"Ele trabalha com restos de seres muito antigos.","curiosidade":"Fósseis podem ser ossos, pegadas e até cocô de dinossauro!"},{"id":"din-aves","imagem":{"emoji":"🔍"},"pergunta":"Quais animais de hoje são parentes diretos dos dinossauros?","certa":"As aves","erradas":["Os sapos","Os tubarões"],"dica":"Eu sou um deles!","curiosidade":"Os cientistas consideram as aves dinossauros que sobreviveram. Oi, eu sou o Louro, um dino!"},{"id":"din-trex","imagem":{"emoji":"🦖"},"pergunta":"O que o tiranossauro comia?","certa":"Carne","erradas":["Só folhas","Só frutas"],"dica":"Olhe bem o tamanho dos dentes dele.","curiosidade":"A mordida do tiranossauro era tão forte que quebrava ossos."},{"id":"din-tri","imagem":{"emoji":"🦕"},"pergunta":"Quantos chifres tinha o tricerátops?","certa":"Três","erradas":["Um","Dois"],"dica":"O começo do nome já diz: tri.","curiosidade":"Tricerátops quer dizer cara com três chifres."},{"id":"din-fim","imagem":{"emoji":"☄️"},"pergunta":"O que os cientistas acham que ajudou a acabar com os grandes dinossauros?","certa":"A queda de um asteroide","erradas":["Uma guerra","Falta de lagos"],"dica":"Veio do espaço.","curiosidade":"Foi há cerca de 66 milhões de anos, e a cratera fica no México."},{"id":"din-gente","imagem":{"emoji":"⏳"},"pergunta":"As pessoas viveram na época do tiranossauro?","certa":"Não","erradas":["Sim, em cavernas","Sim, em cidades"],"dica":"Muitos milhões de anos nos separam.","curiosidade":"O tiranossauro sumiu milhões de anos antes de existir a primeira pessoa."}]},{"id":"corpo","nome":"Corpo Humano","gratis":false,"cor":"#C2347A","perguntas":[{"id":"cor-pele","imagem":{"emoji":"✋"},"pergunta":"Qual é o maior órgão do corpo?","certa":"A pele","erradas":["O coração","O estômago"],"dica":"Você pode ver e tocar nele agora.","curiosidade":"A pele protege o corpo e se renova o tempo todo."},{"id":"cor-ossos","imagem":{"emoji":"👶"},"pergunta":"Quem tem mais ossos?","certa":"Um bebê","erradas":["Um adulto","Os dois têm igual"],"dica":"Alguns ossos se juntam quando a gente cresce.","curiosidade":"Um adulto tem 206 ossos. O bebê nasce com muito mais, e vários se unem depois."},{"id":"cor-coracao","imagem":{"emoji":"❤️"},"pergunta":"O que o coração faz?","certa":"Bombeia o sangue","erradas":["Digere a comida","Guarda o ar"],"dica":"Coloque a mão no peito: tum, tum.","curiosidade":"O coração bate cerca de cem mil vezes por dia."},{"id":"cor-dentes","imagem":{"emoji":"🦷"},"pergunta":"Quantos dentes de leite uma criança costuma ter?","certa":"20","erradas":["10","32"],"dica":"É o mesmo que todos os dedos das mãos e dos pés.","curiosidade":"Eles caem para dar lugar aos dentes permanentes."},{"id":"cor-pulmao","imagem":{"emoji":"🌬️"},"pergunta":"Com qual órgão a gente respira?","certa":"O pulmão","erradas":["O fígado","O rim"],"dica":"Você tem dois, um de cada lado do peito.","curiosidade":"O pulmão esquerdo é um pouco menor, para sobrar espaço para o coração."},{"id":"cor-cerebro","imagem":{"emoji":"🤔"},"pergunta":"Que órgão comanda o corpo?","certa":"O cérebro","erradas":["O joelho","O intestino"],"dica":"Ele fica dentro da cabeça.","curiosidade":"O cérebro continua trabalhando enquanto você dorme."}]}]}</script>
+<!-- /build -->
+<!-- build:audios -->
+<script type="application/json" id="audios">["assets/audio/dicas/ani-abelha.mp3", "assets/audio/dicas/ani-baleia.mp3", "assets/audio/dicas/ani-girafa.mp3", "assets/audio/dicas/ani-morcego.mp3", "assets/audio/dicas/ani-papagaio.mp3", "assets/audio/dicas/ani-planta.mp3", "assets/audio/dicas/ani-polvo.mp3", "assets/audio/dicas/ani-sapo.mp3", "assets/audio/dicas/ban-alemanha.mp3", "assets/audio/dicas/ban-brasil.mp3", "assets/audio/dicas/ban-franca.mp3", "assets/audio/dicas/ban-italia.mp3", "assets/audio/dicas/ban-japao.mp3", "assets/audio/dicas/ban-nigeria.mp3", "assets/audio/dicas/ban-suecia.mp3", "assets/audio/dicas/ban-ucrania.mp3", "assets/audio/dicas/cor-cerebro.mp3", "assets/audio/dicas/cor-coracao.mp3", "assets/audio/dicas/cor-dentes.mp3", "assets/audio/dicas/cor-ossos.mp3", "assets/audio/dicas/cor-pele.mp3", "assets/audio/dicas/cor-pulmao.mp3", "assets/audio/dicas/din-aves.mp3", "assets/audio/dicas/din-fim.mp3", "assets/audio/dicas/din-gente.mp3", "assets/audio/dicas/din-nome.mp3", "assets/audio/dicas/din-trex.mp3", "assets/audio/dicas/din-tri.mp3", "assets/audio/dicas/esp-dia.mp3", "assets/audio/dicas/esp-lua.mp3", "assets/audio/dicas/esp-luz.mp3", "assets/audio/dicas/esp-maior.mp3", "assets/audio/dicas/esp-marte.mp3", "assets/audio/dicas/esp-sol.mp3"]</script>
+<!-- /build -->
+<!-- build:src/components/AreaDosPais.js -->
+<script>
+/* Área dos Pais: a compra e qualquer link externo ficam atrás de uma conta de somar.
+   A trava volta sempre que a janela fecha.
+   Uso: AreaDosPais.iniciar({ loja, tem, comprar, zerar }) e depois AreaDosPais.abrir(). */
+window.AreaDosPais = (() => {
+  // Só no computador de quem desenvolve: permite testar os mundos pagos sem pagamento real.
+  const TESTE = location.protocol === 'file:' || ['localhost', '127.0.0.1'].includes(location.hostname);
+  const sorteio = (min, max) => min + Math.floor(Math.random() * (max - min + 1));
+  let cfg, janela, aoAcertar, soma;
+
+  function iniciar(opcoes) {
+    cfg = opcoes;
+    janela = document.createElement('dialog');
+    janela.className = 'pais';
+    janela.setAttribute('aria-labelledby', 'pais-titulo');
+    document.body.append(janela);
+    janela.addEventListener('close', () => { janela.innerHTML = ''; aoAcertar = null; });
+    janela.addEventListener('submit', conferir);
+    janela.addEventListener('click', clicar);
+    // Rede de segurança: nenhum link externo do app abre sem passar pela conta.
+    for (const tipo of ['click', 'auxclick']) document.addEventListener(tipo, e => {
+      const a = e.target.closest('a[href]');
+      if (!a || a.origin === location.origin || janela.contains(a)) return;
+      e.preventDefault();
+      pedirConta(() => { janela.close(); window.open(a.href, '_blank', 'noopener'); });
+    }, true);
+  }
+
+  const abrir = () => pedirConta(mostrarLoja);
+
+  function pedirConta(depois) {
+    aoAcertar = depois;
+    janela.innerHTML = `
+      <button class="fechar" type="button" data-acao="fechar">Fechar</button>
+      <h2 id="pais-titulo">Área dos Pais</h2>
+      <p>Esta parte é para adultos. Resolva a conta para entrar.</p>
+      <form>
+        <label for="conta"></label>
+        <input id="conta" inputmode="numeric" autocomplete="off" required aria-describedby="conta-erro">
+        <button class="botao" type="submit">Entrar</button>
+        <p id="conta-erro" class="erro" role="alert"></p>
+      </form>`;
+    novaConta();
+    if (!janela.open) janela.showModal();
+    janela.querySelector('input').focus();
+  }
+
+  function novaConta() {
+    const a = sorteio(4, 9), b = sorteio(3, 9);
+    soma = a + b;
+    janela.querySelector('label').textContent = `${a} + ${b} = ?`;
+  }
+
+  function conferir(e) {
+    e.preventDefault();
+    const campo = janela.querySelector('#conta');
+    if (campo.value.trim() === String(soma)) return aoAcertar();
+    novaConta();
+    campo.value = '';
+    campo.focus();
+    janela.querySelector('#conta-erro').textContent = 'Não é esse o resultado. Tente a nova conta.';
+  }
+
+  function mostrarLoja() {
+    const algumaVenda = cfg.loja.produtos.some(p => p.checkout.startsWith('https://'));
+    janela.innerHTML = `
+      <button class="fechar" type="button" data-acao="fechar">Fechar</button>
+      <h2 id="pais-titulo" tabindex="-1">Área dos Pais</h2>
+      <p>Animais &amp; Natureza e Bandeiras &amp; Países são grátis. Os outros mundos são de compra única, no Pix ou no cartão, sem mensalidade.</p>
+      ${algumaVenda ? '' : '<p class="aviso">As vendas ainda não começaram.</p>'}
+      <ul class="produtos">${cfg.loja.produtos.map(produto).join('')}</ul>
+      <h3>Privacidade</h3>
+      <p>O app não pede cadastro e não envia dados da criança. Pontos e compras ficam só neste aparelho.</p>
+      <button class="simples" type="button" data-acao="zerar">Zerar a pontuação</button>
+      <p class="retorno" role="status"></p>`;
+    janela.scrollTop = 0;
+    janela.querySelector('h2').focus();
+  }
+
+  function produto(p) {
+    let acao = '';
+    if (cfg.tem(p)) acao = '<strong class="tem">Liberado</strong>';
+    else {
+      if (p.checkout.startsWith('https://')) {
+        acao = `<a class="botao" href="${p.checkout}" target="_blank" rel="noopener">Comprar</a>`;
+      }
+      if (TESTE) acao += `<button class="simples" type="button" data-acao="comprar" data-id="${p.id}">Simular compra (teste)</button>`;
+    }
+    return `<li><div><h3>${p.nome}</h3><p>${p.descricao}</p></div><b class="preco">${p.preco}</b><div class="acoes">${acao}</div></li>`;
+  }
+
+  function clicar(e) {
+    const alvo = e.target.closest('[data-acao]');
+    if (!alvo) return;
+    const { acao, id } = alvo.dataset;
+    if (acao === 'fechar') janela.close();
+    if (acao === 'comprar' && TESTE) { cfg.comprar(id); mostrarLoja(); }
+    if (acao === 'zerar') {
+      if (!alvo.dataset.certeza) {
+        alvo.dataset.certeza = '1';
+        alvo.textContent = 'Toque de novo para confirmar';
+        return;
+      }
+      cfg.zerar();
+      alvo.remove();
+      janela.querySelector('.retorno').textContent = 'Pontuação zerada.';
+    }
+  }
+
+  return { iniciar, abrir };
+})();
+</script>
+<!-- /build -->
+<!-- build:src/app.js -->
+<script>
+(() => {
+  const ler = id => JSON.parse(document.getElementById(id).textContent);
+  const dados = ler('dados'), audios = new Set(ler('audios'));
+  const tela = document.getElementById('tela');
+  const CHAVE = 'louro-curioso:v1';
+  const CORES = ['#E4312B', '#1B4FD8', '#FFFFFF', '#F2701D', '#0B7A3B'];
+
+  /* ---------- Estado, salvo só neste aparelho ---------- */
+  const estado = { pontos: 0, recordes: {}, compras: [] };
+  try { Object.assign(estado, JSON.parse(localStorage.getItem(CHAVE))); } catch { /* começa do zero */ }
+  const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(estado)); } catch { /* modo privado */ } };
+
+  const tem = p => estado.compras.some(id => id === p.id || cobreTudo(id));
+  const cobreTudo = id => dados.loja.produtos.some(p => p.id === id && p.mundos.includes('*'));
+  const liberado = m => m.gratis || estado.compras.some(id =>
+    dados.loja.produtos.some(p => p.id === id && (p.mundos.includes('*') || p.mundos.includes(m.id))));
+
+  /* ---------- Áudio: só arquivos prontos, nada é gerado na hora ---------- */
+  const tocador = new Audio();
+  const daAlison = nome => `assets/audio/alison/${nome}.mp3`;
+  function tocar(arquivo) {
+    tocador.pause();
+    if (!audios.has(arquivo)) return;
+    tocador.src = arquivo;
+    tocador.play().catch(() => { /* sem som, o texto continua na tela */ });
+  }
+  const botaoOuvir = (arquivo, texto) => audios.has(arquivo)
+    ? `<button class="simples" data-ouvir="${arquivo}">${texto}</button>` : '';
+
+  /* ---------- O Louro: cada acerto pinta uma pena da cauda ---------- */
+  function louro(penas = [1, 1, 1, 1, 1], humor = '') {
+    const cauda = [2, 1, 3, 0, 4].map(i => `<path class="pena${penas[i] ? ' tem' : ''}" style="--cor:${CORES[i]}"
+      transform="translate(120 232) rotate(${32 - i * 16})" d="M0 0C-19 42-20 118 0 160C20 118 19 42 0 0Z"/>`).join('');
+    const total = penas.filter(Boolean).length;
+    return `<svg class="louro ${humor}" viewBox="0 0 240 400" role="img" aria-label="Louro com ${total} de 5 penas na cauda">
+      <g>${cauda}</g>
+      <path d="M120 62C62 62 50 130 57 182c6 44 38 66 63 66s57-22 63-66c7-52-5-120-63-120Z" fill="#0B7A3B"/>
+      <path d="M120 142c-26 0-38 26-36 52 2 28 20 48 36 48s34-20 36-48c2-26-10-52-36-52Z" fill="#F7E04B"/>
+      <path d="M62 126c-22 30-22 78 6 104 14-30 16-72-6-104Z" fill="#1B4FD8"/>
+      <path d="M178 126c22 30 22 78-6 104-14-30-16-72 6-104Z" fill="#1B4FD8"/>
+      <rect x="8" y="244" width="224" height="15" rx="7.5" fill="#7A3E12"/>
+      <path d="M96 240v20m10-20v20m28-20v20m10-20v20" stroke="#2B3A33" stroke-width="7" stroke-linecap="round"/>
+      <g class="cabeca">
+        <path d="M108 40C98 22 102 10 108 4c4 8 10 12 12 22 4-10 12-14 20-16 0 12-6 24-14 32Z" fill="#E4312B"/>
+        <circle cx="120" cy="86" r="54" fill="#12964B"/>
+        <path d="M76 56a54 54 0 0 1 88 0c-24 12-64 12-88 0Z" fill="#6FD3F2"/>
+        <circle cx="97" cy="86" r="21" fill="#fff"/><circle cx="143" cy="86" r="21" fill="#fff"/>
+        <g class="olhos" fill="#0A3322"><circle cx="100" cy="87" r="10"/><circle cx="140" cy="87" r="10"/></g>
+        <circle cx="103" cy="83" r="3.5" fill="#fff"/><circle cx="143" cy="83" r="3.5" fill="#fff"/>
+        <path class="bico" d="M110 120c4 14 16 14 20 0Z" fill="#1F2A26"/>
+        <path d="M102 106c0-20 36-20 36 0 0 16-12 24-18 32-6-8-18-16-18-32Z" fill="#33413B"/>
+        <path d="M158 104l25 30" stroke="#7A3E12" stroke-width="10" stroke-linecap="round"/>
+        <circle cx="143" cy="86" r="25" fill="none" stroke="#7A3E12" stroke-width="6"/>
+      </g></svg>`;
+  }
+
+  /* ---------- Telas ---------- */
+  function mostrar(html, classe) {
+    tocador.pause();
+    tela.className = classe;
+    tela.innerHTML = html;
+    scrollTo(0, 0);
+    tela.querySelector('h1').focus({ preventScroll: true });
+  }
+
+  function inicio() {
+    const oi = dados.falas.find(f => f.id === 'oi');
+    mostrar(`
+      <header>
+        <h1 tabindex="-1">Louro Curioso</h1>
+        <p class="pontos"><b>${estado.pontos}</b> pontos</p>
+      </header>
+      <div class="palco">${louro()}<div class="fala"><p>${oi.texto}</p>${botaoOuvir(daAlison('oi'), 'Ouvir')}</div></div>
+      <nav class="asa" aria-label="Mundos">${dados.mundos.map(m => {
+        const ok = liberado(m), r = estado.recordes[m.id];
+        return `<button class="mundo${ok ? '' : ' fechado'}" style="--cor:${m.cor}" data-mundo="${m.id}">
+          <span>${m.nome}</span>
+          <small>${ok ? (r ? `Recorde: ${r} de ${dados.rodada} penas` : 'Jogar') : 'Peça a um adulto para abrir'}</small>
+        </button>`;
+      }).join('')}</nav>
+      <footer><button class="simples" data-pais>Área dos Pais</button></footer>`, 'inicio');
+  }
+
+  const embaralhar = lista => {
+    const l = [...lista];
+    for (let i = l.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [l[i], l[j]] = [l[j], l[i]];
+    }
+    return l;
+  };
+
+  let jogo;
+  function comecar(mundo) {
+    jogo = { mundo, perguntas: embaralhar(mundo.perguntas).slice(0, dados.rodada), n: 0, penas: [], ganhos: 0 };
+    perguntar();
+  }
+
+  function perguntar() {
+    const q = jogo.perguntas[jogo.n];
+    jogo.comDica = jogo.respondida = false;
+    jogo.opcoes = embaralhar([q.certa, ...q.erradas]);
+    const som = daAlison(q.audioPergunta || `${q.id}-pergunta`);
+    const figura = q.imagem.bandeira
+      ? `<svg class="bandeira" viewBox="0 0 90 60" role="img" aria-label="Bandeira para adivinhar">${q.imagem.bandeira}</svg>`
+      : `<span class="emoji" aria-hidden="true">${q.imagem.emoji}</span>`;
+    mostrar(`
+      <header>
+        <button class="simples" data-inicio>Sair</button>
+        <p>${jogo.mundo.nome}</p>
+        <p class="pontos"><b>${estado.pontos}</b> pontos</p>
+      </header>
+      <div class="palco">${louro(jogo.penas)}</div>
+      <section class="pergunta">
+        <div class="figura">${figura}</div>
+        <p class="passo">Pergunta ${jogo.n + 1} de ${jogo.perguntas.length}</p>
+        <h1 tabindex="-1">${q.pergunta}</h1>
+        <div class="opcoes">${jogo.opcoes.map((o, i) => `<button class="opcao" data-opcao="${i}">${o}</button>`).join('')}</div>
+        <div class="ajuda">${botaoOuvir(som, 'Ouvir pergunta')}<button class="simples" data-dica>Quero uma dica</button></div>
+        <div class="retorno" role="status"></div>
+      </section>`, 'quiz');
+    tela.style.setProperty('--cor', jogo.mundo.cor);
+    tocar(som);
+  }
+
+  function darDica() {
+    const q = jogo.perguntas[jogo.n];
+    jogo.comDica = true;
+    tela.querySelector('[data-dica]').remove();
+    tela.querySelector('.retorno').innerHTML = `<p><b>Dica:</b> ${q.dica}</p>`;
+    tocar(`assets/audio/dicas/${q.id}.mp3`);
+  }
+
+  function responder(i) {
+    if (jogo.respondida) return;
+    jogo.respondida = true;
+    const q = jogo.perguntas[jogo.n], certo = jogo.opcoes[i] === q.certa;
+    const ganho = certo ? dados.pontos[jogo.comDica ? 'comDica' : 'acerto'] : 0;
+    jogo.penas.push(certo);
+    jogo.ganhos += ganho;
+    estado.pontos += ganho;
+    salvar();
+    tela.querySelectorAll('.opcao').forEach((b, k) => {
+      b.disabled = true;
+      if (jogo.opcoes[k] === q.certa) { b.classList.add('certa'); b.insertAdjacentHTML('beforeend', '<small>Certa</small>'); }
+      else if (k === i) { b.classList.add('errada'); b.insertAdjacentHTML('beforeend', '<small>Sua resposta</small>'); }
+    });
+    tela.querySelector('.ajuda').remove();
+    tela.querySelector('.pontos b').textContent = estado.pontos;
+    tela.querySelector('.palco').innerHTML = louro(jogo.penas, certo ? 'feliz' : 'pensa');
+    const ultima = jogo.n + 1 === jogo.perguntas.length;
+    const retorno = tela.querySelector('.retorno');
+    retorno.innerHTML = `
+      <h2>${certo ? `Isso! Mais ${ganho} pontos.` : 'Quase! Agora você já sabe.'}</h2>
+      <p>${q.curiosidade}</p>
+      <button class="botao" data-proxima>${ultima ? 'Ver minha cauda' : 'Próxima pergunta'}</button>`;
+    tocar(daAlison(`${q.id}-curiosidade`));
+    retorno.querySelector('button').focus({ preventScroll: true });
+    retorno.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+
+  function fim() {
+    const penas = jogo.penas.filter(Boolean).length, total = jogo.perguntas.length;
+    estado.recordes[jogo.mundo.id] = Math.max(estado.recordes[jogo.mundo.id] || 0, penas);
+    salvar();
+    const fala = dados.falas.find(f => f.id === (penas === total ? 'fim-otimo' : penas * 2 >= total ? 'fim-bom' : 'fim-tente'));
+    mostrar(`
+      <div class="palco">${louro(jogo.penas, 'feliz')}</div>
+      <section>
+        <h1 tabindex="-1">${fala.texto}</h1>
+        <p>Você ganhou ${penas} de ${total} penas e ${jogo.ganhos} pontos.</p>
+        <button class="botao" data-mundo="${jogo.mundo.id}">Jogar de novo</button>
+        <button class="simples" data-inicio>Escolher outro mundo</button>
+      </section>`, 'fim');
+    tocar(daAlison(fala.id));
+  }
+
+  /* ---------- Toques ---------- */
+  tela.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const d = b.dataset;
+    if (d.ouvir) tocar(d.ouvir);
+    else if (d.mundo) {
+      const m = dados.mundos.find(x => x.id === d.mundo);
+      liberado(m) ? comecar(m) : AreaDosPais.abrir();
+    }
+    else if ('pais' in d) AreaDosPais.abrir();
+    else if ('inicio' in d) inicio();
+    else if ('dica' in d) darDica();
+    else if (d.opcao) responder(+d.opcao);
+    else if ('proxima' in d) { jogo.n++; jogo.n < jogo.perguntas.length ? perguntar() : fim(); }
+  });
+
+  AreaDosPais.iniciar({
+    loja: dados.loja, tem,
+    comprar(id) { if (!estado.compras.includes(id)) estado.compras.push(id); salvar(); inicio(); },
+    zerar() { estado.pontos = 0; estado.recordes = {}; salvar(); inicio(); },
+  });
+  inicio();
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js');
+})();
+</script>
+<!-- /build -->
+</body>
+</html>
