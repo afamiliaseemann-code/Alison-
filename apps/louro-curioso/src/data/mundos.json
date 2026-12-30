@@ -7,19 +7,19 @@
   "falas": [
     {
       "id": "oi",
-      "texto": "Oi! Eu sou o Louro Curioso. Escolha um mundo e vamos descobrir coisas!"
+      "texto": "Oi! Eu sou o Loro Curioso. Escolha um mundo e vamos descobrir coisas!"
     },
     {
       "id": "fim-otimo",
-      "texto": "Uau! Você completou a minha cauda inteira!"
+      "texto": "Uau! Você acertou todas!"
     },
     {
       "id": "fim-bom",
-      "texto": "Muito bem! Minha cauda ficou linda."
+      "texto": "Muito bem! Você sabe um monte!"
     },
     {
       "id": "fim-tente",
-      "texto": "Boa aventura! Vamos de novo buscar mais penas?"
+      "texto": "Boa aventura! Vamos tentar de novo?"
     }
   ],
   "loja": {
@@ -71,7 +71,8 @@
       "id": "animais",
       "nome": "Animais & Natureza",
       "gratis": true,
-      "cor": "#0B7A3B",
+      "emoji": "🦁",
+      "cor": "#58D06F",
       "perguntas": [
         {
           "id": "ani-polvo",
@@ -191,7 +192,8 @@
       "id": "bandeiras",
       "nome": "Bandeiras & Países",
       "gratis": true,
-      "cor": "#1B4FD8",
+      "emoji": "🌎",
+      "cor": "#5DB2F5",
       "perguntas": [
         {
           "id": "ban-japao",
@@ -318,7 +320,8 @@
       "id": "espaco",
       "nome": "Espaço",
       "gratis": false,
-      "cor": "#4B2A9B",
+      "emoji": "🚀",
+      "cor": "#8E6BE8",
       "perguntas": [
         {
           "id": "esp-maior",
@@ -410,7 +413,8 @@
       "id": "dinossauros",
       "nome": "Dinossauros",
       "gratis": false,
-      "cor": "#C4312B",
+      "emoji": "🦖",
+      "cor": "#FFB03B",
       "perguntas": [
         {
           "id": "din-nome",
@@ -438,7 +442,7 @@
             "Os tubarões"
           ],
           "dica": "Eu sou um deles!",
-          "curiosidade": "Os cientistas consideram as aves dinossauros que sobreviveram. Oi, eu sou o Louro, um dino!"
+          "curiosidade": "Os cientistas consideram as aves dinossauros que sobreviveram. Oi, eu sou o Loro, um dino!"
         },
         {
           "id": "din-trex",
@@ -502,7 +506,8 @@
       "id": "corpo",
       "nome": "Corpo Humano",
       "gratis": false,
-      "cor": "#C2347A",
+      "emoji": "💪",
+      "cor": "#F4719B",
       "perguntas": [
         {
           "id": "cor-pele",

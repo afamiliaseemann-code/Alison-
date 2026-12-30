@@ -1,7 +1,7 @@
 // Rede primeiro, cache como reserva: online você sempre vê a última versão; offline o app abre.
-const CACHE = 'louro-curioso-v1';
+const CACHE = 'louro-curioso-v2';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'assets/img/icone-192.png',
-  'assets/fonts/grandstander.woff2'];
+  'assets/fonts/lilita-one.woff2', 'assets/fonts/baloo-2.woff2', 'assets/img/loro-fala.webp', 'assets/img/loro-quieto.webp'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));

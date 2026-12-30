@@ -1,7 +1,7 @@
 # Aplicativos
 
 Dois apps independentes, sem dependências para rodar:
-- `louro-curioso/`: quiz infantil. Cada acerto pinta uma pena da cauda do Louro.
+- `louro-curioso/`: quiz infantil **Loro Curioso** (na marca se escreve "Loro", só a pasta ficou com "louro").
 - `fluentinho/`: flashcards de inglês, alemão e francês com o Lingo.
 
 ## Testar
@@ -36,3 +36,10 @@ Não troque o `id` de perguntas e cartões: ele liga o texto ao áudio e ao prog
 - `checkout` vazio mostra que as vendas não começaram. Com um link `https://`, o botão de compra abre o pagamento.
 - **Antes de vender:** falta um servidor que confirme o pagamento e libere o acesso. Hoje a liberação fica no `localStorage` e o conteúdo pago está dentro do HTML, então é fácil de burlar.
 - No Louro, compra e links externos ficam sempre atrás da conta da Área dos Pais (`AreaDosPais.js`).
+
+## Identidade do Loro Curioso
+Tirada dos vídeos do @quizdolorocurioso:
+- Personagem: papagaio 3D de óculos laranja, gravata-borboleta, mochila e mapa. `assets/img/loro-fala.webp` (animado) e `loro-quieto.webp` (ouvindo), sempre apoiado no pé da tela.
+- Fundo de raios girando: azul na pergunta, verde no acerto, rosa no erro, laranja no início e no fim.
+- Letras: Lilita One, brancas ou amarelas com contorno azul-marinho #0B1F4B. Textos corridos em Baloo 2.
+- Faixas amarelas com borda branca, bolinhas numeradas, cartões creme e confete no acerto.
