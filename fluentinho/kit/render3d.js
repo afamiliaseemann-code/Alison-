@@ -1,0 +1,9 @@
+// node render3d.js NN t 1 5 9 (testes em frames_NN/) | NN all | NN c INSTANTE (capa). Abre varios navegadores para ir mais rapido.
+const {chromium}=require('playwright'),fs=require('fs'),os=require('os');(async()=>{const [,,NN,mode,...a]=process.argv,D=__dirname,F=`${D}/frames_${NN}`;fs.mkdirSync(F,{recursive:true});fs.mkdirSync(D+'/out',{recursive:true});
+const VO=JSON.parse(fs.readFileSync(`${D}/vo_${NN}/tempos.json`)),u=Object.values(VO).at(-1),N=Math.ceil((u.t+u.d+.7)*30);
+const IMG=Object.fromEntries(['wave','thinknf','shock'].map(n=>[n,'data:image/png;base64,'+fs.readFileSync(`${D}/web/${n}.png`).toString('base64')]));
+fs.writeFileSync(`${D}/web/${NN}.html`,fs.readFileSync(D+'/web/01_portao.html','utf8').replace('01_portao.js',NN+'.js'));
+const mk=async()=>{const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.setDefaultTimeout(0);p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>m.type()=='error'&&console.log(m.text()));await p.addInitScript(([i,v])=>{window.IMG=i;window.VO=v},[IMG,VO]);await p.goto(`file://${D}/web/${NN}.html`);await p.evaluate(()=>window.ready);return p};
+const shot=(p,t,f,nc)=>p.evaluate(([t,nc])=>render(t,nc),[t,nc]).then(()=>p.screenshot({path:f,type:'jpeg',quality:95,timeout:0}));
+let L;if(mode=='c')L=[[+a[0],`${D}/out/${NN}_capa.jpg`,1]];else if(mode=='t')L=a.map(t=>[+t,`${F}/t${t}.jpg`]);else L=[...Array(N)].map((_,k)=>[k/30,`${F}/f${String(k).padStart(4,'0')}.jpg`]).filter(x=>a[0]!='resume'||!fs.existsSync(x[1]));
+const tot=L.length,t0=Date.now();await Promise.all([...Array(Math.min(os.cpus().length,tot,4))].map(async()=>{const p=await mk();while(L.length){const x=L.shift();await shot(p,...x);if(L.length%100==0)console.log(tot-L.length,'/',tot,((Date.now()-t0)/1000|0)+'s')}await p.context().browser().close()}))})()

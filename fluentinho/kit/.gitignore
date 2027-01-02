@@ -3,3 +3,7 @@ out/
 mix.wav
 frames01/
 mix01.wav
+frames_*/
+mix_*.wav
+node_modules/
+__pycache__/

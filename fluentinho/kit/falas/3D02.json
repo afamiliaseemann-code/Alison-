@@ -1,0 +1,100 @@
+[
+[
+"q1",
+"pt",
+"Como se diz verde em francês?",
+0.05,
+1
+],
+[
+"r1",
+"fr",
+"Vert.",
+0.15,
+1
+],
+[
+"q2",
+"pt",
+"E como se diz copo?",
+0.25,
+1
+],
+[
+"r2",
+"fr",
+"Verre.",
+0.15,
+1
+],
+[
+"q3",
+"pt",
+"E como se diz minhoca?",
+0.25,
+1
+],
+[
+"r3",
+"fr",
+"Le ver.",
+0.15,
+1
+],
+[
+"q4",
+"pt",
+"E... na direção de?",
+0.25,
+1
+],
+[
+"r4",
+"fr",
+"Vers.",
+0.15,
+1
+],
+[
+"q5",
+"pt",
+"Peraí, é tudo igual?",
+0.3,
+1
+],
+[
+"q6",
+"pt",
+"Então como se diz: a minhoca verde vai na direção do copo verde?",
+0.15,
+1.05
+],
+[
+"r6",
+"fr",
+"Le ver vert va vers le verre vert.",
+0.3,
+1
+],
+[
+"r7",
+"fr",
+"Le ver vert va vers le verre vert.",
+0.5,
+0.72
+],
+[
+"q7",
+"pt",
+"Meu cérebro bugou!",
+0.4,
+1
+],
+[
+"q9",
+"pt",
+"Mais um neurônio desbloqueado!",
+0.3,
+1
+]
+]

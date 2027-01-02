@@ -19,6 +19,21 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 - Trilha e efeitos: sintetizados em `kit/02_gift_som.py`, sem música de terceiros.
 - Entregar também a capa e o texto da legenda com hashtags.
 
+## Série 3D diária (decisões do usuário em 02/01/2027, valem por cima do resto)
+- **1 vídeo por dia no estilo 3D.** Numeração própria: 3D02, 3D03...
+- **Só voz gratuita** (Kokoro, `kit/voz3d.py`). Zero crédito do ElevenLabs.
+- **Capa padrão sempre**, e ela é também os primeiros 0,2 s do vídeo (6 quadros). `capa3d.py` segue o modelo padrão das páginas (Drive, "kit_capas padrao v2"). A capa não entrega a resposta; cada linha tem até 13 letras.
+- Não repetir tema: conferir a lista "Feitos" aqui e o "Historico de Temas" mais novo no Drive (pasta Banco de Vozes).
+- Não publicar no Instagram: entregar vídeo, capa e legenda no chat.
+
+### Passo a passo de um vídeo NN
+1. `./instala_voz.sh` (uma vez por máquina); `npm i three esbuild @iconify-json/fluent-emoji`; `pip install fonttools brotli faster-whisper`.
+2. Escrever `falas/NN.json` e rodar `python3 voz3d.py falas/NN.json`. Depois `python3 ouve.py NN`: transcreve as falas; se a frase sair diferente, reescrever (falas de 1 ou 2 palavras falham mais).
+3. Cena `web/NN.src.js` (copiar `3D02.src.js`; peças prontas em `web/lib3d.js`), `./bundle.sh NN`, conferir com `./folha.sh NN 1 4 9` (monta `frames_NN/folha.jpg`).
+4. Som: `NN_som.py` (copiar `3D02_som.py`). Capa: linha em `capas.json`; ícones com `node icone.js nome`.
+5. `node render3d.js NN all` (uns 3 minutos) e `./monta3d.sh NN NOME`.
+6. Conferir: primeiro quadro é a capa, nada cortado, áudio em -14 LUFS, duração.
+
 ## Kit (`kit/`)
 - `gerar.sh` refaz o Reel 02 em `kit/out/`. `web/02_gift.html` é a animação: `render(t)` desenha o instante t. Para um novo Reel, copiar o HTML e o script de som e trocar cenas, falas e tempos.
 - `web/`: poses com fundo transparente: `wave` (acena), `avatar` (rosto), `thinknf` (pensando), `shock` (susto), `giftnf` (nervoso com caixa), mais `flag` (Alemanha) e `logo` (só sobre roxo #8824fc).
@@ -34,8 +49,16 @@ Múltiplo = visualizações comparadas ao normal da própria conta. Fontes são 
 - Caso de idiomas: @fluentlytips, "My brain after 5 straight hours of English practice:", 427x o normal da conta.
 - Regra prática: gancho com situação + pergunta nos primeiros 3 s, frase grande na tela, pausa para responder.
 
+## Pesquisa pesada: o que mais viralizou em idiomas (02/01/2027)
+Números de bibliotecas de marketing (viral.app, slidemill.co), não ranking oficial. Copiar só a mecânica, nunca texto, arte ou áudio.
+- Maior achado: carrossel no TikTok de @vocabulous.us, "em vez de 'lol', diga...", uns 47 mi (slidemill.co/examples/language-learning).
+- Maior em vídeo: Reel de @jackielanguage, "How do you say cat in Italian?", 29,8 mi, 565x os seguidores, 700 mil compartilhamentos (viral.app/free-tools/ugc-examples).
+- Outros: "Why tf is english so hard?" 18,8 mi; "HELLO in Japanese" 12,5 mi; "six in French" 11,3 mi; "watermelon in Chinese" 7,3 mi.
+- **Mecânica campeã:** "Como se diz X em Y?" em escada, respostas curtas e parecidas, cortes rápidos entre quem pergunta e quem responde, e no fim uma frase absurda que junta tudo. 5 dos 10 maiores começam com essa pergunta. Duração mediana: 26 s.
+- Não achei vídeo brasileiro de idiomas com milhões de visualizações confirmado.
+
 ## Roteiros
-Feitos: 02 Gift (v01, 19,6 s) e 01 Inglês na viagem em 3D (v01, 23,8 s). Nenhum dos dois estilos tem aprovação explícita ainda.
+Feitos: 02 Gift (v01, 19,6 s) e 01 Inglês na viagem em 3D (v01, 23,8 s). **O estilo 3D foi aprovado pelo usuário em 02/01/2027.** 3D02 Verde em francês (ver / vert / verre / vers).
 
 - **01 Inglês na viagem, 16 s.** 0-4 Lingo corre com a mala: "Como pergunto onde fica o portão 12?" 4-11 placa e "Where's gate twelve?", pausa para repetir, tradução "Onde fica o portão 12?". 11-16 número 8: "E agora?" "Where's gate eight?"
 - **03 Bom dia em japonês, 18 s.** 0-4 café: "Vai cumprimentar um amigo?" 4-12 "Ohayō", depois "Ohayō gozaimasu" (mais polida), em letras latinas. 12-18 "E se for seu professor?" Repete a polida.
