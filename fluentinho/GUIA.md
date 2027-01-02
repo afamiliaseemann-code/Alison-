@@ -24,8 +24,18 @@ Fonte: "Guia de marca e produção, edição 01" (PDF do projeto), com uma mudan
 - `web/`: poses com fundo transparente: `wave` (acena), `avatar` (rosto), `thinknf` (pensando), `shock` (susto), `giftnf` (nervoso com caixa), mais `flag` (Alemanha) e `logo` (só sobre roxo #8824fc).
 - As outras poses (mala, café, pizza, boina, fones, coração, conta) estão na página 5 do PDF. Pedir o PDF de novo para recortá-las: ampliar com realesr-general-x4v3 e recortar com isnet-general-use.
 
+- **Estilo 3D (Reel 01)**: `gerar01.sh` refaz o vídeo em `kit/out/`. Cena em `web/01_portao.src.js` (three.js; gera `01_portao.js` com esbuild), som em `01_portao_som.py`, falas em `vo01/`. O Lingo é recorte em 2D dentro do cenário 3D. A renderização completa leva mais de 10 minutos: testar antes com `node render01.js t 1 5 9`. Frases em inglês com voz nativa: Ayotunde (`cVxVNu1SpBBMi25b1RXe`).
+
+## Pesquisa de formatos (02/01/2027)
+Múltiplo = visualizações comparadas ao normal da própria conta. Fontes são blogs e ferramentas de marketing: indicação, não prova.
+- Abrir com pergunta que o público sabe responder: 51x típico, 3 contas (tryvolume.app/working/learning-and-careers).
+- Frase pronta para copiar na tela: 7x típico, 7 contas (mesma página).
+- Animação simples corrigindo um erro comum: 5 criadores, maior post com 4,5 mi (ppl.studio/viral-formats).
+- Caso de idiomas: @fluentlytips, "My brain after 5 straight hours of English practice:", 427x o normal da conta.
+- Regra prática: gancho com situação + pergunta nos primeiros 3 s, frase grande na tela, pausa para responder.
+
 ## Roteiros
-Feito: 02 Gift (v01, 19,6 s). Estilo ainda sem aprovação explícita.
+Feitos: 02 Gift (v01, 19,6 s) e 01 Inglês na viagem em 3D (v01, 23,8 s). Nenhum dos dois estilos tem aprovação explícita ainda.
 
 - **01 Inglês na viagem, 16 s.** 0-4 Lingo corre com a mala: "Como pergunto onde fica o portão 12?" 4-11 placa e "Where's gate twelve?", pausa para repetir, tradução "Onde fica o portão 12?". 11-16 número 8: "E agora?" "Where's gate eight?"
 - **03 Bom dia em japonês, 18 s.** 0-4 café: "Vai cumprimentar um amigo?" 4-12 "Ohayō", depois "Ohayō gozaimasu" (mais polida), em letras latinas. 12-18 "E se for seu professor?" Repete a polida.
